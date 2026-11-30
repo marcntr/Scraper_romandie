@@ -1524,22 +1524,6 @@
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000159596524-cern-openlab-summer-student-programme-2027?oga=true",
     "status": "matched"
   },
-  "https://careers.incyte.com/jobs/6543?lang=fr-fr": {
-    "external_url": "https://careers.incyte.com/jobs/6543?lang=fr-fr",
-    "status": "matched",
-    "title": "Process Scientist USP",
-    "company": "Incyte",
-    "location": "Yverdon-les-Bains, Switzerland",
-    "posted_date": "2026-09-18",
-    "department": "",
-    "score": 6,
-    "matched_keywords": [
-      "French",
-      "MSc",
-      "location:yverdon"
-    ],
-    "deducted_keywords": []
-  },
   "https://careers.incyte.com/jobs/6542?lang=fr-fr": {
     "external_url": "https://careers.incyte.com/jobs/6542?lang=fr-fr",
     "status": "matched",
@@ -1650,7 +1634,7 @@
     "title": "Associate Principal Scientist - Analytical Development (Microbial) 80%-100% (m/w/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-06",
+    "posted_date": "2026-11-05",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -1663,11 +1647,6 @@
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000160135805": {
     "description": "En tant que stagiaire en psychologie de la santé, vous participez à différentes activités en collaboration avec un médecin et une infirmière formés en éducation thérapeutique, ainsi qu’une psychologue en poste : par exemple, l’exploration avec les patientes et les patients de leurs besoins en autogestion concernant leur condition, la participation au développement d’un itinéraire clinique de prise en charge de la goutte, l’animation d’ateliers, l’étude des perceptions et discours des patientes et des patients sur leur prise en charge de leur condition.\nEn collaboration avec l’ensemble de l’équipe pluridisciplinaire du service, vous participez également à la mise en place d’une stratégie de soutien à l’autogestion au service de rhumatologie, dans une dynamique de co-construction.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000160135805-stage-en-psychologie-de-la-sante-au-service-de-rhumatologie-50-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000160223950": {
-    "description": "This is a graduate position within the QUEST programme, funded by the EOSC4ALL project of the European Commission. It is open to recent graduates in computer science, engineering or a related field. You do not need to tick every box or have every skill listed below, if you are motivated to learn, we encourage you to apply.\nJoin CERN's Storage and Data Management Group and help evolve the storage systems behind the Large Hadron Collider (LHC), while learning large-scale storage, cloud-native technologies and open-source software with the support of an experienced team.\nYou will work on CERNBox, the cloud storage used by the whole CERN community, from scientists to administrative staff. Your main task is to help make it interoperable with research infrastructures across Europe, through the Open Cloud Mesh (OCM) standard, and easy to deploy anywhere using Kubernetes. You will also explore how AI can help users find and use their data.\nIf you enjoy open standards, open source and building tools that many institutions can adopt, this is the place for you! You will be supported by experienced colleagues and learn from the whole team.\nYour responsibilities\nDevelop and integrate backend and frontend software components.\nPackage and deploy interoperable services in distributed environments.\nSupport CERN community: you will join our operations team, troubleshooting incidents and supporting users.\nContribute your code, features and fixes back to the CERNBox open-source projects, working alongside a broader open-source community.\nWork with partner institutions and research infrastructures across Europe to test, validate and refine these tools together.\nSupport users and partner teams as they adopt these tools, helping with troubleshooting and guidance.\nExplore and prototype AI/ML capabilities for CERNBox, working with users to identify practical use cases. Prior AI/ML experience is welcome but not required.\nYour profile\nExperience with backend development in Go, and an interest in full-stack development.\nComfortable working in Linux environments and troubleshooting software and systems.\nFamiliarity with frontend development, ideally using JavaScript/TypeScript and Vue.js.\nSoftware development experience from studies, projects, internships or open-source contributions, with a willingness to take ownership of features and to collaborate with others.\nAbility to collaborate with users, technical teams and external partners.\nInterest in open-source software, distributed systems and interoperability.\nSkills\nBackend: Go and API development.\nFrontend: Modern frameworks such as Vue.js or similar technologies.\nSystems: Linux, troubleshooting and software integration.\nCloud-native technologies: Containers, Docker, Kubernetes, Helm and CI/CD pipelines are an advantage.\nCollaboration: Good communication skills and the ability to work effectively with technical and non-technical stakeholders.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Computing Engineer (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000160223950-software-engineer-for-cernbox-it-sd-gss-2026-174-grap-?oga=true",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000160167639": {
@@ -1705,7 +1684,7 @@
     "title": "Patent Attorney II",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-11",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -1831,7 +1810,7 @@
     "title": "Patent Attorney Trainee",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-13",
+    "posted_date": "2026-11-12",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -1840,11 +1819,6 @@
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000161308760": {
     "description": "What you'll do\nYou’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your interests and see how your studies come to life.\nYour responsibilities\nSupport experienced professionals in their daily activities.\nLearn and apply new tools or methods relevant to your area of study.\nContribute to small-scale projects under the guidance of your supervisor.\nCollaborate with people from diverse backgrounds and share ideas in an international environment.\nYour profile\nYou are currently studying in an administrative field.\nYou are required or encouraged by your university to complete a practical training period.\nYou are eager to develop your skills through on-the-job learning.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills\nFundamental knowledge in your field of study.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.",
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000161308760-short-term-internship-2027-legal?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000161252919": {
-    "description": "The ATLAS experiment constructs a new silicon tracking detector, the ATLAS Inner Tracker (ITk). In particular, the CERN team focuses on the development of the Pixel Outer Barrel. The responsibilities relate to the type-1 services as well as test equipment for quality control and electrical testing of detector structures and the final detector integration.\nYour responsibilities:\nType-1 power and data reception activities.\nT1UT (custom test equipment) user support.\nQuality control testing of custom cable assemblies for the detector, with a focus on type-1 data.\nType-1 environmental cable production testing and supervision, including commissioning after installation during detector construction.\nElectronics testing and development support.\nSoftware development support.\nYour profile:\nExperience in the design of PCBs, their production and verification/debugging.\nExperience in programming microcontrollers.\nHands-on experience in soldering and handling of electrical equipment.\nExperience in writing technical reports, user documentation and manuals.\nSkills:\nPCB design software, preferably Altium or KiCad.\nProgramming in C/C++ and Python.\nAbility to operate multimeters, oscilloscopes and a VNA.\nDemonstrating flexibility: adapting quickly and resourcefully to shifting priorities and requirements.\nAchieving results: delivering high-quality work on time and fulfilling expectations; being rigorous and producing quality results at first attempt.\nWorking in a mixed team of engineers, technicians and physicists.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Electronics Engineering (or a related field) and your highest educational qualification is either a Bachelor's or Master's degree.\nYou have never had a CERN fellow or graduate contract before.\nApplicants without University degree are not eligible.\nApplicants with a PhD are not eligible.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000161252919-electronics-engineer-atlas-itk-pixel-ob-ep-atl-trk-2026-256-grae-?oga=true",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000161315249": {
@@ -1859,7 +1833,7 @@
     "title": "Scientist (all genders) Quality Control, Microbiology (80-100%)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-13",
+    "posted_date": "2026-11-12",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -1897,7 +1871,7 @@
     "title": "Compound Logistics Workflow and Integration Scientist",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-14",
+    "posted_date": "2026-11-13",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -1958,7 +1932,7 @@
     "title": "Associate Principal Scientist - Analytical Project Lead 80-100% (f/m/d)",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-15",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2029,11 +2003,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000162071827-stagiaire-rh-conventionne-80-a-100-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000162024509": {
-    "description": "La Direction de l’immobilier recherche, dans le cadre du déploiement de sa stratégie et de la réalisation des objectifs institutionnels en matière de maîtrise des risques, de sécurité, de conformité et de pérennisation du patrimoine immobilier, un ou une responsable des risques immobiliers, en charge du projet visant à assurer la sécurité, la conformité et la qualité des infrastructures hospitalières. À ce titre, vous proposez, définissez et structurez une démarche globale de gestion des risques dans le cadre d’un management d’actifs adapté au patrimoine immobilier dont vous posez les fondations, en lien avec les enjeux de continuité d’exploitation hospitalière, de sécurité des patients et patientes, de conditions d’accueil dignes et de pérennisation des infrastructures. Vous pilotez cette dynamique sous la gouvernance du comité immobilier.\nEn lien avec le Directeur de l’immobilier et en étroite collaboration avec les responsables de la Direction de l'immobilier et d’autres directions de l’institution, vous concevez et maintenez une cartographie des risques, assurant une vision méthodique et exhaustive afin de développer une vision consolidée des risques immobiliers. \nGarant d’une vision intégrée, vous assurez la consolidation du portefeuille des risques et en cartographiez les interdépendances. Vous définissez, puis mettez en œuvre après validation, une méthodologie rigoureuse d’analyse, d’évaluation et de priorisation des risques liés aux infrastructures immobilières. Vous en garantissez la diffusion, l’appropriation et l’application auprès des services et secteurs concernés. Vous participez à la mise en place progressive du management des actifs en y intégrant dès l’origine une approche robuste de gestion des risques immobiliers, fondée sur les principes des normes ISO 55000.\nVous conduisez les analyses de risques et/ou de conformité en lien avec les secteurs du pôle propriétaire. En coordination avec le PMO immobilier, vous proposez une planification des mesures correctives en tenant compte des contraintes financières et opérationnelles.\nVous fournissez un appui méthodologique et organisationnel aux chefs et cheffes de secteur, aux responsables de service et à la Direction de l’immobilier, et participez à la mise à jour des processus. Vous facilitez la coordination entre les différentes parties prenantes, accompagnez le changement et contribuez au développement d’une culture du risque en concertation avec les différentes parties prenantes de l’institution.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000162024509-responsable-de-la-gestion-des-risques-immobiliers-et-du-management-des-actifs-100-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000162021283": {
     "description": "Vous élaborez, proposez, appliquez et évaluez des traitements de physiothérapie conformément au bilan physiothérapeutique, au diagnostic et à la prescription médicale afin de récupérer, améliorer ou maintenir les fonctions et activités bio-psycho-sociales des patients et patientes.\nVous assurez la prise en charge individuelle ou en groupe de patientes et patients et veillez à leur confort physique et psychologique tout au long du processus thérapeutique. Vous utilisez également des approches pédagogiques de type éducation thérapeutique, favorisant l’adhésion aux traitements, la prévention et l’éducation à la santé.\nVous participez activement aux échanges interdisciplinaires, aux colloques et aux discussions de cas. Vous collaborez étroitement avec les médecins, les professionnels et professionnelles de la santé et l’ensemble des partenaires de soins afin de garantir une prise en charge coordonnée et de haute qualité.\nVous assurez la traçabilité des interventions dans le dossier patient, participez à la gestion et à l’entretien du matériel thérapeutique et contribuez à l’amélioration continue des prestations du service.\nVous participez à l’accueil, à l’intégration et à l’encadrement des nouvelles collaboratrices et collaborateurs, étudiants et étudiantes et stagiaires. Vous contribuez également au développement des connaissances professionnelles par votre participation aux activités de formation et, le cas échéant, aux projets de recherche clinique.\nRigoureux ou rigoureuse, autonome et organisée ou organisé, vous faites preuve d’excellentes compétences relationnelles et appréciez le travail en équipe interprofessionnelle dans un environnement dynamique.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000162021283-physiotherapeutes-crans-montana-80-?oga=true",
@@ -2100,7 +2069,7 @@
     "title": "Research Scientist, Antigen and Therapeutic Protein Production – Downstream Processing",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-19",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2196,7 +2165,7 @@
     "title": "Principal Scientist II (Lab Head), Allergy and Plasma Cell Research",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-20",
+    "posted_date": "2026-11-19",
     "department": "",
     "score": 7,
     "matched_keywords": [
@@ -2217,7 +2186,7 @@
     "title": "Senior Scientist, Metabolomics",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-18",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -2253,18 +2222,13 @@
     "title": "Supply Chain Planning Portfolio Lead",
     "company": "Biogen",
     "location": "Baar, Switzerland",
-    "posted_date": "2026-11-19",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": -2,
     "matched_keywords": [],
     "deducted_keywords": [
       "location:Baar, Switzerland"
     ]
-  },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000162668979": {
-    "description": "The Electrical Engineering Group (EN-EL) at CERN is responsible for the electrical power-distribution network (from 400 kV to 400/230V), for the fibre-optics infrastructure, and for signal and DC-power cabling for the accelerator complex.\nYou will join the electrical Design and Documentation Office (EN-EL-DDO). You will take on a support electrical designer role. This will include the creation and modification of electrical drawings, design of low voltage distribution networks, cable sizing, equipment sizing, LV protection studies and the general support to senior electrical designers. With time you will be required to take on design tasks of increasing complexity. In addition, you will oversee various quality-related activities within the Design Office, such as the management of the printing office and the maintenance and updating of templates.\nThis is the perfect opportunity for a junior technician to further establish their existing knowledge of low voltage distribution circuits by putting it into practice.\nYour responsibilities:\nPreparing design drawings using CAD software.\nPreparing calculation notes using ElecCalc/Caneco BT or similar.\nPreparing bills of material and cabling tables for electrical-related equipment in Excel.\nUpdating excel based design templates.\nGeneral quality related tasks in the design office.\nYour profile:\nDemonstrated experience in:\nThe design of Low voltage distribution networks, cable sizing and selectivity studies.\nProducing drawings in AutoCAD or similar.\nThe intermediate level of Microsoft EXCEL.\nSkills:\nAn understanding of low voltage distribution networks (selectivity, completing calculation notes, knowledge of European LV standards, protection, protection of circuits for indirect contact, knowledge of different types of earthing systems).\nAn understanding of power systems; voltage drop calculations, short circuit calculations, understanding fault levels, dimensioning of cables.\nExperience on low voltage design calculation tools (ElecCalc, Caneco or similar software).\nProficient in AutoCAD or similar.\nProficient in Microsoft Excel.\nSpoken and written English or French, with a commitment to learn the basics of the other language.\nBeneficial skills/or knowledge:\nExperience on the design of lighting systems for buildings and external areas using DIALux.\nExperience with E-PLAN or similar software.\nExperience in the design of medium voltage distribution networks.\nMotivated candidates without direct design office experience would still be considered.\nEligibility criteria:\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Electrical Engineering (or a related field) and your highest educational qualification is a general secondary education diploma.\nYou have never had a CERN fellow or graduate contract before.\nApplicants with a Bachelor's, Master's or PhD degree are not eligible.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000162668979-junior-electrical-designer-low-voltage-distribution-en-el-ddo-2026-218-grae-?oga=true",
-    "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000162734508": {
     "description": "Vous souhaitez participer à l’évolution des recherches sur la maladie d’Alzheimer ?\nAfin de renforcer son équipe dynamique, le Centre de la mémoire est à la recherche d'un ou une assistante de recherche clinique en vue de rejoindre son équipe sur divers études cliniques et projets de recherche.\nVous êtes en charge de recruter des participantes et participants pour les projets de recherche et les essais cliniques, mais aussi de les évaluer grâce aux protocoles de passation des questionnaires psychologiques et neuropsychologiques.\nEn lien avec les différents projets, vous administrez et tenez à jour la base de données, collaborez à son analyse qualitative et à l'adaptation des protocoles.\nVous contribuez aux rapports milestones, à la présentation des résultats ainsi qu'à la gestion des queries et SAE.\nVous collaborez au suivi des factures patients en collaboration avec la responsable des finances.\nVous participez aux réunions d’équipe du Centre, à la présentation des cas au Memory board ainsi qu’aux colloques et séminaires organisés par le Centre et le Département de réadaptation et gériatrie.",
@@ -2311,7 +2275,7 @@
     "title": "Principal Scientist (Director) Health Economics, Oncology (m/f/d)",
     "company": "MSD",
     "location": "CHE - Zurich - Zurich (The Circle)",
-    "posted_date": "2026-11-18",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -2340,7 +2304,7 @@
     "title": "Manager, Regional Regulatory Lead (EU)",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Zurich, Opfikon, CSL Vifor",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-20",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -2617,7 +2581,7 @@
     "title": "Executive Assistant, Regulatory Affairs",
     "company": "BeiGene",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2685,7 +2649,7 @@
     "title": "Manager, Quality & Regulatory Operations",
     "company": "Danaher",
     "location": "Neuchâtel, Switzerland",
-    "posted_date": "2026-11-05",
+    "posted_date": "2026-11-04",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2744,7 +2708,7 @@
     "title": "Scientist, Tech Ops (f/m/d) - 6 month fixed term",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Bern, Bern, CSL Behring",
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2763,7 +2727,7 @@
     "title": "Principal Scientist, Neuroscience",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-28",
+    "posted_date": "2026-11-27",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2813,7 +2777,7 @@
     "title": "Workforce Strategy Head, Regulatory Affairs",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-24",
+    "posted_date": "2026-11-23",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3102,7 +3066,7 @@
     "title": "Oral Enabling Formulation Technologies Scientist",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-24",
+    "posted_date": "2026-11-23",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -3145,7 +3109,7 @@
     "title": "Collaboration, Innovation & Market Support Scientist, Cell Therapy (f/m/d)",
     "company": "Danaher",
     "location": "Grens, Switzerland",
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -3206,7 +3170,7 @@
     "title": "Scientist, DNA-Encoded Library Chemistry",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-26",
+    "posted_date": "2026-11-25",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3222,7 +3186,7 @@
     "title": "Spatial Biology Data Scientist",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 9,
     "matched_keywords": [
@@ -3433,7 +3397,7 @@
     "title": "Director, Portfolio Analytics",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-26",
+    "posted_date": "2026-11-25",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -3468,7 +3432,7 @@
     "title": "(Senior) Scientist Automation Workflows, Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-27",
+    "posted_date": "2026-11-26",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -3540,7 +3504,7 @@
     "title": "Regulatory Coordinator (12-month contract)",
     "company": "Labcorp",
     "location": "CHE - Geneva - 7 rue Moise-Marcinhes",
-    "posted_date": "2026-11-28",
+    "posted_date": "2026-11-27",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -3562,6 +3526,78 @@
     "score": 4,
     "matched_keywords": [
       "location:remote"
+    ],
+    "deducted_keywords": []
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000164255789": {
+    "description": "As a CO₂ Cooling Control Systems Engineer, you will contribute to the design, development and commissioning of control systems for the CMS Phase-2 detector cooling infrastructure. You will work with PLC and SCADA technologies, including the CERN UNICOS framework, and support control-system installation, testing and commissioning activities. Working with different technical teams, you will gain hands-on experience with industrial control and automation systems in a unique particle-detector environment.\nYour responsibilities\nContribute to the design, development and commissioning of CO₂ cooling control systems for the CMS Phase-2 upgrade.\nSupport hardware installation and cabling, and contribute to PLC and SCADA programming using UNICOS CPC 6.\nParticipate in system testing, troubleshooting and commissioning of controls and process instrumentation.\nPrepare test documentation and support commissioning progress reporting.\nCollaborate with engineers and other technical teams during on-site installation and commissioning activities.\nYour profile\nExposure to PLC programming, experience with Schneider/UNICOS framework is a plus.\nExperience with E-plan or electrical schematics.\nKnowledge of electrical systems, control systems and automation.\nSome exposure to electrical, control or automation systems through studies, projects or internships.\nSkills\nInterest in low-temperature systems or process instrumentation.\nFamiliarity with programming languages such as Python, Structured Text or similar.\nInterest in low-temperature systems and process instrumentation.\nStrong problem-solving skills and ability to work effectively in a multicultural team.\nDemonstrating accountability and willingness to learn and share knowledge.\nSpoken and written English or French, with a commitment to learn the other language.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Electrical Engineering (or a related field) and your highest educational qualification is either a Bachelor's or Master's degree.\nYou have never had a CERN fellow or graduate contract before.\nApplicants without University degree are not eligible.\nApplicants with a PhD are not eligible.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000164255789-co2-cooling-control-system-engineer-ep-dt-dc-2026-268-grae-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000164232724": {
+    "description": "As a CO₂ Cooling Engineer in the CMS team, you will contribute to the installation and commissioning of the high-pressure, low-temperature CO₂ cooling system for the Phase-2 upgrade of the CMS experiment. You will work hands-on with transfer lines, instrumented manifolds and vacuum-insulated components, gaining practical experience in refrigeration, mechanical instrumentation and cooling technologies used in particle detectors.\nYour responsibilities\nSupport the production, installation, connection and commissioning of CO₂ distribution manifolds, detector transfer lines and associated equipment.\nContribute to the design and technical documentation of the CO₂ distribution pipework.\nSupport the technical coordination of installation and commissioning activities for the CMS CO₂ cooling system.\nYour profile\nInitial experience with mechanical systems, piping or mechanical assemblies, gained through studies, projects or internships.\nFamiliarity with CAD systems such as CATIA or equivalent would be an advantage.\nExposure to pipework manufacturing or joining techniques, such as welding or brazing, would be an advantage.\nExposure to cooling or refrigeration systems would be an advantage.\nSkills\nStrong interest in cooling systems, mechanics and hands-on engineering.\nInterest in vacuum systems and related technologies.\nGood teamwork and communication skills.\nSpoken and written English or French, with a commitment to learn the basics of the other language.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Mechanical Engineering (or a related field) and your highest educational qualification is either a Bachelor's or Master's degree.\nYou have never had a CERN fellow or graduate contract before.\nApplicants without University degree are not eligible.\nApplicants with a PhD are not eligible.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000164232724-co2-cooling-engineer-for-cms-ep-cms-ic-2026-267-grae-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/Sobi/postings/744000164235429": {
+    "description": "About the role  \nAs our Head of Product Development and Innovation, you will lead a cross-functional Product Development team and own the technical CMC activities that turn new pharmaceutical assets (biologics and small molecules), in-licensed from or co-developed with external development partners, into approved medicines, guiding them all the way through successful Health Authority (HA) submissions and approvals. \nYou will also be the driving force behind innovation: Creating new and improved dosage forms for existing therapeutic assets, opening the door to new indications, and a better experience for the patience who rely on our therapies. \nThis is a role where scientific depth meets real business impact. You will lead a global team and report to our VP, Head of CMC Science & Technology within Technical Operations.   \nWhat you will do \nOwn the scientific and technical CMC strategy from clinical development onward, delivering the data and documentation that carry small-molecule and biologic products through dossier writing, submission and approval to commercialization. \nSteer technical development strategies, timelines, budgets and risk management, making smart, balanced calls where science and business meet. \nPave the way for regulatory submissions (IND, BLA, NDA) to key global markets (including EMA, FDA, PMDA and ANVISA) with high-quality, compliant documentation, and actively engage with health authorities before and during submission review. \nBuild strong partnerships with external partners (C(D)MOs, CROs) for product development, manufacturing and analytical testing, and with internal partner functions such as Quality and Regulatory. \nTranslate patient and commercial needs for established products into innovative technical solutions and lead resulting formulation development - unlocking new indications, new routes of administration and an improved patient experience. \nInspire and lead a multidisciplinary team spanning Process Development, Analytical Development and Program Management. \nOwn functional resource planning, budget development and oversight, and forecast tracking, turning ambition into an executable plan. \nBe the voice of technical CMC in project governance and cross-functional program meetings, helping to take the right decisions at the highest level. \nRepresent the Science & Technology function in due diligence projects, assessing the technical and CMC aspects of potential assets in scope for acquisitions or licensing (biologics and small molecules) from Phase I to Phase III and helping decide which innovations join our pipeline. \nFoster scientific excellence, innovation and continuous improvement within the function, in close collaboration with the commercial supporting functions (MSAT, ASAT, Packaging Development). \nContribute to building and maintaining a robust, industry-leading intellectual property portfolio.",
+    "external_url": "https://jobs.smartrecruiters.com/Sobi/744000164235429-head-of-global-product-development-and-innovation-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164274979": {
+    "description": "La Direction de l’immobilier recherche, dans le cadre du déploiement de sa stratégie et de la réalisation des objectifs institutionnels en matière de maîtrise des risques, de sécurité, de conformité et de pérennisation du patrimoine immobilier, un ou une responsable des risques immobiliers, en charge du projet visant à assurer la sécurité, la conformité et la qualité des infrastructures hospitalières. À ce titre, vous proposez, définissez et structurez une démarche globale de gestion des risques dans le cadre d’un management d’actifs adapté au patrimoine immobilier dont vous posez les fondations, en lien avec les enjeux de continuité d’exploitation hospitalière, de sécurité des patients et patientes, de conditions d’accueil dignes et de pérennisation des infrastructures. Vous pilotez cette dynamique sous la gouvernance du comité immobilier.\nEn lien avec le Directeur de l’immobilier et en étroite collaboration avec les responsables de la Direction de l'immobilier et d’autres directions de l’institution, vous concevez et maintenez une cartographie des risques, assurant une vision méthodique et exhaustive afin de développer une vision consolidée des risques immobiliers. \nGarant d’une vision intégrée, vous assurez la consolidation du portefeuille des risques et en cartographiez les interdépendances. Vous définissez, puis mettez en œuvre après validation, une méthodologie rigoureuse d’analyse, d’évaluation et de priorisation des risques liés aux infrastructures immobilières. Vous en garantissez la diffusion, l’appropriation et l’application auprès des services et secteurs concernés. Vous participez à la mise en place progressive du management des actifs en y intégrant dès l’origine une approche robuste de gestion des risques immobiliers, fondée sur les principes des normes ISO 55000.\nVous conduisez les analyses de risques et/ou de conformité en lien avec les secteurs du pôle propriétaire. En coordination avec le PMO immobilier, vous proposez une planification des mesures correctives en tenant compte des contraintes financières et opérationnelles.\nVous fournissez un appui méthodologique et organisationnel aux chefs et cheffes de secteur, aux responsables de service et à la Direction de l’immobilier, et participez à la mise à jour des processus. Vous facilitez la coordination entre les différentes parties prenantes, accompagnez le changement et contribuez au développement d’une culture du risque en concertation avec les différentes parties prenantes de l’institution.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164274979-responsable-de-la-gestion-des-risques-immobiliers-et-du-management-des-actifs-100-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164250797": {
+    "description": "En tant que stagiaire au sein de la DRH, vous êtes impliqué ou impliquée dans diverses activités visant à assurer un accueil personnalisé et professionnel des visiteurs, visiteuses et du personnel.\nVous contribuez activement à la gestion quotidienne des tâches administratives, en soutenant l'équipe dans les activités courantes et en apportant votre aide aux différents pôles.\nSelon les besoins, vous pouvez également prendre en charge des missions variées et apporter un soutien essentiel à l'assistanat de direction.\nTout au long de votre formation, vous bénéficiez d'un encadrement personnalisé par nos experts et expertes RH, enrichissant ainsi votre expérience pratique et votre apprentissage des processus essentiels pour garantir la qualité des services offerts par la DRH.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164250797-stage-au-sein-de-la-direction-des-ressources-humaines-100-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164242219": {
+    "description": "Vous participez à la prise en soins des patients au sein d’une unité de médecine en assurant des soins d’hygiène et de confort.\nVous transmettez et documentez toutes les informations nécessaires à la prise en soins des patients dans le dossier patient.\nVous travaillez avec les applications informatiques notamment DPI.\nVous soutenez et suppléez de manière autonome et responsable, les patientes et patients dans les activités de la vie quotidienne.\nSous la responsabilité de l'infirmier ou l'infirmière, vous préparez et distribuez des traitements à la patientèle.\nVous prodiguez des soins et effectuez des actes médicotechniques relevant de la compétence des ASSC.\nVous participez à la gestion des commandes, des stocks de médicaments et des biens de consommation.\nVous participez à appliquer des mesures de promotion de la santé et prévention de la maladie.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164242219-assistant-ou-assistante-en-soins-et-sante-communautaire-90-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164241224": {
+    "description": "Vous assurez le secrétariat d’un professeur responsable d’une unité spécialisée en cardiologie électrophysiologique.\nVous contribuez au bon fonctionnement administratif et organisationnel de l’unité, en apportant un soutien direct au professeur et à son équipe.\nÀ ce titre, vous assurez la gestion quotidienne des activités administratives, la coordination des agendas médicaux et académiques, ainsi que le suivi des dossiers patients et des activités scientifiques.\nVous jouez un rôle essentiel dans la circulation de l’information et la coordination des activités cliniques et académiques, au sein d’un environnement dynamique et exigeant.\nVous assurez également le remplacement de deux secrétariats de professeurs lors des absences et prenez en charge la réalisation ainsi que la vérification des demandes de renseignements médicaux pour le service.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164241224-secretaire-d-un-medecin-responsable-d-unite-au-service-de-cardiologie-70-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164240090": {
+    "description": "Au sein du Service des urgences, vous assurez toutes les tâches administratives en lien avec la prise en charge des patients et patientes au service des urgences. Vous gérez le suivi des dossiers de la patientèle, en vous assurant de leur bonne trajectoire, assurez la numérisation de documents. Vous assurez la réception des appels téléphoniques et l’accueil physique des patientes et patients et/ou de leurs proches.\nVous gérez les dossiers et réclamations de la patientèle et des assurances (suivi, dactylographie des documents, recherche, classement, numérisation) et vous participez au suivi des dossiers pour la facturation. Vous saisissez et mettez à jour les statistiques inhérentes à l'activité. Vous assurez la saisie des affectations, horaires, etc. des médecins des urgences psychiatriques et veillez au suivi régulier des différents soldes.\nVous effectuez la rédaction et la mise en forme de divers documents (correspondances, procès-verbaux, comptes-rendus médicaux, rapports, élaboration/mise à jour de procédures, etc.) et vous effectuez les tâches logistiques telles que les demandes de travaux, la gestion des stocks et la réservation de salles.\nGrâce à votre aisance relationnelle, vous développez un lien de proximité avec vos collègues et vous assurez une continuité de service en assurant la permanence lors des absences. Et plus généralement, votre sens du service fait de vous une personne agile prête à mettre sa polyvalence au service de l’institution pour exercer dans différents services en fonction des besoins.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164240090-secretaire-medicale-ou-medical-au-service-des-urgences-50-a-70-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164241809": {
+    "description": "Vous conduisez des projets numériques complexes, stratégiques ou fortement transversaux, depuis leur cadrage jusqu’à leur mise en œuvre. Pour en garantir la réussite, vous définissez les objectifs, le périmètre, la planification ainsi que les moyens nécessaires à leur réalisation. Vous assurez le pilotage de l’avancement, des ressources, des budgets, des risques, des dépendances et de la qualité, tout en anticipant les difficultés. Vous proposez les arbitrages nécessaires et mettez en œuvre les mesures correctives permettant de sécuriser l’atteinte des objectifs.\nDans le cadre de cette responsabilité, vous mettez en place et animez les instances de gouvernance nécessaires à la bonne conduite des projets, notamment les comités de projet et les comités de pilotage. Vous coordonnez des équipes pluridisciplinaires réunissant des compétences métiers, fonctionnelles et techniques et assurez une communication claire auprès des sponsors, des instances de gouvernance et des différentes parties prenantes. Vous facilitez les arbitrages et veillez à maintenir un alignement permanent entre les objectifs du projet, les besoins métiers et les priorités institutionnelles.\nEn parallèle, vous accompagnez les métiers dans l’analyse de leurs besoins ainsi que dans la transformation de leurs processus et usages. Vous veillez à ce que les solutions mises en œuvre répondent à des besoins clairement identifiés et produisent une valeur concrète pour les professionnels et les professionnelles, ainsi que la patientèle. Vous accordez une attention particulière à l’expérience utilisateur et utilisatrice, à l’adoption des solutions et à la conduite du changement. Enfin, vous favorisez une collaboration étroite entre les métiers et les équipes numériques afin de faire de la DTN-IA un véritable partenaire de la transformation des HUG.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164241809-cheffe-ou-chef-de-projet-en-transformation-numerique-80-a-100-?oga=true",
+    "status": "matched"
+  },
+  "https://www.hays.ch/jobsuche/stellenangebote-jobs-detail-scientist-in-biology--basel-stadt-904513/1": {
+    "external_url": "https://www.hays.ch/jobsuche/stellenangebote-jobs-detail-scientist-in-biology--basel-stadt-904513/1",
+    "status": "matched",
+    "title": "Scientist in Biology(m/f/d)",
+    "company": "Hays Switzerland",
+    "location": "Basel Stadt, Switzerland",
+    "posted_date": "",
+    "department": "",
+    "score": 0,
+    "matched_keywords": [],
+    "deducted_keywords": []
+  },
+  "/job/EMEA-CH-Kanton-Bern-Bern-CSL-Behring/Global-Regulatory-Affairs-CMC-Manager_R-290948": {
+    "description": "At CSL, our work is driven by a simple purpose: to save lives and protect the health of people around the world. We are seeking two GRA CMC Scientists, to be based at either of the following sites: Bern (Switzerland), Waltham (US) or Melbourne (Australia).\n\nYou will play a critical role in developing and executing global Chemistry, Manufacturing and Controls (CMC) regulatory strategies that support the development, registration, and lifecycle management of innovative biologic therapies.\n\nWorking within a highly collaborative global environment, you will partner with technical experts, manufacturing teams, and regulatory colleagues to ensure high-quality, compliant regulatory submissions that enable patients to access life-changing therapies.\n\nYour Responsibilities\n\nDevelop and implement global CMC regulatory strategies for product development programs, clinical trial applications, marketing applications, and post-approval changes.\nCoordinate the preparation, review, and maintenance of CMC regulatory documentation to support global submissions.\nEnsure regulatory dossiers remain accurate, current, and compliant throughout the product lifecycle.\nPartner with cross-functional technical teams to assess manufacturing, facility, equipment, and process changes and determine regulatory impact.\nPrepare and review regulatory content for submissions including marketing applications, clinical trial applications, lifecycle variations, and responses to health authority questions.\nProvide regulatory input into development projects, product quality reviews, risk assessments, and change management activities.\nInterpret evolving global regulatory requirements and assess their impact on products and development programs.\nSupport inspection readiness activities and contribute to continuous improvement of regulatory processes.\nAct as a key regulatory partner within cross-functional project teams, providing CMC expertise and strategic guidance.\n\nYour Qualifications, Skills and Experience\n\nTo be successful in this role you will bring:\nDegree in a scientific discipline such as Biotechnology, Biological Sciences, Chemistry, Pharmacy, or a related field.\n3 years' experience within the biotechnology, pharmaceutical, or related life sciences industry.\nExperience within Regulatory Affairs, CMC, manufacturing, quality, process development, or a related function.\nUnderstanding of regulatory requirements associated with biological medicinal products.\nKnowledge of regulatory frameworks within Australia and experience preparing or contributing to regulatory submissions.\nStrong communication and stakeholder management skills.\nExcellent planning, project management, and organisational abilities to manage competing priorities\nAnalytical thinker with strong problem-solving capability.\nAbility to influence and collaborate across diverse, global teams.\n\nWe are looking forward to receiving your online application. Applications must include a motivation letter and CV, as well as letters of references and diplomas.\n\nAbout CSL Behring\nCSL Behring is a global biotherapeutics leader driven by our promise to save lives. Focused on serving patients’ needs by using the latest technologies, we discover, develop and deliver innovative therapies for people living with conditions in the immunology, hematology, cardiovascular and metabolic, respiratory, and transplant therapeutic areas. We use three strategic scientific platforms of plasma fractionation, recombinant protein technology, and cell and gene therapy to support continued innovation and continually refine ways in which products can address unmet medical needs and help patients lead full lives.\n\nCSL Behring operates one of the world’s largest plasma collection networks, CSL Plasma. Our parent company, CSL, headquartered in Melbourne, Australia, employs 32,000 people, and delivers its lifesaving therapies to people in more than 100 countries.\nTo learn more about CSL, CSL Behring, CSL Seqirus and CSL Vifor  visit https://www.csl.com/ and CSL Plasma at https://www.cslplasma.com/.\n \nOur Benefits\nFor more information on CSL benefits visit How CSL Supports Your Well-being | CSL.\n \nYou Belong at CSL\nAt CSL, Inclusion and Belonging is at the core of our mission and who we are. It fuels our innovation day in and day out. By celebrating our differences and creating a culture of curiosity and empathy, we are able to better understand and connect with our patients and donors, foster strong relationships with our stakeholders, and sustain a diverse workforce that will move our company and industry into the future.\n To learn more about inclusion and belonging visit https://www.csl.com/careers/inclusion-and-belonging\n \nEqual Opportunity Employer\nCSL is an Equal Opportunity Employer. If you are an individual with a disability and need a reasonable accommodation for any part of the application process, please visit https://www.csl.com/accessibility-statement.",
+    "external_url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/EMEA-CH-Kanton-Bern-Bern-CSL-Behring/Global-Regulatory-Affairs-CMC-Manager_R-290948",
+    "status": "matched",
+    "title": "GRA CMC Scientist",
+    "company": "CSL Behring / Vifor",
+    "location": "EMEA, CH, Kanton Bern, Bern, CSL Behring; APAC, AU, Victoria, Melbourne, CSL Limited Melbourne; Americas, US-MA, Waltham, CSL Behring",
+    "posted_date": "2026-11-27",
+    "department": "",
+    "score": 1,
+    "matched_keywords": [
+      "immunology"
     ],
     "deducted_keywords": []
   }
