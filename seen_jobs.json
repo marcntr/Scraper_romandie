@@ -9,7 +9,7 @@
     "keywords": "npp"
   },
   "_generic:Charles River Laboratories": {
-    "keywords": "regulatory"
+    "keywords": "regulatory,scientifique,scientist"
   },
   "_generic:MoonLake Immunotherapeutics": {
     "keywords": "clinical development,medical affairs"
@@ -375,7 +375,7 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-11-30"
+    "cached_at": "2026-12-08"
   },
   "_generic:Release Therapeutics": {
     "keywords": "npp"
@@ -818,7 +818,7 @@
     "deducted_keywords": []
   },
   "_generic:SIB Swiss Institute of Bioinformatics": {
-    "keywords": "bioinformatics,research fellow,scientist"
+    "keywords": "bioinformatics,research fellow"
   },
   "_generic:AliveDx": {
     "keywords": "regulatory,regulatory affairs,scientist"
@@ -1094,7 +1094,7 @@
     "title": "Senior Scientist in Flow Cytometry",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -1116,7 +1116,7 @@
     "title": "Scientist – Oligonucleotide Chemistry & Innovation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -1132,7 +1132,7 @@
     "title": "Lab Scientist, Microscopy",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -1152,7 +1152,7 @@
     "title": "Experienced Clinical Scientist/Medical monitor in neurosciences",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -1170,7 +1170,7 @@
     "title": "Experienced Discovery Scientist in Immunology",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 10,
     "matched_keywords": [
@@ -1194,7 +1194,7 @@
     "title": "Cardio-Renal Discovery & Scientific Strategy Area Leader",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 7,
     "matched_keywords": [
@@ -1215,7 +1215,7 @@
     "title": "\"Principal Scientist siRNA Design",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -1231,7 +1231,7 @@
     "title": "Translational Medicine Director/Associate*- Cardiovascular & Metabolic",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -1255,7 +1255,7 @@
     "title": "Scientist – Assay Data, AI & Workflows",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -1290,7 +1290,7 @@
     "title": "Data Scientist / Engineer - DNA-Encoded Library Technology (DELT)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -1307,7 +1307,7 @@
     "title": "Scientific AI Platform Lead, Data Science, Disease Area X",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -1541,7 +1541,7 @@
     "title": "Senior QC Scientist 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -1572,7 +1572,7 @@
     "title": "Associate Principal Scientist - Analytical Development (Microbial) 80%-100% (m/w/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -1602,7 +1602,7 @@
     "title": "Patent Attorney II",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-10",
+    "posted_date": "2026-11-11",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -1611,11 +1611,6 @@
   "https://api.smartrecruiters.com/v1/companies/AbbVie/postings/3743990016750956": {
     "description": "The Associate Director, Third Party Manufacturing (TPM) Manager will be the main supplier relationship contact person in charge of providing the organization, supervision, strategic initiatives, and technical support necessary to manage supply of designated products.  The role will ensure that high quality product is manufactured in compliance with local and international regulations, and released and delivered according to the established forecasts, schedules, and cost planned. This position also manages projects and programs impacting AbbVie to ensure a cost effective, marketable and manufacturable product and maximizes profitability throughout its life cycle.  Through matrix management of cross functional groups/individuals, the  Associate Director, TPM is responsible for leading various teams without direct authority, providing program management support, and is the primary AbbVie representative to coordinate operations for existing and new products manufactured with the supplier.\nResponsibilities\n•Participate in the negotiation of the Manufacturing Service Agreement and amendments, and ensure compliance with the terms of the agreements. \n\n•Ensure effective planning and material procurement strategies are in place to supply the TPM with the required materials. \n\n•Communicate to the TPM the product forecasts, and agree on manufacturing and delivery schedules. In coordination with Supply Chain and Planning, ensure the supplier delivers the product according to the demand forecasted. \n\n•Actively participate in the development of Financial Operating Plan and Standard process and ensure the financial goals are met\n\n•Coordinate the Steering Committee and monitor that the Virtual Operation Teams meet periodically to evaluate performance, address issues, and if necessary escalate. \n\n•Review status reports and prepare updates for Senior leadership. \n\n•In collaboration with technical and quality teams, periodically review process performance, quality trends, and agree on process improvement plans. \n\n•Establish governance, guidelines, and communication channels. Ensure in coordination with the quality units that the supplier has the required quality systems and documentation to meet regulatory requirements, follow up inspection responses and commitments. \n\n•Coordinate with QA, the annual quality management review and periodic audits of the TPM. Ensure deviations are properly investigated and product disposition decisions are made in a timely manner. Establish performance metrics and periodically track performance. \n\n•Develop, implement and manage the programs or projects such as scope, cost, time and resource management, communication and risk management through the initiating, planning and executing phases of the project.",
     "external_url": "https://jobs.smartrecruiters.com/AbbVie/3743990016750956-associate-director-third-party-manufacturing?oga=true",
-    "status": "matched"
-  },
-  "/job/US---Houston-TX/Director---Senior-Director--Strategic-CAPEX---Investment-Portfolio-Management_R80839": {
-    "description": "Today, Lonza is a global leader in life sciences operating across three continents. While we work in science, there’s no magic formula to how we do it. Our greatest scientific solution is talented people working together, devising ideas that help businesses to help people. In exchange, we let our people own their careers. Their ideas, big and small, genuinely improve the world. And that’s the kind of work we want to be part of.\n \nAs Director / Senior Director, Strategic CAPEX & Investment Portfolio Management, you will shape investment decisions across Lonza’s Specialized Modalities platform. You will lead investment governance, capital planning and portfolio prioritization, helping translate business needs into strategically aligned, financially robust investment proposals.\nWorking closely with sites, Operations, Commercial Development, Engineering, Finance and Global Value Assurance, you will guide investments from initial opportunity assessment through approval and mobilization. You will also maintain portfolio-level oversight through delivery and value realization, ensuring insights inform future capital allocation decisions.\nThe role is to be based in one of the locations: Basel or Visp in Switzerland, Houston or Portsmouth in the US\n \nKey responsibilities:\nLead governance of the Specialized Modalities CAPEX portfolio, including growth investments and major projects requiring Executive Committee approval.\nDrive annual and long-range CAPEX planning, consolidating investment demand across sites and modalities into a transparent, prioritized investment pipeline.\nDevelop capital allocation recommendations for senior leadership, balancing strategic priorities, expected value, risk, affordability, capacity requirements and portfolio interdependencies.\nLead the platform investment governance process from intake through approval, coordinating stage-gate reviews and ensuring proposals are complete and ready for decision.\nIntegrate commercial, operational, engineering, financial, people and risk inputs into coherent business cases, constructively challenging assumptions with the responsible functions.\nPartner with Finance and Global Value Assurance on financial evaluation and scenario analysis, ensuring consistency and comparability across investment proposals.\nSupport sites during early investment development, translating business needs into clear requirements, viable options and approval-ready proposals.\nEnsure continuity across the end-to-end investment lifecycle, establishing clear accountabilities and coordinating structured handovers to E2E Leads and execution teams.\nMonitor portfolio performance against approved business cases, supporting value reviews and escalating material deviations, risks and decisions requiring leadership attention.\nStrengthen portfolio management through standardized tools, data-driven analytics, cross-project learning and continuous improvement of portfolio reporting, forecasting and decision support. Familiarity with AI-enabled approaches is an advantage.\n \nKey requirements:\nRelevant academic background in engineering, finance, business administration, life sciences or a related discipline.\nExperience in investment portfolio management, strategic CAPEX planning, investment governance or capital project strategy within biopharmaceutical manufacturing, or relevant experience from a leading strategy consulting firm advising clients on capital strategy, manufacturing networks, operations or major investments.\nStrong understanding of biopharmaceutical manufacturing and capital investments, with the ability to evaluate technical feasibility, business cases, financial returns and execution considerations. Direct engineering experience is an advantage.\nDemonstrated ability to lead complex investment initiatives through structured governance and approval processes, coordinating cross-functional stakeholders and ensuring high-quality, decision-ready proposals.\nAbility to integrate cross-functional inputs, challenge assumptions constructively and translate complex information into clear executive recommendations.\nExperience working across sites and functions, influencing senior stakeholders and driving alignment within a matrix organization.\nStrong analytical and communication skills, with a structured approach to managing risks, dependencies and competing investment priorities.\nExperience applying digital tools to portfolio reporting, scenario analysis or decision support. Familiarity with AI-enabled approaches is an advantage.\n\nEvery day, Lonza’s products and services have a positive impact on millions of people. For us, this is not only a great privilege, but also a great responsibility. How we achieve our business results is just as important as the achievements themselves. At Lonza, we respect and protect our people and our environment. Any success we achieve is no success at all if not achieved ethically.\nPeople come to Lonza for the challenge and creativity of solving complex problems and developing new ideas in life sciences. In return, we offer the satisfaction that comes with improving lives all around the world. The satisfaction that comes with making a meaningful difference.",
-    "external_url": "https://lonza.wd3.myworkdayjobs.com/Lonza_Careers/job/US---Houston-TX/Director---Senior-Director--Strategic-CAPEX---Investment-Portfolio-Management_R80839",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000161043735": {
@@ -1768,7 +1763,7 @@
     "title": "Associate Principal Scientist - Analytical Project Lead 80-100% (f/m/d)",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-11-15",
+    "posted_date": "2026-11-16",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -1894,7 +1889,7 @@
     "title": "Senior Scientist, Metabolomics",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -1930,7 +1925,7 @@
     "title": "Supply Chain Planning Portfolio Lead",
     "company": "Biogen",
     "location": "Baar, Switzerland",
-    "posted_date": "2026-11-18",
+    "posted_date": "2026-11-19",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -1938,19 +1933,9 @@
       "location:Baar, Switzerland"
     ]
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000162734508": {
-    "description": "Vous souhaitez participer à l’évolution des recherches sur la maladie d’Alzheimer ?\nAfin de renforcer son équipe dynamique, le Centre de la mémoire est à la recherche d'un ou une assistante de recherche clinique en vue de rejoindre son équipe sur divers études cliniques et projets de recherche.\nVous êtes en charge de recruter des participantes et participants pour les projets de recherche et les essais cliniques, mais aussi de les évaluer grâce aux protocoles de passation des questionnaires psychologiques et neuropsychologiques.\nEn lien avec les différents projets, vous administrez et tenez à jour la base de données, collaborez à son analyse qualitative et à l'adaptation des protocoles.\nVous contribuez aux rapports milestones, à la présentation des résultats ainsi qu'à la gestion des queries et SAE.\nVous collaborez au suivi des factures patients en collaboration avec la responsable des finances.\nVous participez aux réunions d’équipe du Centre, à la présentation des cas au Memory board ainsi qu’aux colloques et séminaires organisés par le Centre et le Département de réadaptation et gériatrie.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000162734508-assistant-ou-assistante-de-recherche-clinique-80-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000162731600": {
     "description": "Dans le cadre de votre activité au sein d’une équipe de soin pluridisciplinaire, au sein d’une unité de médecine qui accueille tant de la neurochirurgie que de la neurologie et de l’ophtalmologie, vous accompagnez au quotidien les patients et patientes dans leur parcours de soin.\nL’équipe de la Division privée cherche à renforcer et développer le rôle d’ASSC au sein de ses équipes. Grâce à votre solide capacité à vous positionner et vous êtes capable de développer et renforcer le rôle au sein du service. Vous faites preuve de leadership et contribuer activement à l'évolution des pratiques et à l'amélioration continue des services de la Divisions privée.\nSous délégation et responsabilité du personnel infirmier, vous assistez les patientes et patients dans leurs activités de la vie quotidienne et vous délivrez des soins en vous adaptant à leurs besoins et à leur rythme de vie. Vous communiquez de manière appropriée à la patientèle, vous savez l'écouter et vous savez la rassurer au besoin. Dans un bon esprit de collaboration, vous reportez vos interventions à l’équipe soignante.\nVous effectuez les actes médico-techniques qui relèvent de vos compétences en toute autonomie, comme l’évaluation des signes vitaux, vous mesurez notamment la tension artérielle, préparez les traitements médicamenteux, changez les pansements et pratiquez des injections et prélèvements.\nVous participez activement à la prévention de complications liées à l’hospitalisation en collaboration avec les autres corps professionnels de santé (douleur, prévention escarre, prévention chute et des infections, …), de plus vous la patiente ou le patient dans la préparation de sa sortie et à la préparation du patient ou de la patiente à sa sortie.\nVous assurez l’entretien des appareils, du mobilier, le suivi et la documentation du dossier informatisé de vos patients et patientes et effectuez des activités administratives et logistiques au sein de votre unité en lien avec votre profession soignante.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000162731600-assistant-ou-assistante-en-soins-et-sante-communautaire-a-la-division-privee-80-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000162734329": {
-    "description": "Vous souhaitez participer à l’évolution des recherches sur la maladie d’Alzheimer ?\nAfin de renforcer son équipe dynamique, le Centre de la mémoire est à la recherche d'un ou une assistante de recherche clinique en vue de rejoindre son équipe sur divers études cliniques et projets de recherche.\nVous êtes en charge de recruter des participantes et participants pour les projets de recherche et les essais cliniques, mais aussi de les évaluer grâce aux protocoles de passation des questionnaires psychologiques et neuropsychologiques.\nEn lien avec les différents projets, vous administrez et tenez à jour la base de données, collaborez à son analyse qualitative et à l'adaptation des protocoles.\nVous contribuez aux rapports milestones, à la présentation des résultats ainsi qu'à la gestion des queries et SAE.\nVous collaborez au suivi des factures patients en collaboration avec la responsable des finances.\nVous participez aux réunions d’équipe du Centre, à la présentation des cas au Memory board ainsi qu’aux colloques et séminaires organisés par le Centre et le Département de réadaptation et gériatrie.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000162734329-assistant-ou-assistante-de-recherche-clinique-20-?oga=true",
     "status": "matched"
   },
   "https://careers.iginnovate.com/job/Epalinges-SENIOR-PRINCIPAL-SCIENTIST-DISCOVERY-VD/1449289300/": {
@@ -1970,22 +1955,6 @@
     "deducted_keywords": [
       "location:Epalinges, VD, CH"
     ]
-  },
-  "/job/CHE---Zurich---Zurich-The-Circle/Principal-Scientist--Director--Health-Economics--Oncology--m-f-d-_R424802": {
-    "description": "Job Description\n\nWe have an exciting new opportunity for a Principal Scientist to join our Health Economics and Decision Sciences group in Switzerland and focus on health economic modeling for Oncology products, offering the opportunity to add meaningful scientific and patient impact.\n\nHybrid and flexible work arrangements are possible, consistent with local office and country policies.\n\nAbout the Department\n\nThe Health Economics and Decision Sciences (HEDS) department is part of our company’s Biostatistics and Research Decision Sciences (BARDS) organization.\nBARDS is responsible for strategic design and analysis to enable informed decision making in the discovery, development, and delivery of our company’s innovative products, and is a leader in quantitative scientific methodology and its application to enable the targeting, discovery, development, manufacturing, and marketing of drugs and vaccines for the benefit of patients and global public health.\nIn collaboration with internal and external partners, the BARDS-HEDS department specifically provides strategic and technical leadership to enable patient access, measure and quantify the value of our company’s products, inform internal and external decisions, and shape methodology and external health policy and practice.\nThis position will focus on health economic modeling for oncology products.\n\nWhat you will do:\n\nYou will report to the HEDS Senior Director and provide strategic development and use of industry-leading predictive and economic models to enhance our understanding of disease and to quantify and communicate the value of our Oncology products to patients, providers, and payers.\nServe as the BARDS HEDS lead for one or more Value and Implementation teams to develop health economic, disease, and predictive models to enable business insights for the product.\nUtilize discovery, real world evidence, clinical trial and published data, and publicly available information and tools to provide economic and integrated models to answer key questions in all phases of drug and vaccine development – Phase I through loss of data exclusivity.\nAdvance the use of integrated quantitative approaches, focusing on economic, disease, and predictive modeling and simulation in partnership with other internal groups and external organizations.\nDevelopment and maintenance of health quality global health economic models and tools in-house or in collaboration with external vendors to provide critical business insights and fully demonstrate the value of our company’s products.\nSupport and training of HEDS models and tools to support country/regional team adaptations and communications with external stakeholders.\nDissemination of health economic data via presentations at congresses and publications in scientific journals.\nWork closely with external collaborators (clinical/economic thought leaders, payer/HTA experts, alliance partners) and internal cross-functional teams to ensure that new methodologies, models, and advanced analytics are fully utilized for our products.\nMaintain awareness of external data, modeling methodologies and IT tools to collaborate across relevant internal stakeholders to enhance the company capabilities in health economic modeling, simulation, and data visualization.  \nEnsure sharing of work product and relevant best practices across the enterprise.\n\nEducation\n\nPhD (preferred) or Master’s degree, in Health Economics, Biostatistics, Health Services Research, Actuarial Sciences, Operations Research or a closely related, quantitative field\n\nRequired Experience and Skills:\n\nRelevant work experience in health economics and outcomes research (HEOR) of 5 or more years beyond PhD (or 7 or more years beyond Master’s degree)\nKnowledge and experience in the economic evaluation of Oncology drugs and interventions\nExpertise and solid hands-on experience in the conceptualization, design, development and dissemination of health economic model approaches to enable internal and external decisions\nTrack record of submissions to Health Technology Assessment bodies and research publications in conferences and peer-reviewed journals\nUnderstanding of the market access environment and challenges in the US and key international markets\n\nCompetencies/Skills:\n\nLeadership skills, with experience in managing resources and driving implementation\nStrong interpersonal, organizational and communication skills with ability to interact with individuals from a variety of disciplines\nEye for detail\nCollaborative approach\n\nClosing date for applications: 7th December 2026\n\nAdditional location(s) Compensation Information:\n\nRequired Skills: Actuarial Science, Advanced Analytics, Cost Effectiveness Analysis, Cost Modeling, Health Economic Modeling, Health Economics, Oncology, Outcomes Research, Predictive Modeling, Researching, Stakeholder Relationship Management\n\nPreferred Skills:\n\nCurrent Employees apply HERE\n\nCurrent Contingent Workers apply HERE\n\nSearch Firm Representatives Please Read Carefully \nMerck & Co., Inc., Rahway, NJ, USA, also known as Merck Sharp & Dohme LLC, Rahway, NJ, USA, does not accept unsolicited assistance from search firms for employment opportunities. All CVs / resumes submitted by search firms to any employee at our company without a valid written search agreement in place for this position will be deemed the sole property of our company.  No fee will be paid in the event a candidate is hired by our company as a result of an agency referral where no pre-existing agreement is in place. Where agency agreements are in place, introductions are position specific. Please, no phone calls or emails. \n\nEmployee Status: Regular\n\nRelocation:\n\nVISA Sponsorship:\n\nTravel Requirements:\n\nFlexible Work Arrangements:Hybrid\n\nShift:\n\nValid Driving License:\n\nHazardous Material(s):\n\nJob Posting End Date:12/8/2026\n*A job posting is effective until 11:59:59PM on the day BEFORE the listed job posting end date. Please ensure you apply to a job posting no later than the day BEFORE the job posting end date.",
-    "external_url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/CHE---Zurich---Zurich-The-Circle/Principal-Scientist--Director--Health-Economics--Oncology--m-f-d-_R424802",
-    "status": "matched",
-    "title": "Principal Scientist (Director) Health Economics, Oncology (m/f/d)",
-    "company": "MSD",
-    "location": "CHE - Zurich - Zurich (The Circle)",
-    "posted_date": "2026-11-17",
-    "department": "",
-    "score": 2,
-    "matched_keywords": [
-      "PhD",
-      "oncology"
-    ],
-    "deducted_keywords": []
   },
   "/job/USA---New-Jersey---Rahway/Vice-President--Regulatory-Affairs---CMC-Large-Molecule-and-Device-Quality---Regulatory_R426657": {
     "description": "Job Description\n\nWe are seeking an exceptional leader to serve as Vice President, Regulatory Affairs – CMC Large Molecule and Device Quality & Regulatory, the single point of executive accountability for large molecule Regulatory CMC including Biologics, Vaccines, and devices/ combination products. \n\nThis position reports to the Senior Vice President, Regulatory, Chemistry, Manufacturing and Control (CMC) and Quality Assurance.    \n\nThis role in Research and Development (R&D) operates at the critical intersection of Development, Manufacturing Operations, Science & Technology, Quality, and Supply Chain Management, this executive establishes the regulatory vision and governs end-to-end execution across all development phases from First-in-Human clinical trials through commercial registrations (BLA, MAA, J-NDA).  The role is also accountable for lifecycle management for large molecules and combination products.\n\nLeading a multi-site organization of approximately 200 to 300 regulatory scientists and device quality professionals the Vice President ensures that enterprise pipeline programs spanning monoclonal antibodies, bi-specifics, antibody-drug conjugates (ADCs), vaccines, and device / combination products are advanced with regulatory sciences rigor, speed, and compliance across global commercial markets. \n\nResponsibilities could expand to other technical modalities as the pipeline continues to evolve. Direct reports for this role include Associate Vice Presidents for Biologics and New Modalities, Vaccines, and Devices Quality and Regulatory.\n \nKey Responsibilities:\n\nStrategic Leadership & Regulatory Accountability\nLead establishment of regulatory CMC strategies from clinical through commercial phases for large molecule (biologics and vaccines) and new modalities including monoclonal antibodies, bispecifics, ADCs, and vaccines.   \nEnsure integration of high quality scientific content and control strategies into regulatory filings to enable process robustness and life cycle maintenance.\nProvide leadership and direction for end-to-end global regulatory strategies and quality compliance for drug-device combination products, ensuring compliance with FDA and EU Regulations for autoinjectors, pre-filled syringes, and on-body delivery systems.\nLead oversight for the authoring and delivery of Common Technical Document (CTD) Module 3 and Module 2.3 Quality Overall Summaries across IND, CTA, BLA, MAA, and post-approval filings.\nPartner with Regulatory CMC leadership to support the modernization of regulatory CMC workflows through structured data, component authoring and advanced digital tools.\n\nHealth Authority Interactions & Inspection Readiness\nEnsure effective preparation and engage in Health Authority interactions, and meetings with major regulatory agencies (FDA CDER/CBER, EMA,) while representing the company externally to shape regulatory expectations.\nLead or sponsor utilization of advanced regulatory working groups (such as the FDA Emerging Technology Program and EMA Innovation Task Force) to build early consensus on novel manufacturing and analytical methods.\nPartner with senior Quality leaders on inspection readiness programs, leading the regulatory strategy to prepare for Pre-Approval Inspections (PAIs) and responding to regulatory requests during GMP inspections or audits.\nSponsor ensuring ISO certification and maintenance to enable effective combination product submissions, approvals and inspections. \n\nTeam Building & Talent Development\nBuild, lead, and mentor a high-performing and inclusive regulatory CMC/ device regulatory and quality team of scientists, managers, and experts. \nFoster a culture of innovative thinking and scientific excellence.\nDevelop succession plans and talent pipelines aligned with organizational goals.\nPromote collaboration, knowledge sharing, and continuous learning.\n\nCross-Functional Collaboration & Stakeholder Management\nPartner and ensure effective cross functional collaboration to deliver submissions and approvals with key groups in development (Drug Substance, Pharmaceutical Sciences, Analytical Sciences and Quality Assurance) and Manufacturing, Quality, and Global Supply Chain.\nServe as the primary regulatory partner for Large Molecule and Devices with cross functional leaders and ensure effective review of submissions by cross functional areas to gain alignment on strategy and content.\nCollaborate with Device Engineering and Human Factors teams to ensure design verification, validation, risk management files, and clinical usability assessments are properly embedded into Module 3 and device master files.\nRepresent Regulatory CMC and Device Regulatory and Quality on key development and manufacturing governance forums and lead teams. \nEnsure effective regulatory CMC due diligence assessments, and integration plans for acquisitions, in-licensing and external co-development partnerships.\nEnsure effective collaboration and integration with other areas of Global Regulatory Affairs and Clinical Safety to deliver on submissions and approvals.\n\nTeam and Organizational Resource Management\nManage resources effectively to ensure timely delivery of projects and submissions, while partnering with other leaders in Regulatory CMC to manage budgets and headcount targets. \nOversee leaders and actively manage multiple regulatory submissions ensuring timely delivery, quality, and alignment with business priorities.\nSponsor and collaborate on continuous improvement initiatives across the Regulatory CMC and enterprise to enable effective and efficient utilization of resources to maximize speed to market. \nSponsor continuous improvement of the operating model for regulatory CMC activities in the US and globally to enable efficient regulatory deliverables. \n \nEducation:\nAdvanced degree (Ph.D.) in Pharmaceutics, Chemical Engineering, Chemistry, Biochemistry, or related discipline is highly preferred.\nAlternatively a Master’s degree, PharmD or Bachelor of Science (B.S.) in Pharmacy, Chemical/ Biomedical Engineering, Biochemistry, Chemistry, or a closely related discipline with extensive (+20 years) relevant biopharmaceutical industry experience is acceptable.\n\nRequired Experience and Skills:\nSuccessful applicants would typically have 15 years to 25 yrs of progressive biopharmaceutical industry leadership experience, including 10 to 15 years in regulatory CMC leadership roles at various stages of development and commercialization. \nDemonstrated experience leading regulatory CMC strategy and contributing to the authoring and successful approval of marketing applications (e.g., BLAs, MAAs, J-NDAs, NMPA filings) and lifecycle supplements for biologics or large molecule programs.\nExperience in achieving successful outcomes through formal interactions (FDA and EMA) with major global regulatory agencies.\nStrong technical fluency in biologics drug substance, drug product and analytical for monoclonal antibodies, bispecifics, or ADCs.\nDemonstrated success leading large, multi site organizations across North America and / or Europe.\nExperience leading organizational changes, efficiency improvements or changes in work processes.\nStrong communication, collaboration and consensus building skills, including the ability to articulate complex technical issues clearly to executive leadership and regulatory authorities.\nExcellent business acumen and decision making that demonstrates an ability to translate complex technical and regulatory challenges into pragmatic, risk-mitigated strategies that align with enterprise business objectives.\nCommitment to talent development and building succession depth, championing inclusion, while fostering a culture of technical rigor and continuous learning.\n \nPreferred Experience and Skills:\nDirect leadership experience navigating drug-device combination products, autoinjectors, and pre-filled syringes under US (21 CFR Part 4/820) and EU (MDR 2017/745) requirements.\nDirect leadership experience implementing analytical compara",
@@ -2007,7 +1976,7 @@
     "title": "Manager, Regional Regulatory Lead (EU)",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Zurich, Opfikon, CSL Vifor",
-    "posted_date": "2026-11-20",
+    "posted_date": "2026-11-21",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -2059,7 +2028,7 @@
     "title": "Business Development Director",
     "company": "KBI Biopharma",
     "location": "Switzerland - Plan-les-Ouates",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -2245,7 +2214,7 @@
     "title": "Executive Assistant, Regulatory Affairs",
     "company": "BeiGene",
     "location": "Basel",
-    "posted_date": "2026-11-08",
+    "posted_date": "2026-11-09",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2265,7 +2234,7 @@
     "title": "Regulatory Affairs Consultant (German and French language skills)",
     "company": "Parexel",
     "location": "Switzerland-Remote",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -2282,7 +2251,7 @@
     "title": "Manager, Quality & Regulatory Operations",
     "company": "Danaher",
     "location": "Neuchâtel, Switzerland",
-    "posted_date": "2026-11-07",
+    "posted_date": "2026-11-08",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2341,7 +2310,7 @@
     "title": "Scientist, Tech Ops (f/m/d) - 6 month fixed term",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Bern, Bern, CSL Behring",
-    "posted_date": "2026-11-24",
+    "posted_date": "2026-11-25",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2456,151 +2425,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000163428471-apprentissage-employee-ou-employe-de-commerce-cfc-100-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163399370": {
-    "description": "Vous souhaitez contribuer à l'avancement des connaissances sur la démence et la maladie d'Alzheimer et collaborer avec des spécialistes reconnus dans ce domaine ? Le Centre de la mémoire recherche son ou sa future laborant ou laborantine afin de rejoindre son laboratoire dans le cadre de plusieurs projets de recherche.\nSous la supervision de l'équipe scientifique, vous participez activement au bon fonctionnement du laboratoire et au développement des activités de recherche. Vous veillez au respect des procédures, des protocoles expérimentaux ainsi que des normes de qualité, d'hygiène et de sécurité en vigueur.\nDans le cadre de vos missions, vous assurez la réception, le tri, le traitement et la préparation des prélèvements biologiques. Vous réalisez notamment les opérations d'aliquotage, de décantage manuel ou automatisé et veillez à garantir la qualité pré-analytique des échantillons en signalant toute non-conformité détectée.\nVous préparez les réactifs, les solutions et le matériel nécessaires aux analyses et aux expériences. Vous effectuez des manipulations de laboratoire variées dans les domaines des sciences biomédicales, biologiques ou chimiques, notamment des analyses, dosages, titrages, identifications, synthèses et autres expérimentations selon les protocoles établis. Vous participez également à la mise au point, à l'adaptation et à l'amélioration de méthodes et de techniques analytiques dans le cadre des projets de recherche du Centre.\nVous contribuez à la collecte, au traitement, à l'analyse critique et à l'interprétation des résultats expérimentaux. Vous participez à l'élaboration de rapports scientifiques, à la présentation des résultats ainsi qu'à la réalisation de représentations statistiques ou graphiques lorsque cela est nécessaire.\nVous assurez l'installation, l'utilisation, le contrôle et la maintenance de premier niveau des équipements du laboratoire. Vous veillez à l'entretien des instruments et de votre espace de travail afin de garantir des conditions optimales pour les activités de recherche.\nEnfin, vous prenez part aux activités nécessaires au maintien de l'accréditation et du système qualité du laboratoire, notamment dans le cadre des audits, de la gestion documentaire, de la traçabilité des échantillons et du classement des documents. Vous contribuez ainsi à la qualité et à la fiabilité des travaux menés par le Centre de la mémoire.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000163399370-laborant-ou-laborantine-100-?oga=true",
-    "status": "matched"
-  },
-  "https://www.michaelpage.ch/de/job-detail/business-development-manager-schweiz-wohnungswirtschaft/ref/jn-092026-7094364?lang=en": {
-    "external_url": "https://www.michaelpage.ch/de/job-detail/business-development-manager-schweiz-wohnungswirtschaft/ref/jn-092026-7094364?lang=en",
-    "status": "ignored",
-    "title": "Business Development Manager Schweiz - Wohnungswirtschaft",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-rh-mission-de-6-mois/ref/jn-112026-7151218?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-rh-mission-de-6-mois/ref/jn-112026-7151218?lang=en",
-    "status": "matched",
-    "title": "Spécialiste RH - mission de 6 mois",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-payroll/ref/jn-112026-7149284?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-payroll/ref/jn-112026-7149284?lang=en",
-    "status": "matched",
-    "title": "Spécialiste Payroll",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-paie-80-100/ref/jn-112026-7145840?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-paie-80-100/ref/jn-112026-7145840?lang=en",
-    "status": "matched",
-    "title": "Spécialiste Paie - CDD",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-assurances-rc-internationale-fr-eng/ref/jn-102026-7131578?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-assurances-rc-internationale-fr-eng/ref/jn-102026-7131578?lang=en",
-    "status": "matched",
-    "title": "Spécialiste Assurances RC Internationale FR / ENG 80% - 100% (m / f)",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/job-detail/senior-global-regulatory-affairs-leader/ref/jn-102026-7123784": {
-    "external_url": "https://www.michaelpage.ch/job-detail/senior-global-regulatory-affairs-leader/ref/jn-102026-7123784",
-    "status": "ignored",
-    "title": "Senior Global Regulatory Affairs Leader (a)",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-rh-mission-temporaire/ref/jn-102026-7138059?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-rh-mission-temporaire/ref/jn-102026-7138059?lang=en",
-    "status": "ignored",
-    "title": "Spécialiste RH",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-qualification-qa/ref/jn-102026-7132926?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-qualification-qa/ref/jn-102026-7132926?lang=en",
-    "status": "ignored",
-    "title": "Spécialiste Qualification QA",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/job-detail/client-portfolio-manager-investment-associate/ref/jn-092026-7101747": {
-    "external_url": "https://www.michaelpage.ch/job-detail/client-portfolio-manager-investment-associate/ref/jn-092026-7101747",
-    "status": "ignored",
-    "title": "Client Portfolio Manager / Investment Associate",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-salaires-mission-temporaire/ref/jn-102026-7120040?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-salaires-mission-temporaire/ref/jn-102026-7120040?lang=en",
-    "status": "ignored",
-    "title": "Spécialiste Salaires - mission temporaire",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
   "/job/Basel/Subject-Matter-Expert-Oral-Enabling-Formulation-Technologies_202606-116081-1": {
     "description": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections,  where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters.\n\nThe Position\nIn Roche’s Pharmaceutical Research and Early Development organization (pRED), we make transformative medicines for patients in order to tackle some of the world’s toughest unmet healthcare needs. At pRED, we are united by our mission to transform science into medicines. Together, we create a culture defined by curiosity, responsibility, and humility, where our talented people are empowered and inspired to bring forward extraordinary life-changing innovation at speed.\n \nTherapeutic Modalities (TMo) organization is accountable for translating disease biology into high-quality drug candidates across small molecules, large molecules, oligonucleotides, and genomic medicines. By integrating deep modality expertise with cross-disciplinary collaboration, TMo drives innovation within and across platforms to enable differentiated, sustainable therapeutic impact.\n\nWe are CMC experts and build our strength on a broad diversity of technical expertise in chemistry, formulation design, material science, and analytical chemistry, delivering and innovating in the space of small molecules, peptides, and nucleic acid based medicines. \n\nThe Oral Enabling Formulation Technologies Scientist is a high-impact technical leadership role focused on overcoming the challenges of poorly soluble or poorly permeable drug candidates. You will lead the strategy, design, and execution of advanced formulation platforms to drive our pipeline from discovery through clinical proof-of-concept.\n\nThe Opportunity\nLead the preclinical formulation strategy by designing and executing advanced oral enabling strategies - such as Amorphous Solid Dispersions (ASDs) and Lipid-Based Formulations (LBFs) - to maximize exposure and solve delivery challenges for complex, poorly soluble, and Beyond-Rule-of-5 molecules\nAct as the primary Drug Product lead within cross-functional research teams, guiding the end-to-end scientific strategy from early discovery through candidate selection. Represent CMC/formulation in scientific governance to directly influence candidate progression decisions\nConduct rigorous physicochemical and biopharmaceutical developability assessments to identify molecular property risks early and guide medicinal chemistry design\nIntegrate novel enabling technologies, biopharmaceutical modeling, and digital/AI tools into preclinical workflows to accelerate formulation screening and predict in vivo performance\nServe as a go-to subject matter expert in pCMC, advising project teams and helping shape best practices in oral enabling technologies across complex synthetic molecules\n\nWho You Are\nYou hold a PhD in Pharmaceutical Technology, Chemistry, or a related field with 5+ years of industry experience in pharma or biotech, OR a Master’s degree with 8+ years of relevant industry experience\nYou bring a strong track record developing and characterizing amorphous solid dispersions (ASDs) for small molecules in a preclinical discovery or early development setting\nYou possess a deep physicochemical and biopharmaceutical understanding of poorly soluble, poorly permeable, and bRo5 drug candidates, with demonstrated success overcoming oral absorption barriers in vivo\nYou have proven experience driving complex preclinical workstreams in a matrix environment, managing cross-functional deliverables, and communicating scientific recommendations clearly to senior stakeholders and decision-making forums\nHands-on experience with spray drying (e.g., lab-scale SDD screening and characterization), alongside familiarity with biopharmaceutical modeling tools (e.g., PBBM/PBPK) or AI-assisted formulation workflows is a plus\n\nAt Roche, we aim high to deliver life-changing healthcare solutions. If you’re ready to make a meaningful impact on patients and healthcare systems worldwide, this is the place for you. \n\n \n \n\nWho we are\nA healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products. We empower each other to explore new possibilities, foster creativity, and keep our ambitions high, so we can deliver life-changing healthcare solutions that make a global impact.\n\nLet’s build a healthier future, together.\n\nRoche is an Equal Opportunity Employer.",
     "external_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Subject-Matter-Expert-Oral-Enabling-Formulation-Technologies_202606-116081-1",
@@ -2608,7 +2432,7 @@
     "title": "Oral Enabling Formulation Technologies Scientist",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2662,35 +2486,12 @@
     "title": "Scientist, DNA-Encoded Library Chemistry",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-11-26",
     "department": "",
     "score": 2,
     "matched_keywords": [
       "PhD",
       "drug discovery"
-    ],
-    "deducted_keywords": []
-  },
-  "/job/Basel-City/Spatial-Biology-Data-Scientist_REQ-10092088": {
-    "description": "Salary Range:CHF102,200.00 - CHF189,800.00\n\n \nJob Description SummaryLocation: Basel - Onsite\n#LI-Onsite\nThis role will offer relocation assistance\n\nThe Immunology Data Science and Molecular Pathology teams in Biomedical Research at Novartis work at the intersection of multi-omic spatial profiling, digital pathology, and advanced spatial & imaging AI models. We are recruiting a data scientist with deep expertise in spatial data analysis (imaging and/or spatial transcriptomics), experience with extracting biological insights from such data, and a strong interest in translational research.\n\nThe role will apply AI models and develop analysis pipelines for spatial profiling data. The scientist will become part of a multidisciplinary team of pathologists, data scientists, technology experts, and drug discovery teams to generate and test hypotheses, identify pathogenic mechanisms, and help discover biomarkers and clinically relevant biological features. In addition to contributing to individual drug discovery programs, the scientist will help shape the organization's spatial biology and digital pathology strategy, ensuring that emerging technologies, data standards and analytical capabilities enable integrated, scalable and AI-ready approaches to understanding tissue biology.\n\n \nJob Description\nKey responsibilities: \nDesign and contribute to spatial biology studies addressing biological and translational questions from drug discovery projects.\nDevelop analysis approaches, best practices and computational pipelines for spatial profiling data, including multiplexed imaging and spatial transcriptomics.\nModify and apply AI approaches to extract biologically meaningful insights from complex multimodal datasets.\nSupport the onboarding, assessment, and use of spatial data analysis methods, platforms and databases.\nStay current with advances in spatial profiling data analysis and AI modeling, propose and test new methods, work in close collaboration with data scientists to harmonize analytical approaches.\nWork closely with pathology and biology experts to ensure spatial findings are interpreted in their appropriate morphological and disease context.\nSupport scientific publications and present at external and internal conferences. \n\nRequirements \nPh.D. in Machine Learning, Computational Biology or related field. Candidates with MSc in Machine Learning, Computational Biology or related field, with 4+ years of relevant industry experience will also be considered.\nExperience with spatial transcriptomics, spatial proteomics, multiplex tissue imaging, digital pathology and/or related tissue-based technologies.\nHands-on experience with common data analysis frameworks and data formats, and with standard image analysis tools used in pathology labs.\nExcellent programming skills both in python and R; openness to learning new tools and technologies; familiarity with models and harnesses for AI-assisted coding.\nStrong communication and collaboration skills with the ability to communicate complex data insights and recommendations to cross-functional teams.\nDemonstrated contribution to biological interpretation of spatial profiling data, including scientific publications and conferences. \n\nRewards \nAt Novartis, we’re committed to reimagining medicine together - and rewarding the people who make it happen. \n \nThe rewards of being part of our team go far beyond base pay and incentives. We also offer a variety of competitive benefits in kind to help you thrive personally and professionally, such as insurance plans, retirement plans, wellbeing resources and global recognition programs. In addition, we provide flexible and hybrid working options, where possible, and a minimum of 14 weeks paid parental leave. \n \nExpected Annual Base Salary Range for role: \nSwitzerland: 102,200.00 - 189,800.00 CHF Annual\n \nThe salary offered is determined based on gender-neutral objectives, such as relevant skills, competencies and experience in accordance with the Novartis pay setting policy and upon joining Novartis will be reviewed periodically.  \n \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. Further details will be provided during the application process.  \n \nPay equity is a fundamental principle of our employment policy and reflects our commitment to create a diverse, equitable and inclusive environment that treats all employees with dignity and respect, as outlined in our Code of Ethics. \n \nRead our brochure to learn more about our global total rewards offering: https://www.novartis.com/sites/novartis_com/files/novartis-life-handbook.pdf  \nNote: Benefits and compensation may vary by country and are subject to local legal requirements, including provisions of collective bargaining agreements where applicable. A full overview of your compensation package, including any relevant collective bargaining agreement details applicable to your role based on your employment location and Novartis employer entity, will be communicated separately to you during the application process.    \n \nCommitment to Diversity and Inclusion / EEO paragraph: \nNovartis is committed to building an outstanding, inclusive work environment and diverse teams’ representative of the patients and communities we serve. \n \nWhy Novartis: Helping people with disease and their families takes more than innovative science. It takes a community of smart, passionate people like you. Collaborating, supporting and inspiring each other. Combining to achieve breakthroughs that change patients’ lives. Ready to create a brighter future together? https://www.novartis.com/about/strategy/people-and-culture \nBenefits and Rewards: Read our handbook to learn about all the ways we’ll help you thrive personally and professionally: https://www.novartis.com/careers/benefits-rewards  \n\n \nSkills DesiredArtificial Intelligence (AI), Biostatistics, Change Management, Curious Mindset, Data Governance, Data Literacy, Data Quality, Data Science, Data Visualization, Deep Learning, Generative AI, Graph Algorithms, Learning Agility, Logistic Regression Models, Machine Learning (ML), Machine Learning Algorithms, Neuro-Linguistic Programming (NLP), Pandas Python Library, Python (Programming Language), R Programming, Stakeholder Engagement, Statistical Analysis, Structured Query Language (SQL), Time Series Analysis",
-    "external_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Spatial-Biology-Data-Scientist_REQ-10092088",
-    "status": "matched",
-    "title": "Spatial Biology Data Scientist",
-    "company": "Novartis",
-    "location": "Basel (City)",
-    "posted_date": "2026-11-24",
-    "department": "",
-    "score": 9,
-    "matched_keywords": [
-      "MSc",
-      "computational biology",
-      "digital pathology",
-      "drug discovery",
-      "immunology",
-      "proteomics",
-      "spatial biology",
-      "spatial transcriptomics",
-      "translational research"
     ],
     "deducted_keywords": []
   },
@@ -2862,7 +2663,7 @@
     "title": "Director, Portfolio Analytics",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-11-26",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2892,7 +2693,7 @@
     "title": "(Senior) Scientist Automation Workflows, Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-26",
+    "posted_date": "2026-11-27",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -2959,7 +2760,7 @@
     "title": "Regulatory Coordinator (12-month contract)",
     "company": "Labcorp",
     "location": "CHE - Geneva - 7 rue Moise-Marcinhes",
-    "posted_date": "2026-11-27",
+    "posted_date": "2026-11-28",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -3014,11 +2815,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000164241224-secretaire-d-un-medecin-responsable-d-unite-au-service-de-cardiologie-70-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164240090": {
-    "description": "Au sein du Service des urgences, vous assurez toutes les tâches administratives en lien avec la prise en charge des patients et patientes au service des urgences. Vous gérez le suivi des dossiers de la patientèle, en vous assurant de leur bonne trajectoire, assurez la numérisation de documents. Vous assurez la réception des appels téléphoniques et l’accueil physique des patientes et patients et/ou de leurs proches.\nVous gérez les dossiers et réclamations de la patientèle et des assurances (suivi, dactylographie des documents, recherche, classement, numérisation) et vous participez au suivi des dossiers pour la facturation. Vous saisissez et mettez à jour les statistiques inhérentes à l'activité. Vous assurez la saisie des affectations, horaires, etc. des médecins des urgences psychiatriques et veillez au suivi régulier des différents soldes.\nVous effectuez la rédaction et la mise en forme de divers documents (correspondances, procès-verbaux, comptes-rendus médicaux, rapports, élaboration/mise à jour de procédures, etc.) et vous effectuez les tâches logistiques telles que les demandes de travaux, la gestion des stocks et la réservation de salles.\nGrâce à votre aisance relationnelle, vous développez un lien de proximité avec vos collègues et vous assurez une continuité de service en assurant la permanence lors des absences. Et plus généralement, votre sens du service fait de vous une personne agile prête à mettre sa polyvalence au service de l’institution pour exercer dans différents services en fonction des besoins.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164240090-secretaire-medicale-ou-medical-au-service-des-urgences-50-a-70-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164241809": {
     "description": "Vous conduisez des projets numériques complexes, stratégiques ou fortement transversaux, depuis leur cadrage jusqu’à leur mise en œuvre. Pour en garantir la réussite, vous définissez les objectifs, le périmètre, la planification ainsi que les moyens nécessaires à leur réalisation. Vous assurez le pilotage de l’avancement, des ressources, des budgets, des risques, des dépendances et de la qualité, tout en anticipant les difficultés. Vous proposez les arbitrages nécessaires et mettez en œuvre les mesures correctives permettant de sécuriser l’atteinte des objectifs.\nDans le cadre de cette responsabilité, vous mettez en place et animez les instances de gouvernance nécessaires à la bonne conduite des projets, notamment les comités de projet et les comités de pilotage. Vous coordonnez des équipes pluridisciplinaires réunissant des compétences métiers, fonctionnelles et techniques et assurez une communication claire auprès des sponsors, des instances de gouvernance et des différentes parties prenantes. Vous facilitez les arbitrages et veillez à maintenir un alignement permanent entre les objectifs du projet, les besoins métiers et les priorités institutionnelles.\nEn parallèle, vous accompagnez les métiers dans l’analyse de leurs besoins ainsi que dans la transformation de leurs processus et usages. Vous veillez à ce que les solutions mises en œuvre répondent à des besoins clairement identifiés et produisent une valeur concrète pour les professionnels et les professionnelles, ainsi que la patientèle. Vous accordez une attention particulière à l’expérience utilisateur et utilisatrice, à l’adoption des solutions et à la conduite du changement. Enfin, vous favorisez une collaboration étroite entre les métiers et les équipes numériques afin de faire de la DTN-IA un véritable partenaire de la transformation des HUG.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000164241809-cheffe-ou-chef-de-projet-en-transformation-numerique-80-a-100-?oga=true",
@@ -3046,7 +2842,7 @@
     "title": "Principal Scientist, Neuroscience",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-27",
+    "posted_date": "2026-11-28",
     "department": "",
     "score": 13,
     "matched_keywords": [
@@ -3105,7 +2901,7 @@
     "title": "Strategy and Portfolio Leader - Early Development",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -3121,7 +2917,7 @@
     "title": "Director, International Medical Affairs, Rheumatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -3154,7 +2950,7 @@
     "title": "Principal Scientist, Data Operations",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3287,34 +3083,6 @@
     ],
     "deducted_keywords": []
   },
-  "https://www.michaelpage.ch/job-detail/investor-relations-business-development-private-markets/ref/jn-112026-7152306": {
-    "external_url": "https://www.michaelpage.ch/job-detail/investor-relations-business-development-private-markets/ref/jn-112026-7152306",
-    "status": "matched",
-    "title": "Investor Relations & Business Development - Private Markets",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/de/job-detail/junior-business-development-baubranche/ref/jn-122026-7157600?lang=en": {
-    "external_url": "https://www.michaelpage.ch/de/job-detail/junior-business-development-baubranche/ref/jn-122026-7157600?lang=en",
-    "status": "matched",
-    "title": "Junior Business Development - Baubranche",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
   "/job/Basel/Head-of-Digital-Portfolio---Value-Management---Group-Finance_202612-130809-2": {
     "description": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections,  where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters.\n\nThe Position\nRoche Digital Technology (RDT) powers Roche’s future through AI, data, and scalable tech innovation to drive breakthroughs for patients worldwide. ASPIRE is the enterprise-wide initiative modernizing core IT infrastructure and operations via SAP S/4HANA. Spanning finance, procurement, manufacturing, and supply chain, the team replaces fragmented legacy systems with harmonized, user-centric solutions that boost agility and end-to-end data visibility.\n\nGroup Finance is at the forefront of driving enterprise-wide transformation by integrating digital, data, automation, and AI capabilities across financial operations. Working in close partnership with RDT, ASPIRE, and other enterprise functions, our department fosters a disciplined, value-oriented culture to ensure technology investments deliver measurable business impact and enable strategic decision-making across the organization.\n\nAs the Head of Digital Portfolio & Value Management, you will establish and operate the Group Finance digital portfolio-management and governance model. In this pivotal leadership role, you will provide an integrated view of the Finance digital landscape—spanning investments, dependencies, risks, and benefits realization—to ensure initiatives are strategically aligned, transparently prioritized, adequately resourced, and effectively governed for the CFO, Finance Leadership Team, and relevant governance forums.\n\nThe Opportunity\nIn this role, you will drive end-to-end portfolio strategy, governance, and value realization across Group Finance through the following key responsibilities:\n\nLead End-to-End Portfolio Strategy & Management: Direct demand intake, assessment, prioritization, sequencing, investment planning, and optimization to align the actively managed portfolio and digital roadmap with Group Finance strategy and broader enterprise priorities.\nMaintain Landscape Visibility & Manage Interdependencies: Oversee an integrated, transparent view of all material Finance digital, data, AI, automation, and business-system initiatives while actively managing resource constraints, risks, and delivery interdependencies across Finance, RDT, ASPIRE, and other enterprise functions.\nDesign & Operate Finance Digital Governance: Implement and continuously refine the governance model—including decision rights, forums, accountabilities, standards, escalation mechanisms, and clear boundaries between central framework ownership and federated delivery across Finance and RDT.\nEstablish Prioritization & Decision-Support Frameworks: Define clear prioritization criteria balancing strategic alignment, business value, feasibility, risk, compliance, adoption readiness, and capacity, while preparing executive updates and portfolio reviews for the CFO, Finance Leadership Team, and enterprise governance bodies.\nDrive Business-Case Discipline & Investment Standards: Set consistent standards for investment planning, business cases, benefit definitions, value tracking, and post-implementation reviews, challenging and supporting sponsors to define credible outcomes, costs, assumptions, risks, and delivery plans.\nEnable & Monitor Benefits Realization: Track measurable enablement of approved digital-investment benefits throughout the initiative lifecycle (while requesting Group Finance Business Functions retain accountability for value realization), initiating corrective actions when outcomes are at risk and reporting transparently on delivered value.\nFoster Strategic Stakeholder Partnerships: Act as a trusted partner to Finance leaders, RDT, and transformation teams on portfolio planning, funding, and capacity needs, ensuring effective delivery of major initiatives and cultivating a value-oriented portfolio culture.\n\nWho You Are\nTo succeed in this leadership role, you will bring a strong blend of strategic portfolio expertise, financial business acumen, and executive influence:\n\nExtensive Portfolio & Governance Experience: Significant experience in digital portfolio management, transformation governance, investment management, strategy execution, or enterprise PMO leadership.\nFinance & Digital Acumen: Good understanding of business processes and the application of digital, data, automation, and AI capabilities within a Finance environment.\nProven Value-Realization Expertise: Demonstrated experience developing business cases, prioritization frameworks, and value-realization approaches.\nExecutive Stakeholder Management: Excellent executive communication, influencing, conflict-resolution, and stakeholder-management skills across complex, cross-functional environments.\nStrategic Synthesis & Advisory Skills: Proven ability to translate complex portfolio information into clear strategic choices and actionable recommendations for senior leadership.\n\nReady for the next step? We look forward to hearing from you. Apply now to discover this exciting opportunity!\n\n \n \n\nWho we are\nA healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products. We empower each other to explore new possibilities, foster creativity, and keep our ambitions high, so we can deliver life-changing healthcare solutions that make a global impact.\n\nLet’s build a healthier future, together.\n\nRoche is an Equal Opportunity Employer.",
     "external_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Head-of-Digital-Portfolio---Value-Management---Group-Finance_202612-130809-2",
@@ -3327,7 +3095,7 @@
     "title": "Research Scientist II – Mammalian Cell Engineering",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-03",
+    "posted_date": "2026-12-04",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3343,7 +3111,7 @@
     "title": "Director, International Medical Affairs, Cell Therapy",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-12-03",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -3390,7 +3158,7 @@
     "title": "Product Management Operations Intern (6 months, Spatial Biology)",
     "company": "Bio-Techne / Lunaphore",
     "location": "Tolochenaz, Switzerland",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-12-03",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -3408,7 +3176,7 @@
     "title": "Director, International Medical Affairs, Dermatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -3418,11 +3186,6 @@
       "medical affairs"
     ],
     "deducted_keywords": []
-  },
-  "/job/Ljubljana/Podatkovni-znanstvenik---svetnik--m--d----Associate-Director--Data-Science---Artificial-Intelligence--m-f-d-_REQ-10089748": {
-    "description": "Salary Range:€67,130.00 - €124,670.00\n\n \nJob Description Summary#LI-Hybrid\nLocation: Ljubljana, Slovenia / Barcelona, Spain\n\nVas navdušuje uporaba podatkovne znanosti in umetne inteligence za reševanje kompleksnih poslovnih izzivov in doseganje merljivega učinka?\n\nKot Podatkovni znanstvenik – svetnik (Associate Director, Data Science & Artificial Intelligence) boste sodelovali z različnimi poslovnimi področji, da bi razumeli kompleksne in ključne izzive ter jih pretvorili v celovite analitične pristope. Združevali boste učinkovito upravljanje podatkov, statistične metode, strojno učenje in umetno inteligenco z namenom pridobivanja uporabnih vpogledov, avtomatizacije ponovljivih procesov ter prispevanja k reševanju še neizpolnjenih medicinskih potreb.\n\nSodelovali boste pri upravljanju življenjskega cikla podatkov na ravni podjetja, od njihovega pridobivanja ali ustvarjanja, obogatitve in uporabe do hrambe in umika, ter zagotavljali razpoložljivost uporabnih, kakovostnih in točnih podatkov skozi njihov celoten življenjski cikel.\n\nV sodelovanju z deležniki iz različnih delov organizacije boste kompleksne analitične ugotovitve pretvarjali v prepričljive poslovne vpoglede z učinkovito vizualizacijo, predstavitvami in podajanjem vsebin v ustreznem kontekstu. Samostojno boste sodelovali pri oblikovanju strategije, upravljanju proračunov, usklajevanju projektov ter zagotavljanju ustreznih virov na svojem področju odgovornosti.\n-------------------------------\nAre you passionate about using Data Science and Artificial Intelligence to solve complex business problems and make a measurable impact?\n\nAs Associate Director, Data Science & Artificial Intelligence, you will work across business domains to understand complex and critical challenges and translate them into integrated analytical approaches. You will combine effective data management, statistical methods, machine learning and Artificial Intelligence to generate actionable insights, automate repeatable processes and contribute to solving unmet medical needs.\n\nYou will help manage the lifecycle of enterprise data from acquisition or creation through enrichment, consumption, retention and retirement, supporting the availability of useful, clean and accurate data throughout its lifecycle.\n\nWorking with stakeholders across the organization, you will translate complex analytical findings into compelling business insights through effective visualization, presentations and contextual storytelling. You will independently help shape strategy, manage budgets, coordinate projects and ensure appropriate resourcing within your area of responsibility.\n\nWhere the role has people-management responsibility, you will empower, guide, coach and develop the team.\n\n \nJob Description\nVaše ključne odgovornosti:\nPreoblikovanje načina reševanja kompleksnih poslovnih izzivov z učinkovitim upravljanjem podatkov, podatkovno znanostjo, umetno inteligenco, statističnimi metodami in strojnim učenjem.\nPretvarjanje kompleksnih analitičnih ugotovitev v jasna priporočila za poslovne uporabnike ter uporaba učinkovite vizualizacije in pripovedovanja zgodb s podatki za vplivanje na strateške odločitve, tudi na ravni višjega poslovnega vodstva.\nVzpostavljanje učinkovitih pristopov k upravljanju podatkov za analitične namene ter prispevanje k razvoju zmogljivosti družbe Novartis na področju upravljanja podatkov in podatkovne znanosti.\nUsklajevanje in določanje prioritet pri razporejanju virov med ključnimi pobudami ter proaktivno upravljanje spreminjajočih se zahtev, pričakovanj deležnikov, operativnih tveganj in konkurenčnih prioritet.\nSodelovanje z internimi deležniki, medfunkcijskimi ekipami, zunanjimi partnerji in institucijami pri reševanju ključnih poslovnih izzivov ter prepoznavanju priložnosti za izboljšanje operativne učinkovitosti in inovacije.\nOcenjevanje nastajajočih tehnologij, znanstvene programske opreme, orodij za vizualizacijo in računalniških pristopov ter izbira ustreznih orodij, podatkovnih virov in analitičnih tehnik za širok nabor poslovnih vprašanj.\nZagotavljanje agilnega svetovanja in raziskovalnih analiz za nujne in nestandardne poslovne izzive ter samostojno prepoznavanje relevantnih znanstvenih raziskav in uporaba ustreznih metodologij pri reševanju poslovnih izzivov.\nPrispevanje k zunanji znanstveni skupnosti z znanstvenimi objavami, ki so bile predmet strokovnega recenzentskega postopka, sodelovanjem na strokovnih konferencah in v relevantnih medpanožnih delovnih skupinah.\nZagotavljanje poglobljenega znanstvenega in tehničnega strokovnega znanja. Opolnomočanje in razvoj zaposlenih, zagotavljanje mentorstva ter ustvarjanje okolja, ki podpira učinkovito izmenjavo znanja, razvoj in uspešnost.\nZagotavljanje skladnosti aktivnosti z veljavnimi zahtevami na področju kakovosti, etike, zdravja, varnosti in okolja ter veljavnimi odgovornostmi glede poročanja v zvezi z izdelki.\n\nZaželene izkušnje:\nIzbira in izvajanje ustreznih strategij upravljanja podatkov in podatkovne znanosti za relevantne programe.\nDoseganje ustreznih kontrolnih mejnikov programov upravljanja podatkov in napredne analitike ter pridobivanje potrebnih odobritev v okviru upravljavskih procesov.\nUspešno doseganje dogovorjenih ključnih kazalnikov uspešnosti (KPI) ter ciljev programov upravljanja podatkov in napredne analitike.\n\nNagrajevanje: \nV Novartisu smo zavezani k soustvarjanju prihodnosti medicine ter priznavanju in nagrajevanju ljudi, ki to omogočajo. \n \nPričakovani letni osnovni razpon plače za delovno mesto:  \nSlovenija: 67.130€ - 124.670€\n\nOsnovna plača se določa na podlagi vnaprej opredeljenih in transparentnih kriterijev, kot so relevantne veščine, kompetence in izkušnje, ne glede na spol, ter v skladu z Novartisovo politiko določanja plač. Po zaposlitvi v Novartisu se plača periodično pregleda v skladu z internimi akti in postopki. \n \nPlačna enakost je temeljno načelo naše kadrovske politike in odraža našo zavezo k ustvarjanju raznolikega, pravičnega in vključujočega okolja, ki vse zaposlene obravnava dostojanstveno in spoštljivo, kot je opredeljeno v našem Kodeksu etike. \n \nPoleg osnovne letne bruto plače so zaposleni upravičeni tudi do spodaj navedenih ugodnosti: \nLetni bonus, ki pripada vsakemu zaposlenemu: 15% letne plače.\nRegres za dopust: Leta 2025 je znašal 2.496 € (neto). Za leto 2026 znaša 2.678,28 € (neto). \nNagrada za poslovno uspešnost: Leta 2025 je znašala 2.538,64 € (bruto), skupaj z zimskim regresom. \nProstovoljno dodatno pokojninsko zavarovanje: Novartis v Sloveniji zagotavlja prostovoljno dodatno pokojninsko zavarovanje (5,844 % bruto izplačila, letno omejeno na 3.224,18 €). \nZavarovanje: Dodatno nezgodno zavarovanje: V času zaposlitve pri Novartisu je zaposleni 24/7 zavarovan za primer smrti ali invalidnosti, ki bi bila posledica nezgode. Zavarovanje – Specialisti: Kolektivno zdravstveno zavarovanje, ki omogoča hitrejši dostop do specialističnih zdravstvenih storitev pri Zavarovalnici Triglav d.d. za vas in vaše družinske člane. \nCare Connect: Program, ki ponuja zaupno, osebno podporo za vaše duševno zdravje in dobro počutje s pomočjo terapij, svetovanj, orodij in še mnogo več. \nOstale ugodnosti v skladu z zakonom in kolektivno pogodbo: Prevoz, prehrana ter ostali dodatki. \n \nPreberite brošuro in izvedite več o našem sistemu nagrajevanja: https://www.novartis.com/sites/novartis_com/files/novartis-life-handbook.pdf  \n \nOpomba: Ugodnosti se lahko razlikujejo glede na državo ter so skladni z lokalno zakonodajo, vključno z določili kolektivnih pogodb. Celovit pregled vašega paketa prejemkov, vključno z morebitnimi relevantnimi določbami kolektivne pogodbe, ki veljajo za vašo delovno mesto glede na lokacijo zaposlitve in delodajalca Novartis, vam bo posredovan v okviru nadaljnjih korakov zaposlitvenega postopka. \n \nPredani smo raznolikosti in vključenosti: Novartis si prizadeva ustvariti izjemno, vključujoče delovno okolje in oblikovanje raznolikih timov, saj ti predstavljajo naše bolnike in skupnosti, ki jih oskrbujemo. \n \nZakaj Nov",
-    "external_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Ljubljana/Podatkovni-znanstvenik---svetnik--m--d----Associate-Director--Data-Science---Artificial-Intelligence--m-f-d-_REQ-10089748",
-    "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000165268629": {
     "description": "As a Cooling Systems Research Engineer, you will develop and validate innovative cooling technologies for future particle detectors operating at ultra-low temperatures, from approximately −45°C to −150°C. You will design and test compact, low-mass cooling systems using natural refrigerants such as CO? and krypton, contributing to more sustainable solutions for the next generation of detectors.\nYour responsibilities:\nThermal Modeling (Static and Dynamic).\nCooling system cycle design and analyses.\nDesign and assembling test set-ups.\nSpecial component design and prototyping.\nPerforming tests and post processing of data.\nWriting publications and present results in meetings and conferences.\nWorking with control systems, including development.\nYour profile:\nSome practical experience with cooling, refrigeration or thermal systems, gained through studies, projects, internships or previous work.\nFamiliarity with the design, testing or operation of experimental systems.\nSome experience with modelling or simulation tools such as MATLAB, Python, Dymola or EcosimPro.\nSkills:\nThink out side the box mentality, or better you don't even see a box.\nYou are highly practical, what you can imagine, you can design and build.\nYou are an autonomous worker, both in your office as well as in the lab.\nYou are very curious, if the systems works differently than you designed you see this as an interesting challenge rather than a problem.\nYou are open to share your ideas with colleagues.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Electro - Mechanical Engineering (or a related field) and your highest educational qualification is either a Bachelor's or Master's degree.\nYou have never had a CERN fellow or graduate contract before.\nApplicants without University degree are not eligible.\nApplicants with a PhD are not eligible.",
@@ -3449,20 +3212,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000165185209-medecin-interne-remplacant-ou-remplacante-a-l-unite-de-consultation-ambulatoire-de-sante-des-adolescents-et-jeunes-adultes-casaa-50-?oga=true",
     "status": "matched"
   },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-projets-transformation-rh-hfx-cdd-24-mois/ref/jn-122026-7158189?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-projets-transformation-rh-hfx-cdd-24-mois/ref/jn-122026-7158189?lang=en",
-    "status": "matched",
-    "title": "Spécialiste Projets & Transformation RH (H/F/X) CDD 24 mois",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
   "/job/Switzerland---Field-Worker/Medical-Science-Liaison-Lung-Cancer-m-f-d-_452490-1": {
     "description": "GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our positive impact on the health of billions of patients globally. Our Ahead Together strategy is centred on early intervention to prevent and alter the course of disease, thereby protecting people and supporting healthcare systems. \n Our diverse portfolio consists of vaccines, specialty medicines, and general medicines. Through continuous innovation and a dedicated focus on scientific and technical excellence, we strive to develop and launch new, groundbreaking treatments that address critical health challenges. \n \nRole summary\nIn this role, you will be a trusted scientific partner to healthcare professionals across Switzerland, focusing on lung cancer. You will share clinical insights, gather healthcare provider feedback, and support medical strategy within Oncology. We look for someone curious, collaborative, and passionate about improving patient care through clear, honest communication and scientific exchange. This role offers you the chance to grow your career and make a meaningful difference while supporting GSK’s mission of uniting science, technology, and talent to get ahead of disease together.\n \nIn this role you will\nBuild and maintain strong, professional relationships with healthcare providers and external experts in lung cancer across Switzerland.\nShare balanced, evidence-based medical information to support understanding of the latest clinical data and treatment approaches.\nGather and communicate insights from healthcare professionals to inform medical strategy and evidence generation.\nSupport investigator-sponsored studies and collaborative research initiatives that address unmet medical needs.\nRespond promptly and accurately to unsolicited medical inquiries with clear, scientific explanations.\nWork closely with cross-functional teams to ensure all medical activities follow local regulations and company standards.\n \n \nWhy You?\nBasic Qualifications & Skills\nWe are looking for professionals with these required skills to achieve our goals:\n \nDegree in life sciences such as MD, PharmD, MSc, PhD, or an equivalent clinical qualification.\nSignificant experience in a pharmaceutical medical role focused on Oncology or lung cancer, such as Medical Science Liaison or Medical Advisor.\nSolid understanding of the Swiss healthcare system and clinical practice, with established relationships in the lung cancer community.\nAbility to clearly evaluate and communicate clinical evidence to healthcare professionals.\nStrong interpersonal and presentation skills, with proven ability to engage healthcare professionals effectively.\nProficiency in English and German.\nWillingness and ability to travel regularly within the assigned region and to work independently.\n\nPreferred Qualifications & Skills\nPlease note the following skills are not necessary, just preferred, if you do not have them, please still apply:\n \nPrior experience specifically in lung cancer or related oncology therapeutic areas.\nExperience supporting investigator-sponsored clinical studies or collaborative research initiatives.\nClinical experience involving direct or indirect patient care, treatment decision-making, or guideline development.\nTraining or knowledge of Good Clinical Practice (GCP) or clinical trial processes.\nExperience working within cross-functional teams contributing to medical strategies or product launches.\nMultilingual skills including French, Italian, or other Swiss languages beyond English and German.\n \n \nClosing Date for Applications – 4th of January 2027 (COB)\nPlease take a copy of the Job Description, as this will not be available post closure of the advert. \nWhen applying for this role, please use the ‘cover letter’ of the online application or your CV to describe how you meet the competencies for this role, as outlined in the job requirements above. The information that you have provided in your cover letter and CV will be used to assess your application.\nFind out more:\nAnnual Report  \nProduct Pipeline \n \n#LI-GSK\n\nSkillsDigital Fluency, Enterprise Thinking, External Stakeholder Management, High Impact Communication, Patient Impact\n \n \n\nWhy GSK?\nUniting science, technology and talent to get ahead of disease together.\n\nGSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale.\n\nPeople and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people.\n\nShould you require any adjustments to our process to assist you in demonstrating your strengths and capabilities contact us at HR.AmericasSC-CS@gsk.com where you can also request a call.\n\nPlease note should your inquiry not relate to adjustments, we will not be able to support you through these channels. However, we have created a Recruitment FAQ guide. Click the link where you will find answers to multiple questions we receive\n\nGSK is an Equal Opportunity Employer. This ensures that all qualified applicants will receive equal consideration for employment without regard to race, color, religion, sex (including pregnancy, gender identity, and sexual orientation), parental status, national origin, age, disability, genetic information (including family medical history), military service or any basis prohibited under federal, state or local law.\n\nImportant notice to Employment businesses/ Agencies\nGSK does not accept referrals from employment businesses and/or employment agencies in respect of the vacancies posted on this site. All employment businesses/agencies are required to contact GSK's commercial and general procurement/human resources department to obtain prior written authorization before referring any candidates to GSK. The obtaining of prior written authorization is a condition precedent to any agreement (verbal or written) between the employment business/ agency and GSK. In the absence of such written authorization being obtained any actions undertaken by the employment business/agency shall be deemed to have been performed without the consent or contractual agreement of GSK. GSK shall therefore not be liable for any fees arising from such actions or any fees arising from any referrals by employment businesses/agencies in respect of the vacancies posted on this site.\n\nPlease note that if you are a US Licensed Healthcare Professional or Healthcare Professional as defined by the laws of the state issuing your license, GSK may be required to capture and report expenses GSK incurs, on your behalf, in the event you are afforded an interview for employment. This capture of applicable transfers of value is necessary to ensure GSK’s compliance to all federal and state US Transparency requirements. For more information, please visit the Centers for Medicare and Medicaid Services (CMS) website at https://openpaymentsdata.cms.gov/",
     "external_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Switzerland---Field-Worker/Medical-Science-Liaison-Lung-Cancer-m-f-d-_452490-1",
@@ -3470,7 +3219,7 @@
     "title": "Medical Science Liaison Lung Cancer(m/f/d)",
     "company": "GSK",
     "location": "Switzerland - Field Worker",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -3527,7 +3276,7 @@
     "title": "PAT Lab Scientist (Process Analytical Technology) – 2 year temporary position",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-07",
+    "posted_date": "2026-12-08",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3540,7 +3289,7 @@
     "title": "Key Account & Portfolio Manager Biosimilars (m/f/d)",
     "company": "Pfizer",
     "location": "Switzerland - Zurich",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "department": "",
     "score": 3,
     "matched_keywords": [
