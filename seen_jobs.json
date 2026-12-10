@@ -88,7 +88,7 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:roche:roche-ext": {
     "facets": {},
@@ -96,7 +96,7 @@
       "Basel",
       "Kaiseraugst"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:novartis:Novartis_Careers": {
     "facets": {},
@@ -104,63 +104,63 @@
       "Basel",
       "Stein"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:sanofi:SanofiCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:abbott:abbottcareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:pfizer:PfizerCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:gsk:GSKCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:astrazeneca:Careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:amgen:Careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:gilead:gileadcareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:modernatx:M_tx": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:takeda:External": {
     "facets": {},
@@ -176,21 +176,21 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:msd:SearchJobs": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:vrtx:Vertex_Careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:lonza:Lonza_Careers": {
     "facets": {},
@@ -199,7 +199,7 @@
       "Visp",
       "Stein"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:csl:CSL_External": {
     "facets": {},
@@ -209,7 +209,7 @@
       "St. Gallen",
       "Romont"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:alcon:careers_alcon": {
     "facets": {},
@@ -218,7 +218,7 @@
       "Hünenberg",
       "Zurich"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:galderma:External": {
     "facets": {},
@@ -227,63 +227,63 @@
       "La Tour-de-Peilz",
       "Lausanne"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:iqvia:IQVIA": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:icon:broadbean_external": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:parexel:Parexel_External_Careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:syneoshealth:Syneos_Health_External_Site": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:myhrabc:Global": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:thermofisher:ThermoFisherCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:danaher:DanaherJobs": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:illumina:illumina-careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:qiagen:QIAGEN": {
     "facets": {},
@@ -297,14 +297,14 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_facets:jsrglobal:KBI_Biopharma": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-02"
+    "cached_at": "2026-12-10"
   },
   "_generic:Tigen Pharma": {
     "keywords": "npp"
@@ -1089,7 +1089,7 @@
     "title": "Senior Scientist in Flow Cytometry",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -1111,7 +1111,7 @@
     "title": "Scientist – Oligonucleotide Chemistry & Innovation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -1127,7 +1127,7 @@
     "title": "Lab Scientist, Microscopy",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -1147,7 +1147,7 @@
     "title": "Experienced Clinical Scientist/Medical monitor in neurosciences",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -1165,7 +1165,7 @@
     "title": "Experienced Discovery Scientist in Immunology",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 10,
     "matched_keywords": [
@@ -1189,7 +1189,7 @@
     "title": "Cardio-Renal Discovery & Scientific Strategy Area Leader",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 7,
     "matched_keywords": [
@@ -1210,7 +1210,7 @@
     "title": "\"Principal Scientist siRNA Design",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -1226,7 +1226,7 @@
     "title": "Translational Medicine Director/Associate*- Cardiovascular & Metabolic",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -1250,7 +1250,7 @@
     "title": "Scientist – Assay Data, AI & Workflows",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -1285,7 +1285,7 @@
     "title": "Data Scientist / Engineer - DNA-Encoded Library Technology (DELT)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -1302,7 +1302,7 @@
     "title": "Scientific AI Platform Lead, Data Science, Disease Area X",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -1521,7 +1521,7 @@
     "title": "Senior QC Scientist 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -1552,7 +1552,7 @@
     "title": "Associate Principal Scientist - Analytical Development (Microbial) 80%-100% (m/w/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -1653,11 +1653,6 @@
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000161230155": {
     "description": "Il s’agit d’un poste hospitalo-universitaire de médecin-chef ou cheffe du Service d’addictologie, incluant une fraction de poste professoral. Ce poste est rattaché aux Départements hospitalier et académique de psychiatrie.\n\nLa ou le candidat doit répondre de qualités reconnues de gestion, de communication et de leadership ainsi que d’une grande expérience clinique en psychiatrie des addictions, pour diriger un service clinique universitaire qui assure le diagnostic et la prise en charge thérapeutique des patients et patientes souffrant de problèmes d’addiction dans le cadre de la politique suisse des quatre piliers en matière d'addictions. Le service est pionnier dans son domaine et il a procédé à d’importantes innovations concernant entre autres les traitements de substitution, la médecine de rue, l’hospitalisation à domicile et les addictions comportementales. Le ou la candidate devra continuer à faire évoluer le service pour l’adapter aux changements des besoins et des thérapies. Par son action, il ou elle supervisera, organisera et développera l’activité au sein de son service qui comporte des équipes mobiles, ambulatoires et hospitalières. Il ou elle devra développer les relations existantes avec l’Unité des dépendances du Service de médecine de premier recours, les autres services des HUG ainsi que l’Office cantonal de la santé.\n\nL’aptitude à diriger des recherches de haut niveau dans le domaine de la psychiatrie des addictions est requise, ainsi que des compétences reconnues de mentorat, de management d’équipe et d’enseignement aux niveaux pré-grade et post-grade.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000161230155-professeur-ou-professeure-ordinaire-ou-associee-medecin-chef-ou-cheffe-du-service-d-addictologie-100-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000161225419": {
-    "description": "Vous souhaitez évoluer au sein de l’institution médicale universitaire de référence du canton ? Vous souhaitez collaborer avec des spécialistes renommés de la gériatrie et de la médecine interne ?\nEn tant que Chef ou Cheffe de clinique, avec ou sans titre de spécialité, vous garantissez la qualité des prestations médicales dans les unités de soins de votre domaine de compétence.\nVous coordonnez les activités pratiques ainsi que les stratégies diagnostiques et thérapeutiques des patients et patientes qui vous sont confiées en étroite collaboration avec les médecins adjoints ou adjointes.\nEvoluant dans un environnement universitaire stimulant, au sein d’une équipe interdisciplinaire, vous contribuez aussi à la formation des médecins internes.\nVous participez aux activités de recherche clinique et vous débutez, selon votre intérêt personnel, un projet qualité ou de recherche clinique avec un encadrement spécifique.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000161225419-chef-ou-cheffe-de-clinique-avec-ou-sans-titre-de-specialite-80-a-100-?oga=true",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000161225964": {
@@ -1970,11 +1965,6 @@
       "CRA"
     ]
   },
-  "/job/Mexico-Remote/CMC-Regulatory-Affairs-Associate--M3-Authoring-experience-for-Biological-products--_R0000046915": {
-    "description": "When our values align, there's no limit to what we can achieve.\n \nAt Parexel, we all share the same goal - to improve the world's health. From clinical trials to regulatory, consulting, and market access, every clinical development solution we provide is underpinned by something special - a deep conviction in what we do.\nEach of us, no matter what we do at Parexel, contributes to the development of a therapy that ultimately will benefit a patient. We take our work personally, we do it with empathy and we're committed to making a difference.\n\nJoin Our Growing Team of CMC Regulatory Professionals!\n\nThe Senior Regulatory Associate will author global CMC variation submissions, annual reports, renewals, and post-approval MAA roll-outs, including responses to Health Authority requests. Responsibilities include preparing and reviewing CMC packages, supporting GMP submissions, managing change control assessments, and ensuring compliance with regulatory requirements across multiple regions. The role requires strong technical regulatory expertise, excellent writing skills, and the ability to evaluate scientific CMC information for accuracy. A degree in biological or health sciences (Regulatory Affairs preferred) and at least 5 years of experience in CMC regulatory affairs within the biotech or pharmaceutical industry are essential.\n\nActivities:\nConduct and deliver high quality, on time CMC regulatory activities, including compliant management of all internal tools and client systems;\nAuthor Administrative and CMC regulatory documents/deliverables and collaborate with project SMEs and client stakeholders to prepare submission packages;\nFull management of CMC submissions (i.e. planning, submission package compilation, RtQ preparation, Spontaneous HA queries, etc.);\nGeneral submission coordination: Submissions planning (tracker update, timelines agreement with LRA and GRA-CMC, recurrent meetings with LRAs), create submission binders and Global Content List/Submission Content Plans, coordinate the publishing aspect, review of eCTD sequences;\nAct as main GRA point of contact for LRAs and other stakeholders (i.e. for responding to any queries)\nExcellent communication and stakeholder management skills;\nStrong organizational and time management skills;\nStrong problem-solving skills;\nCoordinate all assigned activities;\nEnsure compliance to all client SOPs/training sessions;\nProactive’ and ‘efficient' work ethic; Strong oral skills, with proven ability to work efficiently as part of a team;\nStrong interpersonal skills.\n\nEducation:\nUniversity degree in biological sciences or related health sciences (BS/BA/MS or equivalent, PhD), a degree in Regulatory Affairs is advantageous.\n\nExperience:\nMinimum of 5 years’ experience in the biotech or pharmaceutical industry, with at least 5 years in Regulatory Affairs CMC for Senior and 2 for Associate level\nExperience with biological products - Mandatory - and Vaccines preferable)\nM3 authoring experience - mandatory\nStrong technical regulatory expertise and understanding of the regulatory framework in more than one key region (US, EU, Japan, Switzerland, Australia).\nRegulatory CMC writing skills and able to evaluate technical and scientific CMC information for accuracy and compliance with relevant regulatory requirements - nice to have\nKnowledge in Good Manufacturing Practice or related areas would be highly regarded.\nExperience using Veeva\n\nThis role offer exciting opportunities for growth and impact within a collaborative and forward-thinking team environment. Ideal candidates will be motivated by the chance to shape regulatory strategies, drive successful submissions, and ultimately contribute to bringing important medical advancements to patients worldwide.",
-    "external_url": "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Mexico-Remote/CMC-Regulatory-Affairs-Associate--M3-Authoring-experience-for-Biological-products--_R0000046915",
-    "status": "matched"
-  },
   "/job/United-Kingdom-London-Gridiron-Remote/Clinical-Writing-Regulatory-Affairs-Consultant---Home-based_R0000048008": {
     "description": "When our values align, there's no limit to what we can achieve.\n \nAt Parexel, we all share the same goal - to improve the world's health. From clinical trials to regulatory, consulting, and market access, every clinical development solution we provide is underpinned by something special - a deep conviction in what we do.\nEach of us, no matter what we do at Parexel, contributes to the development of a therapy that ultimately will benefit a patient. We take our work personally, we do it with empathy and we're committed to making a difference.\n\nAbout Parexel\nParexel is a leading global clinical development partner delivering insights-driven clinical and consulting solutions to the life sciences industry. With 22,000+ employees worldwide, we partner with biopharmaceutical companies and research sites to design and deliver patient-focused clinical trials that broaden access and make research a care option for anyone, anywhere.\n\nWe work with focus, agility, and shared purpose, moving with urgency to address patient needs and accelerate the delivery of new therapies. We embrace bold thinking, adapt quickly to change, and continually raise the bar for the speed and quality of clinical research. We are expanding our team and seeking talented individuals to help drive industry-leading innovation, With Heart.\n\nAbout the Role\nWe are seeking a Regulatory Affairs Consultant (Clinical Writing) to support global regulatory submissions and lifecycle activities across a diverse portfolio of pharmaceutical and biotechnology products. This is an opportunity to play a strategic role in bringing innovative therapies to patients by transforming complex clinical and scientific data into clear, compelling, and regulator-ready documentation.\n\nWorking within a collaborative, cross-functional environment, you will contribute to global development and regulatory strategies while partnering with Clinical, Safety, Epidemiology, Biostatistics, Regulatory Affairs, and Regulatory Operations teams. Your expertise will directly support critical regulatory milestones and help advance programs throughout development, registration, and lifecycle management.\n\nKey Responsibilities\nAuthor clinical regulatory documents supporting global submissions and lifecycle activities, including CTD Module 2 Clinical Overviews and Clinical Summaries.\nDevelop integrated clinical documents supporting CTD Module 5, including Integrated Summaries of Safety (ISS) and Effectiveness/Efficacy (ISE), where applicable.\nPrepare responses to Health Authority questions on clinical, epidemiological, and safety topics.\nCreate briefing packages for Regulatory Authority consultations, scientific advice procedures, and other Health Authority interactions.\nAuthor and support Pediatric Investigation Plans (PIPs), Pediatric Study Plans (PSPs), Orphan Drug Designation applications, Diversity Action Plans, and other supporting regulatory documentation.\nDefine and plan clinical regulatory writing deliverables, including scope, content requirements, timelines, dependencies, contributors, and review strategies.\nInterpret, integrate, and summarize complex clinical, safety, epidemiological, and statistical information into scientifically accurate, regulator-ready documents.\nContribute to regulatory strategy and planning activities supporting global clinical development, submissions, and lifecycle management.\nCollaborate with Global and Regional Regulatory Affairs Clinical Leads to translate regulatory strategy into effective clinical content and documentation plans.\nLead and coordinate cross-functional authoring and review activities with subject matter experts across Clinical, Regulatory Affairs, Safety/Pharmacovigilance, Biostatistics, and Epidemiology.\nSupport the planning and delivery of marketing applications, post-approval supplements, variations, and other regulatory submissions.\nEnsure all documents are scientifically robust, accurate, compliant, consistent, and submission-ready within agreed timelines.\n\nCandidate Profile\nYou’ll thrive in this role if you bring:\nExpertise in clinical regulatory writing, scientific communication, and regulatory submission development.\nStrong experience interpreting and communicating complex clinical, safety, epidemiological, and statistical information.\nA collaborative approach and the ability to work effectively across global, cross-functional teams.\nExcellent organizational skills with the ability to manage multiple priorities, stakeholders, and timelines.\nA commitment to quality, scientific accuracy, and regulatory compliance.\nStrong written and verbal communication skills with a high standard of scientific and regulatory writing.\n\nRequired Qualifications\nUniversity degree in a scientific, medical, pharmacy, or related life sciences discipline.\nAt least 5+ years of relevant clinical regulatory writing and/or biopharmaceutical regulatory experience.\nDemonstrated experience authoring clinical regulatory documents for global submissions, including CTD Module 2 clinical documents and integrated clinical documents such as ISS and ISE, where applicable.\nExperience supporting INDs, CTAs, NDAs, BLAs, MAAs, and associated amendments, supplements, variations, and lifecycle submissions.\nStrong understanding of the drug development process and the role of clinical evidence throughout development, registration, and lifecycle management.\nStrong working knowledge of ICH guidelines and applicable global regulatory requirements and Health Authority expectations for clinical regulatory documentation.\nDemonstrated ability to coordinate document development through authoring, review, approval, and finalization with cross-functional stakeholders.\nStrong communication, organizational, project management, and problem-solving skills.\n\nPreferred Qualifications\nAdvanced degree in a scientific, medical, pharmacy, or related life sciences discipline.\nExperience supporting global regulatory submissions across multiple regions and Health Authorities.\nExperience contributing to regulatory strategy, lifecycle management activities, and Health Authority interactions.\nFamiliarity with regulatory submission planning, review management, and document finalization processes.\n\nBenefits and Compensation\nHealth, Vision & Dental Insurance\nVacation/Holiday/Sick Time\nFlexible benefit portal\n\nIf this job doesn’t sound like the next step in your career, but perhaps you know of someone who’d be a perfect fit, send them the link to apply!\nWe believe in flexibility, growth, and creating space for people to do their best work. Join us and be part of a team where your contributions help shape the future of clinical research.",
     "external_url": "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Clinical-Writing-Regulatory-Affairs-Consultant---Home-based_R0000048008",
@@ -1998,7 +1988,7 @@
     "title": "Business Development Director",
     "company": "KBI Biopharma",
     "location": "Switzerland - Plan-les-Ouates",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -2179,7 +2169,7 @@
     "title": "Executive Assistant, Regulatory Affairs",
     "company": "BeiGene",
     "location": "Basel",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2199,7 +2189,7 @@
     "title": "Regulatory Affairs Consultant (German and French language skills)",
     "company": "Parexel",
     "location": "Switzerland-Remote",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -2216,7 +2206,7 @@
     "title": "Manager, Quality & Regulatory Operations",
     "company": "Danaher",
     "location": "Neuchâtel, Switzerland",
-    "posted_date": "2026-11-09",
+    "posted_date": "2026-11-10",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2506,11 +2496,6 @@
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163825619": {
     "description": "Vous intégrez l’équipe Gestion du Temps pour le projet ePop en tant que Coordinateur ou Coordinatrice de Supports Applicatifs RH. Vous jouez un rôle essentiel dans l’assistance aux utilisateurs et utilisatrices, la gestion des incidents et l’amélioration continue des outils. Le projet ePop vise à développer un outil institutionnel unique et intégré au système d’information des HUG pour la planification. Il prend en compte la complexité des plannings ainsi que les règles légales et institutionnelles.\nDans votre rôle, vous formez et accompagnez les utilisateurs et utilisatrices afin de garantir l’adoption et l’utilisation optimale du nouvel outil de planification. Vous leur apportez un soutien efficace et adapté à leurs besoins. Grâce à votre expertise en gestion du temps et en planification, vous conseillez vos interlocuteurs et interlocutrices sur l’application des règles en vigueur.\nGrâce à votre vision d’ensemble, vous analysez, diagnostiquez et résolvez les incidents liés à l’outil, identifiez les éventuels dysfonctionnements et créez des tâches Jira en réalisant une analyse macro. Vous répartissez les tickets aux équipes dédiées. De plus, lorsque vous identifiez un disfonctionnement de l’outil, vous transmettez de manière détaillée les informations aux équipes développement pour la correction de l’outil.\nDans le cadre de la gestion des incidents, vous assurez le suivi et la traçabilité des incidents via l’outil interne. Vous garantissez une communication régulière aux responsables sur l’état des demandes en cours. Vous participez également aux tests et à la validation des nouvelles fonctionnalités, tout en identifiant et proposant des axes d’amélioration.\nVous veillez à entretenir une relation de qualité avec les utilisateurs et utilisatrices, en assurant des délais d’intervention optimaux, une communication claire et courtoise, ainsi qu’une stricte confidentialité des informations.\nVous prenez également en charge la gestion des droits d’accès en lien avec la gestion du temps. Vous vérifiez, attribuez et supprimez les accès tout en garantissant leur conformité. Vous élaborez et mettez à jour les manuels d’utilisation du nouvel outil, organisez et dispensez les formations aux ayants droit et suivez les validations des modules e-learning.\nEnfin, votre mission inclut une forte collaboration et un partage d’expertise. Vous participez aux groupes de travail et aux comités utilisateurs et utilisatrices afin d’améliorer les processus et les outils en place. Vous assurez également l’accompagnement des nouveaux collaborateurs et collaboratrices, des étudiants et étudiantes ainsi que des stagiaires en support applicatif.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000163825619-coordinateur-ou-coordinatrice-de-support-applicatifs-rh-100-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163813630": {
-    "description": "Rattaché ou rattachée à la direction des crèches, vous assurez la gestion administrative des structures et apportez un soutien essentiel à la direction ainsi qu’aux adjointes et aux équipes éducatives.\nVous gérez le traitement du courrier, la rédaction et la mise en forme de documents, courriels, présentations et supports de communication. Vous participez à la préparation de divers documents administratifs destinés aux équipes et aux familles.\nVous êtes responsable du suivi administratif des dossiers des enfants et des familles, de la gestion des listes d'inscription et des bases de données associées. Vous assurez également le suivi des présences des enfants ainsi que certaines données relatives aux absences des collaborateurs et collaboratrices.\nVous élaborez des tableaux de bord ainsi que des documents d’aide à la prise de décisions concernant la gestion du personnel.\nVous réalisez la facturation mensuelle dans les systèmes de gestion dédiés et effectuez le contrôle ainsi que la mise à jour des données tarifaires. Vous participez au suivi des commandes et assurez diverses tâches administratives liées au fonctionnement courant des structures.\nVous contribuez à la mise à jour des espaces collaboratifs et de l'intranet, gérez les listes de diffusion et réalisez des publipostages à partir des bases de données existantes.\nPar votre présence quotidienne au sein des crèches, vous jouez un rôle d'interface entre la direction, les équipes éducatives et les familles. Vous participez à la qualité de l'accueil et veillez à la bonne circulation des informations.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000163813630-secretaire-80-?oga=true",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163815069": {
@@ -2976,11 +2961,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000164751389-psychologue-au-service-de-psychiatrie-de-l-enfant-et-de-l-adolescent-60-a-90-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164750660": {
-    "description": "Vous vous intégrez dans un projet de soins avec des objectifs de neurorééducation. Vous veillez que le ou la patiente intègre son planning de thérapies en apportant votre implication soignante. Vous êtes une personne flexible et organisée ; vous savez vous adapter à différents contextes.\nVous participez également à l’organisation d’activités quotidiennes permettant d’assurer leur bien-être physique, psychique et social. Vous apportez ainsi soutien et suppléance dans les activités de la vie quotidienne des patients et patientes et dans l’accompagnement de leur famille.\nVous contribuez à la sécurité, en respectant les règles d'hygiène et d'asepsie en vigueur.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164750660-aide-en-soins-et-accompagnement-au-service-de-neuroreeducation-90-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164749785": {
     "description": "En qualité de secrétaire, vous assistez un ou plusieurs cadres de santé, notamment médecins chefs ou cheffes de clinique ou médecins adjoints et adjointes pour la gestion et l'organisation administrative de leurs activités, dans les domaines cliniques, académiques et de recherches, en assurant l'interface entre les différentes filières professionnelles. Vous êtes également la personne de contact pour les échanges avec l'Université. \nVous organisez les rendez-vous, les séances et les séminaires en gérant l’agenda électronique de ces cadres de santé. Vous anticipez et préparez les dossiers, rédigez les comptes rendus de séance et coordonnez le suivi des décisions prises.  \nTout en répondant aux diverses sollicitations parallèles, vous menez à bien et de manière autonome les activités administratives en lien avec votre fonction telles que la gestion des horaires des médecins, la gestion administrative des fonds privés ou facultaires, l’organisation des congrès et colloques du corps médical, le support administratif aux projets des cadres du service, ou encore le suivi du budget alloué au service et à la recherche. \nSelon l’activité, vous préparez les dossiers patients et après les consultations, vous assurez de manière autonome le suivi des consultations. Au besoin, vous programmez les examens médicaux complémentaires. Grâce à votre aisance relationnelle, vous accueillez, renseignez et orientez la patientèle se présentant à l’unité et vous gérez les appels téléphoniques entrants. \nVotre rôle implique une gestion rigoureuse des priorités, une organisation permettant l’anticipation et une capacité à répondre efficacement aux sollicitations variées. Vous faites preuve de proactivité pour effectuer les tâches logistiques découlant de la vie d’un secrétariat comme les commandes, les demandes d'engagement, de remboursement ou de formation. \nVous développez un lien de proximité avec vos collègues secrétaires, assurez leur remplacement en cas d’absence et prenez en charge la réalisation ainsi que la vérification des demandes de renseignements médicaux pour le service.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000164749785-secretaire-de-cadre-hospitalo-universitaire-au-service-de-gastro-enterologie-et-d-hepatologie-100-?oga=true",
@@ -3137,11 +3117,6 @@
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000165239285-software-engineer-fap-bc-dl-2026-236-ld-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000165244329": {
-    "description": "The Electrical Group of the Engineering Department (EN-EL) is responsible of operation, maintenance and works on the CERN electrical network. Within the Electrical Group, you will join the Electrical Project Management Section (EPM), which is responsible for the management of projects related to the CERN's electrical transmission and distribution network and to the powering of future scientific infrastructures.\nThe Einstein Telescope (ET) is a proposed underground facility for a third-generation gravitational-wave observatory. Building on the success of Advanced Virgo and Advanced LIGO, which detected merging black holes and neutron stars, ET will have a much higher sensitivity. This will be achieved with 10km interferometer arms (up from Virgo's 3km), a depth of 150-300 meters underground, and new technologies like cryogenic cooling of optics around 15K, quantum techniques to reduce light fluctuations, and advanced noise-reduction systems. ET will enable exploration of the Universe's gravitational waves back to the cosmological dark ages, offering insights into fundamental physics and cosmology.\nThe ET project is in the 'study' phase at present and will transition into an execution project after its approval.\nYour responsibilities\nAs an Electrical Engineer, you will support the mission of the group EN-EL, taking part in the studies of the electrical network and infrastructure of Einstein Telescope.\nYour main tasks will include:\nDefining the electrical requirements with users and producing the Electrical Load List.\nPreparation of conceptual design specifications and reports.\nDevelop and use models of the HV, MV and LV networks of the telescope using commercially available software applications to perform various electrical system studies such as load flow, short circuit, transient stability, harmonic analysis etc.\nPreparing the transmission and distribution single line diagrams, failure mode scenarios and backup power supply solutions for both surface and underground facilities.\nContribute to the study for a potential deployment of energy storage, grid control, FACTS, and DC grids.\nAdditional tasks will include:\nProviding the inputs required and supporting the grid connection preparation.\nPerform surveys/ carry out measurements on CERN existing electrical systems (surface and underground) and other similar telescope installations globally as appropriate, to retrieve the information useful for the studies.\nSupport the preparation of bill of quantities and cost estimate (CAPEX and OPEX).\nDefine and review the requirements of the electrical systems and co-ordinate with the other Study team members for 3D modelling of the electrical infrastructure for its integration into the overall model and the civil works.\nContribute to the (technological) survey of new technologies in the electrical distribution domain that could be deployed on the project.\nMore information here.\nYour profile\nExperience in developing and the use of the models for High Voltage, Medium Voltage, and Low Voltage networks.\nExperience in the conceptual design of the electrical installations in the industrial facilities.\nPrevious professional experience in the domain of the electrical network studies is considered an asset.\nExperience in the cost estimation processing would be an advantage.\nSkills\nKnow-how/ appreciation of the Clean Room application would be an advantage.\nKnowledge of designing the underground installations would be considered as an asset.\nInnovative problem-solving attitude.\nMindset to manoeuvre through and carry out multiple design iterations to support the early-stage development of the project.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Electrical Engineering (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000165244329-electrical-engineer-for-einstein-telescope-en-el-epm-2026-170-grap-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000165184910": {
     "description": "Vous intégrez le pôle RSE et assistez la responsable du pôle et l’équipe RSE au développement et la mise en œuvre de la stratégie de durabilité et au chiffrage carbone des activités de l’hôpital. Vous contribuez activement aux projets de sensibilisation et aux évènements pilotés par le pôle RSE.\nVous participez à des projets en lien avec la mise en œuvre de la stratégie de durabilité des HUG.\nVous collaborez avec la Direction de la communication pour la création et l’élaboration de divers contenus et supports de sensibilisation à usage interne.\nVous contribuez à l’organisation et à la coordination d’évènements sur le thème de la durabilité, en particulier la semaine de la durabilité HUG, vous conseillez sur les bonnes pratiques, répondez aux questions afin de promouvoir la durabilité au sein des HUG.\nA cela s'ajoute votre participation à l'organisation quotidienne du pôle avec, par exemple, la préparation et l’organisation de séances, la tenue de tableaux de bord, etc.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000165184910-stage-responsabilite-sociale-et-environnementale-rse-80-a-100-?oga=true",
@@ -3194,7 +3169,7 @@
     "title": "AI Strategy & Portfolio Lead",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-12-09",
+    "posted_date": "",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3216,7 +3191,7 @@
     "title": "PAT Lab Scientist (Process Analytical Technology) – 2 year temporary position",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "",
+    "posted_date": "2026-12-08",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3470,20 +3445,6 @@
       "location:Switzerland"
     ]
   },
-  "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-qualification-qa/ref/jn-102026-7132926?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-qualification-qa/ref/jn-102026-7132926?lang=en",
-    "status": "ignored",
-    "title": "Spécialiste Qualification QA",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
   "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-salaires-mission-temporaire/ref/jn-102026-7120040?lang=en": {
     "external_url": "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-salaires-mission-temporaire/ref/jn-102026-7120040?lang=en",
     "status": "ignored",
@@ -3497,11 +3458,6 @@
     "deducted_keywords": [
       "location:Switzerland"
     ]
-  },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166126824": {
-    "description": "Explore new vacuum and synchrotron-radiation physics, turn it into C++ code for the Monte Carlo simulators MolFlow and SynRad, validate and document the results, and help others use the tools.\nMolFlow and SynRad are open-source Monte Carlo simulators for ultra-high vacuum and synchrotron radiation. They were first written in the 1990s, have been developed at CERN since 2012, and have more than 1,000 users worldwide. Right now, MolFlow can't update surface properties during a simulation based on calculated results such as pressure or temperature. You will build an iterative framework that does this, which will make it possible to model NEG saturation, bakeouts and water-vapour migration. You will also add new physics to both codes.\nCandidates are encouraged to attach or reference relevant work, such as a thesis, project report or software repository.\nYour responsibilities\nLearn the physics of free molecular flow and synchrotron radiation, and get to know MolFlow and SynRad.\nUse existing studies and Python prototypes to build the iterative framework into MolFlow's C++ codebase. An experienced developer will support you at first.\nDesign intuitive interfaces (windows, parameter editors, visualisation tools) so that people who aren't developers can set up, run and analyse simulations.\nFind gaps in the physics, propose numerical algorithms and add new models, such as angle- and velocity-dependent scattering and collisions beyond the hard-sphere approximation.\nBuild validation cases and automated tests, and compare results with analytical models and experimental data.\nUse the new features in the vacuum and synchrotron-radiation design of the FCC-ee.\nDocument your work, publish results, and give user training and tutorials.\nDepending on your interests, extend MolFlow and SynRad with further physical models, such as background-gas scattering, gas-density calculations and non-isotropic molecular-flow conditions such as gas jets.\nMore information here.\nYour profile\nYou are an applied physicist with strong programming skills, or a computer scientist/software engineer with experience in numerical or physics simulation.\nYou enjoy mixing physics modelling, numerical methods and software development.\nYou want to build tools that have a large international user base and a direct effect on future accelerators.\nSkills\nRequired:\nProgramming in a compiled, statically typed language (e.g. C++, Rust, C#, Java, modern Fortran).\nNumerical modelling or simulation, such as Monte Carlo, FEM, particle tracking or analytical modelling.\nTurning mathematical or physical models into algorithms and software.\nNice to have (if you don't have all of these, we'd still like to hear from you):\nC++.\nDesktop GUI development.\nMonte Carlo methods, HPC and parallelisation.\nScientific software verification and validation.\nCollaborative development with Git.\nAI-assisted or agentic development tools.\n3D modelling or CAD tools.\nKnowledge of vacuum science, accelerator physics or synchrotron radiation.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Applied Physics, Computer Science (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166126824-applied-physicist-for-vacuum-simulations-te-vsc-vsm-2026-189-grap-?oga=true",
-    "status": "matched"
   },
   "/job/CH---Basel/Project-Scientist-Phys-Chem-Quality-Control-80-100---f-m-d-_R81440": {
     "description": "The actual location of this job is in Basel Stücki, Switzerland. Relocation assistance is available for eligible candidates and their families, if needed.\n \nEvery day, our teams across the world work together to turn scientific breakthroughs into life-changing medicines that reach up to 100 million patients a year. Lonza is a place where people can make a unique impact, grow their careers and belong.\n \nFor our successful Drug Product Services (DPS) focused branch located in Basel and Stein, Switzerland, we have exciting opportunities. Become part of a group that enables its customers to meet some of the greatest challenges in patient treatment and join us by applying for the Project Scientist Phys-Chem QC position.\n \nThis is a fully site‑based role. Working together in person supports close, real‑time collaboration and the technical precision needed to manufacture medicines to the highest quality and safety standards.\n \nWhat you will get:\nAn agile career and a dynamic work culture\nAn inclusive and ethical workplace\nCompensation programs that recognize high performance\n\n \nWhat you will do:\nReview and approve physico-chemical QC analytical data packages (e.g., identity, purity, content, compendial tests) under cGMP, ensuring compliance with SOPs and Good Documentation Practices\nEnsure timely tracking and closure of internal and external QC testing activities; escalate risks or delays proactively\nCoordinate sample lifecycle activities (from pull to disposal) and manage associated documentation in collaboration with QC Project Lead and laboratory teams\nSupport investigations of deviations, OOX events, and CAPAs related to QC testing\nContribute to onsite customer or regulatory audits by providing QC-related documentation and clarifications\nPerform Phys-Chem testing as applicable\n \nWhat we are looking for:\nBachelor or Master Degree in Analytical Chemistry, Biochemistry, Pharmaceutical Sciences, or related field, no PhD needed\n0–4 years of experience in QC or analytical development; prior exposure to GMP environments is advantageous\nBasic understanding of physico-chemical analytical techniques (e.g., HPLC, CE/icIEF, protein content, pH, osmolality)\nFamiliarity with laboratory systems such as LIMS, Empower, or Electronic Lab Notebooks is a plus\nStrong attention to detail, organizational skills, and ability to work within established procedures\nEffective communication and collaboration skills; business fluent English (written and spoken)\n\n \nYou will feel at home at Lonza if you:\nTake ownership, step forward, and enjoy meaningful responsibility\nLove solving problems and thrive in a complex, fast-moving environment\nAre curious, always looking to learn and improve\nWork collaboratively, contributing to something bigger than yourself\nAre motivated to make a difference through work that impacts customers and their patients\n \nWhy Lonza:\nWe are a place of unique opportunity, where your ideas, expertise and ambition can make a real difference. Here, you will have the freedom to grow, the support to succeed and the chance to contribute to work that matters.\n \nWe are the makers of the medicines of tomorrow.\nJoin us. Be you. Apply now.",
@@ -3517,5 +3473,109 @@
       "PhD"
     ],
     "deducted_keywords": []
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166320039": {
+    "description": "You will join the team that designs, installs, operates, and optimises high power radio-frequency systems across CERNs accelerator complex. Your focus will be to contribute to the R&D on high-efficiency RF power sources with the Future Circular Collider (FCC-ee) as the main application. Working across the whole simulation chain, from beam dynamics to the RF components, you will contribute to the design studies of novel tube concepts and of the high-power RF components around them.\nDoing so, you will be able to collaborate with other RF Engineers in your team as well as Engineers from other teams within CERN.\nYour responsibilities\nPerform electromagnetic and beam dynamics simulations of RF power sources (1D to 3D, including particle-in-cell) to optimise efficiency, gain and stability.\nModel RF structures and assess high-power limits such as multipacting, arcing and thermal load.\nCompare simulation results with measurements on test vehicles and prototypes.\nDevelop Python scripts to automate simulation workflows, parameter scans and post-processing.\nDocument and present the work in technical notes, collaboration meetings, workshops and conference papers.\nMore information here.\nYour profile\nHands-on experience with 3D electromagnetic simulation codes (CST Studio Suite, HFSS, KlyC or similar).\nBasic knowledge of Python programming for automation, data analysis and plotting.\nSkills\nExtensive knowledge in electromagnetism and microwave engineering.\nInitial knowledge of charged particle beam dynamics, ideally of electron beams.\nGood communication and documentation skills.\nAbility to work both independently and within a multidisciplinary team.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Electronics Engineering, Applied Physics (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166320039-rf-and-microwave-engineer-sy-rf-mks-2026-190-grap-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166308589": {
+    "description": "Explore new vacuum and synchrotron-radiation physics, turn it into C++ code for the Monte Carlo simulators MolFlow and SynRad, validate and document the results, and help others use the tools.\nMolFlow and SynRad are open-source Monte Carlo simulators for ultra-high vacuum and synchrotron radiation. They were first written in the 1990s, have been developed at CERN since 2012, and have more than 1,000 users worldwide. Right now, MolFlow can't update surface properties during a simulation based on calculated results such as pressure or temperature. You will build an iterative framework that does this, which will make it possible to model NEG saturation, bakeouts and water-vapour migration. You will also add new physics to both codes.\nCandidates are encouraged to attach or reference relevant work, such as a thesis, project report or software repository.\nYour responsibilities\nLearn the physics of free molecular flow and synchrotron radiation, and get to know MolFlow and SynRad.\nUse existing studies and Python prototypes to build the iterative framework into MolFlow's C++ codebase. An experienced developer will support you at first.\nDesign intuitive interfaces (windows, parameter editors, visualisation tools) so that people who aren't developers can set up, run and analyse simulations.\nFind gaps in the physics, propose numerical algorithms and add new models, such as angle- and velocity-dependent scattering and collisions beyond the hard-sphere approximation.\nBuild validation cases and automated tests, and compare results with analytical models and experimental data.\nUse the new features in the vacuum and synchrotron-radiation design of the FCC-ee.\nDocument your work, publish results, and give user training and tutorials.\nDepending on your interests, extend MolFlow and SynRad with further physical models, such as background-gas scattering, gas-density calculations and non-isotropic molecular-flow conditions such as gas jets.\nMore information here.\nYour profile\nYou are an applied physicist with strong programming skills, or a computer scientist/software engineer with experience in numerical or physics simulation.\nYou enjoy mixing physics modelling, numerical methods and software development.\nYou want to build tools that have a large international user base and a direct effect on future accelerators.\nSkills\nRequired:\nProgramming in a compiled, statically typed language (e.g. C++, Rust, C#, Java, modern Fortran).\nNumerical modelling or simulation, such as Monte Carlo, FEM, particle tracking or analytical modelling.\nTurning mathematical or physical models into algorithms and software.\nNice to have (if you don't have all of these, we'd still like to hear from you):\nC++.\nDesktop GUI development.\nMonte Carlo methods, HPC and parallelisation.\nScientific software verification and validation.\nCollaborative development with Git.\nAI-assisted or agentic development tools.\n3D modelling or CAD tools.\nKnowledge of vacuum science, accelerator physics or synchrotron radiation.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Applied Physics, Computer Science (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166308589-applied-physicist-for-vacuum-simulations-te-vsc-vsm-2026-189-grap-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166318389": {
+    "description": "As an Electronics Engineer, you will contribute to the development of electronics for the Future Circular Collider (FCC-ee), with a focus on the ALFA detector concept. Working with engineers and physicists, you will help develop and test powering, readout and low-mass electronics solutions, translating detector requirements into validated prototypes. You will explore innovative approaches to electronics and interconnect design to achieve high detector performance while keeping material and power requirements to a minimum.\nYour responsibilities\nContribute to the power and readout architecture for the ALFA detector, defining interfaces and evaluating power, bandwidth and service requirements.\nBuild and test serial-powering chains with MAPS and contribute to the optimisation of readout, bias distribution and detector integration.\nStudy and test readout and powering solutions for the ARC and GRAiNITA detectors, including SiPM bias control.\nDesign, prototype and validate low-mass flex circuits and electronic hybrids in collaboration with PCB specialists and manufacturers.\nWork with ASIC designers and project engineers to define and validate electronics interfaces.\nYour profile\nPractical experience in electronics development, from circuit design and PCB layout to board commissioning and validation in the laboratory.\nInitial experience with detector readout and power-distribution systems; work with MAPS or SiPM electronics would be an asset.\nExperience in flex or hybrid prototyping, detector integration and automated test development would be an advantage.\nSkills\nSolid knowledge of analogue and digital electronics, principles for power distribution, grounding, signal integrity and low-noise measurement techniques.\nFamiliarity with schematic capture, PCB design and relevant electronics simulation tools.\nProgramming skills, particularly Python, for instrument control, automated testing or data analysis; knowledge of FPGA-based readout or slow-control systems would be an advantage.\nAbility to produce technical documentation and collaborating across electronics, detector and mechanical teams.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Electronics (or a related field) and your highest educational qualification is either a Bachelor's or Master's degree.\nYou have never had a CERN fellow or graduate contract before.\nApplicants without University degree are not eligible.\nApplicants with a PhD are not eligible.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166318389-electronics-engineer-for-fcc-ep-fcc-2026-271-grae-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166308209": {
+    "description": "The Electrical Group of the Engineering Department (EN-EL) is responsible of operation, maintenance and works on the CERN electrical network. Within the Electrical Group, you will join the Electrical Project Management Section (EPM), which is responsible for the management of projects related to the CERN's electrical transmission and distribution network and to the powering of future scientific infrastructures.\nThe Einstein Telescope (ET) is a proposed underground facility for a third-generation gravitational-wave observatory. Building on the success of Advanced Virgo and Advanced LIGO, which detected merging black holes and neutron stars, ET will have a much higher sensitivity. This will be achieved with 10km interferometer arms (up from Virgo's 3km), a depth of 150-300 meters underground, and new technologies like cryogenic cooling of optics around 15K, quantum techniques to reduce light fluctuations, and advanced noise-reduction systems. ET will enable exploration of the Universe's gravitational waves back to the cosmological dark ages, offering insights into fundamental physics and cosmology.\nThe ET project is in the 'study' phase at present and will transition into an execution project after its approval.\nYour responsibilities\nAs an Electrical Engineer, you will support the mission of the group EN-EL, taking part in the studies of the electrical network and infrastructure of Einstein Telescope.\nYour main tasks will include:\nDefining the electrical requirements with users and producing the Electrical Load List.\nPreparation of conceptual design specifications and reports.\nDevelop and use models of the HV, MV and LV networks of the telescope using commercially available software applications to perform various electrical system studies such as load flow, short circuit, transient stability, harmonic analysis etc.\nPreparing the transmission and distribution single line diagrams, failure mode scenarios and backup power supply solutions for both surface and underground facilities.\nContribute to the study for a potential deployment of energy storage, grid control, FACTS, and DC grids.\nAdditional tasks will include:\nProviding the inputs required and supporting the grid connection preparation.\nPerform surveys/ carry out measurements on CERN existing electrical systems (surface and underground) and other similar telescope installations globally as appropriate, to retrieve the information useful for the studies.\nSupport the preparation of bill of quantities and cost estimate (CAPEX and OPEX).\nDefine and review the requirements of the electrical systems and co-ordinate with the other Study team members for 3D modelling of the electrical infrastructure for its integration into the overall model and the civil works.\nContribute to the (technological) survey of new technologies in the electrical distribution domain that could be deployed on the project.\nMore information here.\nYour profile\nExperience in developing and the use of the models for High Voltage, Medium Voltage, and Low Voltage networks.\nExperience in the conceptual design of the electrical installations in the industrial facilities.\nPrevious professional experience in the domain of the electrical network studies is considered an asset.\nExperience in the cost estimation processing would be an advantage.\nSkills\nKnow-how/ appreciation of the Clean Room application would be an advantage.\nKnowledge of designing the underground installations would be considered as an asset.\nInnovative problem-solving attitude.\nMindset to manoeuvre through and carry out multiple design iterations to support the early-stage development of the project.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Electrical Engineering (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166308209-electrical-engineer-for-einstein-telescope-en-el-epm-2026-170-grap-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166255211": {
+    "description": "What you'll do\nYou’ll join an environment where learning and discovery go hand in hand. As a Technical Student, you’ll gain hands-on experience while supporting projects in mechanical engineering. You’ll be part of a community where your curiosity and willingness to learn matter most.\nYour responsibilities\nLearn from and assist experienced engineers, technicians and scientists in your field of study.\nContribute to ongoing projects in areas such as design, manufacturing, assembly or testing of mechanical components and systems.\nTake part in day-to-day technical activities under close supervision.\nCollaborate and exchange ideas within an international and multidisciplinary team.\nYour profile\nYou are currently studying in Mechanical Engineering or a related field.\nYou are required or encouraged by your university to complete a practical training period.\nYou are eager to develop your skills through on-the-job learning.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills\nA good understanding of mechanical engineering fundamentals relevant to your studies.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166255211-technical-studentship-mechanical-engineering-2027-2?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166256699": {
+    "description": "What you'll do\nYou’ll join an environment where learning and discovery go hand in hand. As a Technical Student, you’ll gain hands-on experience while supporting projects in general and civil engineering. You’ll be part of a community where your curiosity and willingness to learn matter most.\nYour responsibilities\nLearn from and assist experienced engineers, technicians and scientists in your field of study.\nContribute to ongoing projects in areas such as design, analysis, surveying or construction-related activities.\nTake part in day-to-day technical activities under close supervision.\nCollaborate and exchange ideas within an international and multidisciplinary team.\nYour profile\nYou are currently studying in General or Civil Engineering or a related field.\nYou are required or encouraged by your university to complete a practical training period.\nYou are eager to develop your skills through on-the-job learning.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills\nA good understanding of general or civil engineering fundamentals relevant to your studies.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166256699-technical-studentship-general-civil-engineering-2027-2?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166254249": {
+    "description": "What you'll do\nYou’ll join an environment where learning and discovery go hand in hand. As a Technical Student, you’ll gain hands-on experience while supporting projects in information technologies, mathematics or robotics. You’ll be part of a community where your curiosity and willingness to learn matter most.\nYour responsibilities\nLearn from and assist experienced engineers, technicians and scientists in your field of study.\nContribute to ongoing projects in areas such as software development, computing infrastructure or robotics.\nTake part in day-to-day technical activities under close supervision.\nCollaborate and exchange ideas within an international and multidisciplinary team.\nYour profile\nYou are currently studying in Computer Science, Mathematics, Robotics, Engineering, or a related field.\nYou are required or encouraged by your university to complete a practical training period.\nYou are eager to develop your skills through on-the-job learning.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills\nA good understanding of computing or software engineering fundamentals relevant to your studies.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166254249-technical-studentship-it-mathematics-robotics-2027-2?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166251952": {
+    "description": "What you'll do:\nYou’ll join an environment where learning and discovery go hand in hand. As a Technical Student, you’ll gain hands-on experience while supporting projects in electrical and electronics engineering. You’ll be part of a community where your curiosity and willingness to learn matter most.\nYour responsibilities:\nLearn from and assist experienced engineers, technicians and scientists in your field of study.\nContribute to ongoing projects in areas such as installation, testing or maintenance of electrical and electronic systems.\nTake part in day-to-day technical activities under close supervision.\nCollaborate and exchange ideas within an international and multidisciplinary team.\nYour profile:\nYou are currently studying in Electrical Engineering, Electronics, or a related field.\nYou are required or encouraged by your university to complete a practical training period.\nYou are eager to develop your skills through on-the-job learning.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills:\nA good understanding of electrical engineering or electronics fundamentals relevant to your studies.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166251952-technical-studentship-electrical-electronics-engineering-2027-2?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166244933": {
+    "description": "What you'll do\nYou’ll join an environment where learning and discovery go hand in hand. As a Technical Student, you’ll gain hands-on experience while supporting projects in applied physics. You’ll be part of a community where your curiosity and willingness to learn matter most.\nYour responsibilities\nLearn from and assist experienced engineers, technicians and scientists in your field of study.\nContribute to ongoing projects in areas such as instrumentation, sensors, data acquisition or radiation measurements.\nTake part in day-to-day technical activities under close supervision.\nCollaborate and exchange ideas within an international and multidisciplinary team.\nYour profile\nYou are currently studying in Applied Physics, Engineering Physics or a related field.\nYou are required or encouraged by your university to complete a practical training period.\nYou are eager to develop your skills through on-the-job learning.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills\nA good understanding of applied physics fundamentals relevant to your studies.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166244933-technical-studentship-applied-physics-2027-2?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166244820": {
+    "description": "What you'll do:\nYou’ll join an environment where learning and discovery go hand in hand. As a Technical Student, you’ll gain hands-on experience while supporting projects in material and surface science. You’ll be part of a community where your curiosity and willingness to learn matter most.\nYour responsibilities:\nLearn from and assist experienced engineers, technicians and scientists in your field of study.\nContribute to ongoing projects in areas such as analyses, testing or characterisation of materials and coatings.\nTake part in day-to-day technical activities under close supervision.\nCollaborate and exchange ideas within an international and multidisciplinary team.\nYour profile:\nYou are currently studying in Applied Physics, Engineering Physics or a related field.\nYou are required or encouraged by your university to complete a practical training period.\nYou are eager to develop your skills through on-the-job learning.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills:\nA good understanding of material and surface science fundamentals relevant to your studies.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166244820-technical-studentship-material-surface-science-2027-2?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166237984": {
+    "description": "What you'll do:\nYou will spend up to 36 months working on your doctoral thesis in a truly unique environment where science, technology and innovation meet. You’ll be part of an international community of experts, gaining experience at the forefront of research and engineering.\nYour responsibilities:\nCarry out your doctoral research in collaboration with CERN and your home university.\nContribute to ongoing projects in domains such as applied physics, computing, engineering or related technical fields.\nPresent and document your work as part of your academic and research objectives.\nLearn from and work alongside world-class scientists, engineers and technicians within an international and multidisciplinary team.\nYour profile:\nYour field of study is in Applied Physics, Engineering, Computing, or a related area.\nYou are motivated to develop your research in a hands-on, collaborative and innovative environment.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills:\nSolid theoretical foundation in your research area, combined with an interest in practical applications.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166237984-doctoral-student-programme-2027-2?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000166200989": {
+    "description": "Le Service de psychiatrie de l’enfant et de l’adolescent recherche un médecin chef ou une médecin cheffe de clinique, avec ou sans titre de spécialité, pour un remplacement au sein de son unité d’hospitalisation.\nL’unité accueille des enfants et des adolescents et adolescentes de 6 à 18 ans présentant des problématiques pédopsychiatriques variées nécessitant des soins hospitaliers. Les prises en charge associent évaluation diagnostique, soins de crise et interventions thérapeutiques, en collaboration étroite avec les familles et le réseau de soins et socio-éducatif.\nVous assurez la supervision directe des médecins internes et participez à l’évaluation et au suivi des patients et patientes. Vous définissez les orientations thérapeutiques et veillez à la cohérence des projets de soins, de l’admission à la préparation de la sortie.\nVous contribuez à l’organisation de l’activité clinique et à la qualité des soins, en collaboration avec les médecins cadres, les autres chefs et cheffes de clinique et les responsables des équipes soignantes. Vous prenez une part active aux échanges de l’équipe pluridisciplinaire et au travail avec les familles et les partenaires du réseau.\nVous bénéficiez de l’appui des médecins cadres de l’unité et d’une supervision régulière. La diversité des situations rencontrées et le travail pluridisciplinaire offrent l’occasion de développer vos compétences cliniques, de supervision et de coordination des soins.\nVous participez également à l’activité de piquet du service, selon les modalités prévues pour le poste.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000166200989-chef-ou-cheffe-de-clinique-avec-ou-sans-titre-de-specialite-en-pedopsychiatrie-60-a-80-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000166150859": {
+    "description": "En qualité d'expert ou experte en soins spécialisés au sein du premier hôpital universitaire de Suisse, vous faites la différence en prenant en charge des patientes et patients aux fonctions vitales menacées, au sein d'un grand service de soins intensifs.\nDans notre Service des soins intensifs, vous dispensez des soins infirmiers de haute technicité englobant les dimensions curative, préventive, palliative, éducative et de réadaptation. Ces soins sont personnalisés et globaux, dispensés à une patientèle de tout âge et dans des situations présentant différents niveaux de complexité.\nLa surveillance intensive des patients et patientes, la mise en oeuvre sur prescription de thérapies de la douleur, l'exécution de mesures de réanimation et d'urgence, et l'utilisation d'appareils médico-techniques sont votre quotidien. L'ensemble des soins est délivré avec compétence, de manière holistique et empathique. Vous savez faire face à la complexité des situations rencontrées et aux interventions d'urgence, en agissant de façon rapide, souple et anticipatrice dans le cadre des activités qui vous sont déléguées.\nVous collaborez à l'encadrement et à la formation du nouveau personnel soignant, des étudiants et étudiantes en soins infirmiers, d'autres corps professionnels de la santé. Vous contribuez également au développement de la qualité et à la recherche dans le domaine de la santé.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000166150859-infirmier-ou-infirmiere-specialisee-en-soins-intensifs-adultes-80-a-100-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000166150679": {
+    "description": "Avez-vous imaginé devenir une experte ou un expert en soins spécialisés au sein du premier hôpital universitaire de Suisse ?\nEt que diriez-vous de faire la différence en prenant en charge des patients et patientes aux fonctions vitales menacées, au sein d'un grand service de soins intensifs.\nDans notre Service des soins intensifs, vous dispensez des soins infirmiers de haute technicité englobant les dimensions curative, préventive, palliative, éducative et de réadaptation. Ces soins sont personnalisés et globaux, dispensés à une patientèle de tout âge et dans des situations présentant différents niveaux de complexité.\nLa surveillance intensive des personnes prises en charge, la mise en œuvre sur prescription de thérapies de la douleur, l'exécution de mesures de réanimation et d'urgence, et l'utilisation d'appareils médico-techniques sont votre quotidien. L'ensemble des soins est délivré avec compétence, de manière holistique et empathique. Vous savez faire face à la complexité des situations rencontrées et aux interventions d'urgence, en agissant de façon rapide, souple et anticipatrice dans le cadre des activités qui vous sont déléguées.\nVous collaborez à l'encadrement et à la formation du nouveau personnel soignant, des étudiantes et étudiants en soins infirmiers, des aides-soignants et aides-soignantes, et d'autres corps professionnels de la santé. Vous contribuez également au développement de la qualité et à la recherche dans le domaine de la santé.",
+    "external_url": "https://jobs.smartrecruiters.com/HUG/744000166150679-infirmiers-ou-infirmieres-en-soins-intensifs-adultes-en-vue-d-une-formation-specialisee-80-a-100-?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166231714": {
+    "description": "What you'll do:\nYou’ll gain practical experience in an international and multicultural environment while learning how administration supports world-leading scientific research. As an Administrative Student, you’ll develop your skills, contribute to real projects and discover how your studies translate into meaningful work.\nYour responsibilities:\nLearn from and assist experienced professionals in your field of study.\nSupport daily operations by preparing documents, analysing data or helping coordinate activities.\nTake part in day-to-day support activities under close supervision.\nCollaborate and exchange ideas within an international and multidisciplinary team.\nYour profile:\nYou are currently studying in Administration, Communication, Finance, Human Resources, Law, Logistics, Procurement, or a related field.\nYou are required or encouraged by your university to complete a practical training period.\nYou are eager to develop your skills through on-the-job learning.\nYou enjoy teamwork and learning from others in a collaborative setting.\nYour skills:\nA good understanding of office software and digital tools relevant to your studies.\nCuriosity, precision and a proactive attitude towards learning.\nGood communication skills and ability to work effectively in a multicultural team.\nPlease note that in case you are studying in a STEM/engineering field, you are not eligible to apply for this position. Instead, please consider applying for the CERN Technical Student programme.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166231714-administrative-student-programme-2027-2?oga=true",
+    "status": "matched"
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166147470": {
+    "description": "Introduction:\nThe Engineering Department (EN) pushes forward the limits of technology so that physicists can carry out their research. Within the EN Department, the Cooling and Ventilation (EN-CV) Group is responsible for the design, the construction, the operation and the maintenance of the cooling and ventilation plants for large energy physics accelerators, experiments and technical facilities. The EN-CV group pursues sustainable cooling and ventilation systems enhancing energy savings and recovery.\nAre you a well-organised mechanical technician interested in equipment safety and regulatory compliance, ready to contribute to the reliability of CERN’s cooling and ventilation installations?\nYou will join the Methods, Store and Electrical Section (EN-CV-CES), which oversees maintenance methods, implementation of computerised maintenance management (CMMS), spare parts management, electrical works, and the regulatory compliance of cooling and ventilation installations.\nIn this role, you will coordinate statutory inspections and regulatory follow-up of equipment, maintain accurate records and work closely with safety specialists, operation teams and contractors to ensure equipment remains compliant and available.\nFunctions:\nRegister and maintain equipment subject to statutory inspections in the CMMS, including newly commissioned equipment, ensuring accurate inventories, equipment records, and inspection plans.\nPlan, supervise and follow up periodic inspections, pressure tests and requalification, in coordination with HSE specialists, installation operators and external inspection bodies.\nMonitor regulatory deadlines, inspection findings and corrective actions, ensuring timely follow-up of nonconformities and escalation of compliance risks.\nReview, compile and organise technical and regulatory documentation, including test reports, certificates, drawings and equipment dossiers, ensuring completeness and conformity.\nEnsure traceability of inspection results and equipment documentation, with structured archiving in the documentation management system and accurate links to CMMS records.\nCoordinate and supervise site interventions with operators and contractors, and contribute to audits, reporting, and compliance performance indicators.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000166147470-technician-for-regulatory-compliance-of-cooling-ventilation-en-cv-ces-2026-245-ld-?oga=true",
+    "status": "matched",
+    "title": "Technician for Regulatory Compliance of Cooling Ventilation (EN-CV-CES-2026-245-LD)",
+    "company": "CERN",
+    "location": "Geneva, Switzerland",
+    "posted_date": "2026-12-09",
+    "department": "Engineering",
+    "score": 4,
+    "matched_keywords": [
+      "location:geneva"
+    ],
+    "deducted_keywords": []
+  },
+  "https://www.michaelpage.ch/fr/job-detail/specialiste-rh-mission-de-6-mois/ref/jn-112026-7151218?lang=en": {
+    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-rh-mission-de-6-mois/ref/jn-112026-7151218?lang=en",
+    "status": "matched",
+    "title": "Spécialiste RH - mission de 6 mois",
+    "company": "Michael Page Switzerland",
+    "location": "Switzerland",
+    "posted_date": "",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Switzerland"
+    ]
   }
 }
