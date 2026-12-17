@@ -801,7 +801,8 @@
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Data-Scientist---Engineer---DNA-Encoded-Library-Technology--DELT-_202610-125078-1": "ignored",
     "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Patent-Attorney-II_REQ-10090896-2": "ignored",
     "https://lonza.wd3.myworkdayjobs.com/Lonza_Careers/job/CH---Visp/Associate-Principal-Scientist---Analytical-Development--Microbial--80--100---m-w-d-_R80177-1": "ignored",
-    "https://jobs.smartrecruiters.com/Sobi/744000160591469--senior-statistical-scientist?oga=true": "ignored"
+    "https://jobs.smartrecruiters.com/Sobi/744000160591469--senior-statistical-scientist?oga=true": "ignored",
+    "https://jobs.smartrecruiters.com/Sobi/744000155225129-medical-science-liaison-haemophilia?oga=true": "ignored"
   },
   "_generic:Hurdle Bio": {
     "keywords": "biomarker,precision medicine"
@@ -1413,7 +1414,7 @@
     "title": "Manager, Regional Regulatory Lead (EU)",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Zurich, Opfikon, CSL Vifor",
-    "posted_date": "2026-11-20",
+    "posted_date": "2026-11-21",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -1444,7 +1445,7 @@
     "title": "Business Development Director",
     "company": "KBI Biopharma",
     "location": "Switzerland - Plan-les-Ouates",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -1467,7 +1468,7 @@
     "title": "Regulatory Affairs Consultant (German and French language skills)",
     "company": "Parexel",
     "location": "Switzerland-Remote",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -1570,11 +1571,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000163454809-medecin-adjointe-ou-adjoint-responsable-de-l-hemovigilance-50-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163452400": {
-    "description": "Nous offrons un poste de cheffe ou chef de clinique avec des connaissances de base en chirurgie pédiatrique et/ou avec de l’expérience en chirurgie adulte générale.\nDans le cadre de vos fonctions en qualité de cheffe ou chef de clinique avec ou sans titre de spécialité en chirurgie pédiatrique, vous garantissez la qualité des prestations médicales dans l’unité de soins hospitaliers, à l’hôpital de jour ainsi qu’en policlinique et au bloc opératoire.\nVous coordonnez les activités pratiques ainsi que les stratégies diagnostiques et thérapeutiques des patientes et patients qui vous sont confiés en étroite collaboration avec les médecins adjoints et adjointes.\nEvoluant dans un environnement universitaire stimulant, au sein d’une équipe pluridisciplinaire, vous contribuez aussi à la formation des médecins internes.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000163452400-chef-ou-cheffe-de-clinique-avec-ou-sans-titre-de-specialite-a-l-unite-de-chirurgie-pediatrique-100-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163435594": {
     "description": "En tant qu’apprenti logisticien ou logisticienne en orientation stockage, vous avez pour mission de réceptionner les marchandises, identifier et contrôler les produits. Vous scannez des codes-barres pour introduire les arrivages dans le système informatisé de gestion du stock et vous les entreposez selon leur nature.\nVous assurez la préparation des commandes destinées aux unités de soins et à tous les autres secteurs d’activités de l’institution. Vous utilisez divers outils informatiques et de communication pour transmettre, enregistrer et sauvegarder des données. Vous gérez l'état des stocks et garantissez l'adéquation et l'optimisation des seuils de stocks dans leur globalité. Vous collaborez, par ailleurs, avec l’administration, les ateliers biomédicaux, le Secteur des gaz médicaux, les services technique et la Centrale d’achat.\nDurant les 3 années de formation, vous avez l’opportunité de travailler dans chaque secteur de la logistique hospitalière, afin de transposer vos compétences dans des environnements variés. Vous pouvez ainsi vous familiariser avec des communautés de pratique et de vie. Le tournus interne vous offre des expériences aussi riches que variées, ce qui vous permet d'améliorer et d'accroître votre employabilité.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000163435594-apprentissage-logisticien-ou-logisticienne-en-stockage-cfc-100-?oga=true",
@@ -1625,11 +1621,6 @@
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000163856804": {
     "description": "Join the CERN Neutrino Platform and contribute to the DUNE (Deep Underground Neutrino Experiment), an international scientific collaboration at the forefront of neutrino physics research. We are looking for a Detector Physicist with a background in High Energy Physics and specialised expertise in Liquid Argon (LAr) Time Projection Chamber (TPC) detectors.\nThe successful candidate will take responsibility for specific technical activities related to the DUNE Vertical Drift Far Detector, focusing on the assembly, testing, characterisation and validation of detector components and systems, in close collaboration with scientists and engineers at the CERN Neutrino Platform.\nYour responsibilities:\nCarry out the testing and characterisation of Charge Readout Planes for the DUNE Vertical Drift Far Detector.\nPerform the assembly and validation of Charge Readout Units and their associated readout electronics under cryogenic conditions.\nCoordinate and follow up on technical activities with industrial partners involved in the production and assembly of LAr TPC electrodes.\nAnalyse and assess the quality of manufactured detector components against the required specifications.\nPlan and carry out the testing and validation of detector systems, analyse their performance and document the results.\nThis role includes team supervision responsibilities.\nYour profile:\nManufacturing and assembly of large printed circuit boards (PCBs) for the readout electrodes of particle detectors.\nQuality Assurance and Quality Control (QA/QC) of detector components.\nTesting and characterisation of small- and large-scale particle detectors.\nDetector readout and Data Acquisition (DAQ) systems.\nSkills:\nKnowledge of signal formation and process in noble liquid-based detector.\nProficiency in software development in C++ and Python for detector data analysis.\nExpertise in developing program of data acquisition systems to control and monitor real-time detector performance.\nExcellent communication skills, flexibility and adaptability, with the ability to work effectively in large international collaborations.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Applied Physics, Detector Technologies (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000163856804-particle-detector-production-physicist-ep-nu-2026-184-grap-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163848719": {
-    "description": "En tant que cheffe ou chef de clinique, vous assurez la prise en charge des patientes et patients hospitalisés et ambulatoires présentant des pathologies gastro-entérologiques et hépatologiques. Vous participez aux activités diagnostiques et thérapeutiques du service, y compris aux procédures endoscopiques.  \nVous collaborez étroitement avec les médecins adjoints et adjointes et les équipes multidisciplinaires afin d'élaborer les stratégies diagnostiques et thérapeutiques les plus adaptées. \nVous faites preuve de résilience, de sens clinique et d’une grande capacité d’analyse dans la prise en charge de situations parfois complexes. Grâce à votre sens de l’organisation et à votre capacité à prioriser, vous assurez efficacement vos activités cliniques tout en répondant aux multiples sollicitations (patients et patientes, téléphones, correspondances, réunions).  \nVous évoluez dans un environnement exigeant, à l’interface des soins, de l’enseignement et de la recherche. À ce titre, vous collaborez étroitement avec l’ensemble de l’équipe médico-soignante et veillez à une communication claire, fluide et respectueuse, tant avec vos collègues qu’avec les patientes et patients, en adaptant votre discours à leur compréhension. \nEn vous appuyant sur votre esprit d’équipe, vous faites preuve de solidarité face aux imprévus. En tant que cheffe ou chef de clinique, vous participez activement à la supervision et à la formation des médecins internes et médecins stagiaires du département de médecine dans le domaine de la gastro-entérologie et hépatologie, en adoptant une posture de mentorat et en partageant votre expertise.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000163848719-chef-ou-cheffe-de-clinique-avec-ou-sans-titre-de-specialite-en-gastro-enterologie-et-hepatologie-80-a-100-?oga=true",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163825619": {
@@ -1813,21 +1804,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000164807373-chef-ou-cheffe-de-clinique-avec-titre-de-specialite-en-medecine-physique-et-readaptation-orthopedique-80-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164748165": {
-    "description": "Au sein d'une unité de médecine général et pneumologie, vous participez à la prise en charge globale des patientes et patients hospitalisés en assurant des soins d’hygiène et de confort. En collaboration avec l’équipe soignante pluridisciplinaire, vous contribuez à garantir des soins de qualité, centrés sur les besoins et le bien-être des patients et patientes.\nVous accueillez, accompagnez et installez la patientèle ainsi que leurs proches, en veillant à leur confort, leur sécurité et leur bien-être tout au long de leur hospitalisation.\nVous réalisez les soins relevant de votre champ de compétences, dans le respect des protocoles institutionnels, des règles d’hygiène, d’asepsie et de sécurité.\nVous assistez la patientèle dans les activités de la vie quotidienne et favorisez le maintien de leur autonomie.\nVous participez à la surveillance de l’état général des patients et patientes et signalez toute modification ou situation particulière et assurez ainsi des transmissions fiables et pertinentes garantissant la continuité des soins.\nVous contribuez à la prévention des complications liées à l’hospitalisation, notamment en matière de mobilité, de prévention des chutes, des escarres et de maintien du confort.\nVous utilisez les outils informatiques institutionnels, notamment le dossier patient informatisé (DPI) et Winrest, afin de garantir la traçabilité des soins et des observations.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164748165-aide-en-soins-et-accompagnement-80-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164750810": {
-    "description": "En tant coordinateur ou coordinatrice de greffe et programmation, vous assurez la coordination globale de la patientèle ainsi que la planification en Policlinique d’Onco-Hématologie pédiatrique.\nVous coordonnez et planifiez les séjours en hôpital de jour, les traitements, les consultations et les investigations, en tenant compte des prescriptions médicales et des ressources disponibles.\nVous participez à la planification des greffes, organisez les bilans pré-transplantation et les évaluations des donneurs et donneuses vivantes, ainsi que le suivi ambulatoire et post-transplantation de la patientèle.\nVous informez et accompagnez les patient et patientes, leurs proches et les donneurs et donneuses tout au long de leur parcours, en répondant à leurs questions et en assurant la coordination de leur prise en charge.\nVous apportez un soutien relationnel, individualisé aux patients et patientes et vous contribuez à l’éducation thérapeutique afin d’accompagner la patientèle et sa famille dans l’adhésion aux soins et surveillances post-transplantation.\nVous assurez la gestion des dossiers, des rendez-vous et des données liées à la transplantation, ainsi que la mise à jour des registres, des statistiques, des protocoles et des procédures JACIE.\nVous collaborez étroitement avec les équipes médicales, infirmières et les différents services partenaires afin de garantir la qualité, la continuité et la sécurité des prises en charge.\nVous anticipez les besoins en matière de consultations et d'hospitalisations, en collaboration avec la hiérarchie.\nVous participez à l'amélioration des pratiques, à la gestion des projets du service ainsi qu'à la formation et à l'encadrement du nouveau personnel.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164750810-coordinateur-ou-coordinatrice-de-greffe-et-programmation-des-patients-et-patientes-de-l-unite-de-medecine-a1-80-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164749785": {
-    "description": "En qualité de secrétaire, vous assistez un ou plusieurs cadres de santé, notamment médecins chefs ou cheffes de clinique ou médecins adjoints et adjointes pour la gestion et l'organisation administrative de leurs activités, dans les domaines cliniques, académiques et de recherches, en assurant l'interface entre les différentes filières professionnelles. Vous êtes également la personne de contact pour les échanges avec l'Université. \nVous organisez les rendez-vous, les séances et les séminaires en gérant l’agenda électronique de ces cadres de santé. Vous anticipez et préparez les dossiers, rédigez les comptes rendus de séance et coordonnez le suivi des décisions prises.  \nTout en répondant aux diverses sollicitations parallèles, vous menez à bien et de manière autonome les activités administratives en lien avec votre fonction telles que la gestion des horaires des médecins, la gestion administrative des fonds privés ou facultaires, l’organisation des congrès et colloques du corps médical, le support administratif aux projets des cadres du service, ou encore le suivi du budget alloué au service et à la recherche. \nSelon l’activité, vous préparez les dossiers patients et après les consultations, vous assurez de manière autonome le suivi des consultations. Au besoin, vous programmez les examens médicaux complémentaires. Grâce à votre aisance relationnelle, vous accueillez, renseignez et orientez la patientèle se présentant à l’unité et vous gérez les appels téléphoniques entrants. \nVotre rôle implique une gestion rigoureuse des priorités, une organisation permettant l’anticipation et une capacité à répondre efficacement aux sollicitations variées. Vous faites preuve de proactivité pour effectuer les tâches logistiques découlant de la vie d’un secrétariat comme les commandes, les demandes d'engagement, de remboursement ou de formation. \nVous développez un lien de proximité avec vos collègues secrétaires, assurez leur remplacement en cas d’absence et prenez en charge la réalisation ainsi que la vérification des demandes de renseignements médicaux pour le service.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164749785-secretaire-de-cadre-hospitalo-universitaire-au-service-de-gastro-enterologie-et-d-hepatologie-100-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164747775": {
     "description": "Au vu de l'évolution des activités du service et afin de créer un pool de remplacements (maladie, accidents, maternité), le service de radiologie est à la recherche de plusieurs techniciens ou techniciennes en radiologie médicale.\nDans le cadre de votre mission, vous assumez, sous la responsabilité médicale du radiologue, la prise en charge globale et adaptée de la patientèle en vue de la réalisation des examens diagnostiques et des traitements. Vous assurez sa sécurité, celle des personnes l'accompagnant ainsi que de tous les intervenantes et intervenants. Vous garantissez la qualité des résultats et des procédures choisies dans la réalisation des actes diagnostiques et thérapeutiques et vous maîtrisez les moyens technologiques selon l’avancement de votre parcours professionnel.\nVous prenez également en charge la coordination, l’organisation et la gestion des actes radiologiques en mobilisant les ressources humaines et techniques, ainsi vous assistez le ou la médecin radiologue lors de ses actes diagnostiques ou thérapeutiques. Vous offrez un encadrement et un enseignement clinique évolutif et adapté aux différents types d’apprenants et apprenantes et vous actualisez vos propres connaissances.\nEnfin, vous prenez part au développement et à la recherche, vous contribuez à l’amélioration des procédures et des méthodes de travail ainsi qu’au développement de la profession.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000164747775-technicien-ou-technicienne-en-radiologie-medicale-100-?oga=true",
@@ -1889,11 +1865,6 @@
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000165185209": {
     "description": "Votre mission se déroulera au sein de l’Unité de Consultation Ambulatoire de Santé des Adolescent et jeunes adultes (CASAA) des HUG. L’activité s’exerce principalement auprès d’une population migrante, dans un contexte nécessitant une approche interculturelle.\nVous réalisez les interventions cliniques et thérapeutiques auprès des patientes et patients qui vous sont confiés, le plus souvent issus de contextes migratoires. Vous contribuez à l’évaluation de leurs besoins, à la mise en œuvre des plans de soins et à la coordination de leur parcours de santé en collaboration avec les différents partenaires concernés.\nVous garantissez des prestations médicales de qualité, tant sur le plan clinique et administratif qu'organisationnel, sous la supervision de la hiérarchie médicale\nVous contribuez à la formation des médecins stagiaires.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000165185209-medecin-interne-remplacant-ou-remplacante-a-l-unite-de-consultation-ambulatoire-de-sante-des-adolescents-et-jeunes-adultes-casaa-50-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000165383149": {
-    "description": "Introduction\nThe CERN ATLAS Team plays a major role in the construction of the future silicon ATLAS Inner Tracker (ITk). In particular, the CERN Detector Technologies (DT) team focuses on the realisation of the Pixel Outer Barrel for the ITk. Our activities include the design, prototyping and assembly of the support structures and tooling as well as the final detector integration, installation and testing. As a mechanical/electromechanical technician in the CERN-DT Team, you will join the Engineering Office Section (EP-DT-EO) and work closely with personnel from the ATLAS Group (EP-ATL) and the Technical Coordination Team of the ATLAS Experiment in the design and construction of the ATLAS ITk Pixel Outer Barrel.\nFunctions\nParticipate in the production, testing and installation of the Pixel Outer System services and their support structures (e.g. trolleys).\nSupport the design, manufacturing and installation of temporary services and infrastructure for testing during the integration of the Pixel Detector.\nParticipate hands-on in the integration of the Pixel Outer System and its insertion into ITk in the SR1 cleanroom, contributing to the development and fabrication of the corresponding tooling.\nParticipate in the ITk installation in the ATLAS cavern, supporting preparation of Pixel services for installation as well as connections after insertion.\nDocument manufacturing and installation procedures as well QC information of tools and production parts to ensure traceability.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000165383149-mechanical-electromechanical-technician-atlas-itk-upgrade-ep-dt-eo-2026-215-ld-?oga=true",
     "status": "matched"
   },
   "/job/NLD-Remote/Senior-Medical-Writer---Remote--FSP-Team_25115275": {
@@ -1991,146 +1962,6 @@
       "location:Rue Gabrielle-Perret-Gentil 4, Switzerland"
     ]
   },
-  "https://www.michaelpage.ch/de/job-detail/business-development-manager-schweiz-wohnungswirtschaft/ref/jn-092026-7094364?lang=en": {
-    "external_url": "https://www.michaelpage.ch/de/job-detail/business-development-manager-schweiz-wohnungswirtschaft/ref/jn-092026-7094364?lang=en",
-    "status": "ignored",
-    "title": "Business Development Manager Schweiz - Wohnungswirtschaft",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/job-detail/investor-relations-business-development-private-markets/ref/jn-112026-7152306": {
-    "external_url": "https://www.michaelpage.ch/job-detail/investor-relations-business-development-private-markets/ref/jn-112026-7152306",
-    "status": "matched",
-    "title": "Investor Relations & Business Development - Private Markets",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-projets-transformation-rh-hfx-cdd-24-mois/ref/jn-122026-7158189?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-projets-transformation-rh-hfx-cdd-24-mois/ref/jn-122026-7158189?lang=en",
-    "status": "matched",
-    "title": "Spécialiste Projets & Transformation RH (H/F/X) CDD 24 mois",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/de/job-detail/junior-business-development-baubranche/ref/jn-122026-7157600?lang=en": {
-    "external_url": "https://www.michaelpage.ch/de/job-detail/junior-business-development-baubranche/ref/jn-122026-7157600?lang=en",
-    "status": "matched",
-    "title": "Junior Business Development - Baubranche",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-assurances-rc-nationale-fr-eng/ref/jn-102026-7131578?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-assurances-rc-nationale-fr-eng/ref/jn-102026-7131578?lang=en",
-    "status": "matched",
-    "title": "Spécialiste Assurances RC Nationale FR / ENG 80% - 100% (m / f)",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-payroll/ref/jn-112026-7149284?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-payroll/ref/jn-112026-7149284?lang=en",
-    "status": "ignored",
-    "title": "Spécialiste Payroll",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-paie-80-100/ref/jn-112026-7145840?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-paie-80-100/ref/jn-112026-7145840?lang=en",
-    "status": "ignored",
-    "title": "Spécialiste Paie - CDD",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/job-detail/client-portfolio-manager-investment-associate/ref/jn-092026-7101747": {
-    "external_url": "https://www.michaelpage.ch/job-detail/client-portfolio-manager-investment-associate/ref/jn-092026-7101747",
-    "status": "ignored",
-    "title": "Client Portfolio Manager / Investment Associate",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/job-detail/senior-global-regulatory-affairs-leader/ref/jn-102026-7123784": {
-    "external_url": "https://www.michaelpage.ch/job-detail/senior-global-regulatory-affairs-leader/ref/jn-102026-7123784",
-    "status": "ignored",
-    "title": "Senior Global Regulatory Affairs Leader (a)",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
-  "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-salaires-mission-temporaire/ref/jn-102026-7120040?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/sp%C3%A9cialiste-salaires-mission-temporaire/ref/jn-102026-7120040?lang=en",
-    "status": "ignored",
-    "title": "Spécialiste Salaires - mission temporaire",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166320039": {
     "description": "You will join the team that designs, installs, operates, and optimises high power radio-frequency systems across CERNs accelerator complex. Your focus will be to contribute to the R&D on high-efficiency RF power sources with the Future Circular Collider (FCC-ee) as the main application. Working across the whole simulation chain, from beam dynamics to the RF components, you will contribute to the design studies of novel tube concepts and of the high-power RF components around them.\nDoing so, you will be able to collaborate with other RF Engineers in your team as well as Engineers from other teams within CERN.\nYour responsibilities\nPerform electromagnetic and beam dynamics simulations of RF power sources (1D to 3D, including particle-in-cell) to optimise efficiency, gain and stability.\nModel RF structures and assess high-power limits such as multipacting, arcing and thermal load.\nCompare simulation results with measurements on test vehicles and prototypes.\nDevelop Python scripts to automate simulation workflows, parameter scans and post-processing.\nDocument and present the work in technical notes, collaboration meetings, workshops and conference papers.\nMore information here.\nYour profile\nHands-on experience with 3D electromagnetic simulation codes (CST Studio Suite, HFSS, KlyC or similar).\nBasic knowledge of Python programming for automation, data analysis and plotting.\nSkills\nExtensive knowledge in electromagnetism and microwave engineering.\nInitial knowledge of charged particle beam dynamics, ideally of electron beams.\nGood communication and documentation skills.\nAbility to work both independently and within a multidisciplinary team.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Electronics Engineering, Applied Physics (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000166320039-rf-and-microwave-engineer-sy-rf-mks-2026-190-grap-?oga=true",
@@ -2221,20 +2052,6 @@
     ],
     "deducted_keywords": []
   },
-  "https://www.michaelpage.ch/fr/job-detail/specialiste-rh-mission-de-6-mois/ref/jn-112026-7151218?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/specialiste-rh-mission-de-6-mois/ref/jn-112026-7151218?lang=en",
-    "status": "matched",
-    "title": "Spécialiste RH - mission de 6 mois",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166385956": {
     "description": "The Engineering Department (EN) pushes back the limits of technology so that physicists can carry out their research. Within the Electrical Engineering (EL) group of the EN department, you will join the Maintenance and Operation (MO) section, which operates and maintains CERN's electrical distribution network.\nYour responsibilities\nContribute to the management of electrical equipment throughout its lifecycle, from procurement and installation to maintenance activities.\nManage supply contracts for low-voltage switchboards: coordinate with suppliers and follow up on orders, deliveries, warranties and after-sales services.\nPrepare technical specifications and tender documents and contribute to the correspondent procurement activities.\nContribute to define and improve equipment data models in CERN's Computerised Maintenance Management System (CMMS), so that technical information, drawings and as-built documentation are organised and kept up to date.\nCoordinate and follow up on site surveys, from data collection and verification to process and update the corresponding information in the CMMS.\nWork with maintenance managers to define preventive and corrective maintenance activities in the CMMS, including maintenance task plans, standard work orders, required resources and spare parts.\nSupport engineers, technicians and contractors in using the CMMS through training, user guides and technical assistance.\nContribute to developing dashboards and KPIs that monitor maintenance activities, equipment performance and data quality.\nCollaborate with the Asset Management team to improve and harmonise equipment data and work management processes across equipment families in the CMMS.\nMore information here.\nYour profile\nGood knowledge of electrical assets such as transformers and MV/LV switchgear.\nFirst experience with, or a strong interest in, Computerised Maintenance Management Systems (CMMS).\nGood understanding of project management and procurement processes.\nFamiliarity with technical documentation, specifications and engineering drawings.\nSkills\nStrong interest in electrical equipment, its lifecycle and maintenance processes.\nInterest in procurement and contract management, with the ability to communicate effectively with different stakeholders and follow up on commitments.\nWillingness to learn and to help improve existing methods and processes.\nStructured approach to work, with strong attention to detail.\nGood organisational skills, with the ability to prioritise tasks and manage responsibilities.\nPositive and collaborative attitude, with strong teamwork and communication skills.\nSpoken and written English or French, with a commitment to learn the other language.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Electrical/Industrial Engineering (or a related field) and your highest educational qualification is either a Bachelor's or Master's degree.\nYou have never had a CERN fellow or graduate contract before.\nApplicants without University degree are not eligible.\nApplicants with a PhD are not eligible.",
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000166385956-junior-electrical-systems-asset-manager-en-el-mo-2026-253-grae-?oga=true",
@@ -2294,20 +2111,6 @@
     "description": "L’unité d’hospitalisation 7BL accueille des personnes adultes atteintes de maladies oncologiques, à différentes étapes de leur parcours de soins. Les prises en charge associent traitements, surveillance, soins de support et accompagnement des patients et de leurs proches, dans un contexte clinique et humain parfois complexe.\nEn tant qu’aide en soins et accompagnement (ASA), vous intégrez une équipe médico-soignante interprofessionnelle engagée dans des soins individualisés, sécuritaires et empreints d’humanité.\nVous contribuez au confort, à la sécurité, à l’hygiène et au maintien de l’autonomie de la patientèle, dans le respect de leur dignité, de leurs habitudes et de leurs besoins.\nVous réalisez les soins d’hygiène, de confort et d’accompagnement relevant de votre champ de compétences, en collaboration avec les infirmières et infirmiers.\nVous accompagnez les patients et patientes lors des repas, de la mobilisation et des activités de la vie quotidienne, en tenant compte de leur fatigue, de leur fragilité et de l’évolution de leur état de santé.\nVous observez l’état général et le bien-être de la patientèle, repérez les changements ou difficultés et transmettez rapidement les informations pertinentes à l’équipe infirmière. Vous participez à la prévention des chutes, des lésions de pression et des risques infectieux, selon les procédures en vigueur.\nVous assurez l’entretien et la décontamination du matériel ainsi que la propreté de l’environnement immédiat de la ou du patient. Vous participez à la gestion des commandes, du matériel et des consommables de l’unité.\nVous utilisez les outils informatiques institutionnels, notamment le dossier patient informatisé (DPI), dans le respect de vos responsabilités et des règles de confidentialité.\nVous collaborez étroitement avec les professionnelles et professionnels de l’unité, contribuez aux transmissions et accompagnez avec tact les patients et patientes et leurs proches, y compris dans les situations de vulnérabilité ou de fin de vie.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000166387119-aide-en-soins-et-accompagnement-unite-d-oncologie-medicale-7bl-70-?oga=true",
     "status": "matched"
-  },
-  "https://www.michaelpage.ch/de/job-detail/business-development-baubranche/ref/jn-122026-7163249?lang=en": {
-    "external_url": "https://www.michaelpage.ch/de/job-detail/business-development-baubranche/ref/jn-122026-7163249?lang=en",
-    "status": "matched",
-    "title": "Business Development - Baubranche",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
   },
   "/job/US-Blue-Bell-ICON/Principal-Medical-Writer_JR165984": {
     "description": "Principal Medical Writer\nAt ICON Strategic Solutions, you will work in a sponsor-dedicated model, supported by ICON’s global expertise.\n\nAs the world’s largest FSP organisation, with over 90 sponsor partnerships, we offer stability, career development and a collaborative environment where your work contributes to the development of treatments that benefit patients worldwide.\n\nAs a Principal Medical Writer at ICON, you will be responsible for leading the development of high-quality regulatory and clinical documents that effectively communicate scientific and medical information.\n \nWhat You Will Do:\nYou will oversee medical writing workstreams, ensuring deliverables meet quality and timeline expectations.\n \nKey responsibilities include:\nPlan, draft and revise scientific, clinical or regulatory documents using source evidence.\nInterpret clinical, statistical and scientific information accurately.\nCoordinate author, reviewer and stakeholder input through document development.\nMaintain consistency, traceability and document quality across revisions.\nApply relevant style, regulatory and quality standards.\nProvide technical guidance, peer review or mentoring on complex work within the discipline.\n \nRequired qualifications and experience\nScientific, clinical, pharmacy or related degree, or equivalent relevant scientific writing expertise.\nSignificant experience in medical writing, particularly in regulatory submissions and clinical documentation.\nUnderstanding of regulatory requirements and industry standards for clinical writing.\nExperience producing scientific, clinical or regulatory content.\nExperience interpreting clinical, statistical and scientific information accurately.\nExperience coordinating author, reviewer and stakeholder input through document development.\nExperience maintaining consistency, traceability and documenting quality across revisions.\nExperience reviewing colleagues’ work and providing technical guidance on medical and scientific writing.\n \nPreferred qualifications and experience\nAdvanced scientific degree.\nProfessional medical writing experience in a CRO, pharmaceutical or biotech environment.\nExperience with regulatory submission documents or publication standards.\n\nEmployment with ICON is contingent upon having the legal right to work in the country where the role is based.\n\nRewards & Benefits\nICON offers a competitive and comprehensive total rewards package designed to support your health, wellbeing, and career development.\n\nBenefits may include:\nCompetitive base salary and performance related incentives\nHealth and wellbeing programmes including medical, dental, and vision coverage where applicable\nRetirement and pension plans\nLife assurance and disability coverage\nEmployee assistance programmes and wellbeing resources\nLearning and development opportunities through structured training and career pathways\n\nBenefits may vary depending on role and location.\n\nVisit our careers site to read more about the benefits ICON offers.\n\nInclusion and Accessibility\nICON is an equal opportunity employer. We are committed to building an inclusive and accessible workplace where everyone feels valued and supported.\n\nIf you require reasonable accommodations during the recruitment process, please let us know or submit a request here.\n\nAre you a current ICON Employee? Please click here to apply",
@@ -2427,20 +2230,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000166886969-aide-en-soins-et-accompagnement-au-service-de-medecine-palliative-100-?oga=true",
     "status": "matched"
   },
-  "https://labcorp.wd1.myworkdayjobs.com/en-US/External/jobs": {
-    "external_url": "https://labcorp.wd1.myworkdayjobs.com/en-US/External/jobs",
-    "status": "matched",
-    "title": "Regulatory Coordinator (12-month contract)",
-    "company": "Labcorp",
-    "location": "CHE - Geneva - 7 rue Moise-Marcinhes",
-    "posted_date": "2026-11-27",
-    "department": "",
-    "score": 4,
-    "matched_keywords": [
-      "location:geneva"
-    ],
-    "deducted_keywords": []
-  },
   "/job/Uxbridge---GB/Senior-Director--Global-Clinical-Development--Indication-Lead_R1608955": {
     "description": "At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the lives of patients, and the careers of those who do it.\n\nPosition Summary\nThis Senior Director, Global Clinical Development serves as the Clinical Indication Lead for one or more indications of a given asset.  This role is accountable for clinical strategy and execution in the given indication(s).  This role leads a team of physicians and scientists in the design, execution, analysis, and interpretation of all clinical studies for respective indications of a given asset.   \n\nKey Responsibilities\nClinical Strategy & Asset Leadership:\nOwns and drives clinical development strategy across given asset indications, aligned to overall asset strategy, Target Product Profile (TPP), and relevant disease area strategy.\nMay lead the Clinical Development Team(s) for given indication(s) depending on program structure\nProvides clinical and disease area expertise to integrated disease area and portfolio and therapeutic level strategies\nRepresents Clinical as the internal and external authority for the indication/disease area, including regulatory interactions and Business Development support.\nEngages cross-functionally with internal leaders and partners with external investigators, key opinion leaders, and patient advocacy groups.\nPresents clinical strategy, data, and risk assessments to governance bodies, health authorities, and senior leadership.\n \nClinical Study Design, Execution & Oversight\nLeads a team of physicians and scientists in the design, execution, analysis, and interpretation of all clinical studies for given asset indication(s)\nEnsures studies meet regulatory, quality, medical, and access objectives and are aligned with target label indications.\nEnsures high quality, timely delivery of innovative protocols and data packages for CSRs and Regulatory Filings; implements quality assurance plans \nAccountable for clinical content and data quality for CSRs, trial documents, regulatory submissions, briefing books, and publications.\nOversees trial progress, proactively identifies and mitigates risk, and provides regular status and risk updates to senior management.\nChampions quality, compliance, and GCP adherence across all clinical activities, partnering with Development Operations and Compliance as needed.\n \nTeam Leadership & Talent Development\nSets priorities aligned to program objectives and works with Clinical Asset leadership to ensure appropriate budget/resourcing\nAttracts, develops, and retains top clinical talent through effective leadership, mentoring, and training.\nFosters a culture of scientific excellence, collaboration, innovation, and accountability.\n\nQualifications & Experience\nAdvanced degree in Life Sciences required (PhD, PharmD, MS, RN, MD or related field, MD)\nDeep clinical and therapeutic area expertise with advanced knowledge of drug development, competitive landscape, and health authority expectations.\n Relevant experience, including leadership in the design and execution of multiple clinical trials.\nDemonstrated success in people leadership and/or matrix leadership roles.\n\nWe hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway.\n\nHow We Work\nWhere you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at https://careers.bms.com/ways-of-working.\n\nSupporting People with Disabilities\nBMS is dedicated to ensuring that people with disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in any part of the recruitment process, direct your inquiries to adastaffingsupport@bms.com. Visit careers.bms.com/eeo-accessibility to access our complete Equal Employment Opportunity statement.\n\nBristol Myers Squibb is Disability Confident – Employer\n\nA UK Government scheme\n\nCandidate Rights\nBMS will consider qualified applicants with arrest and conviction records, pursuant to applicable laws in your area.\n\nFor roles based in Los Angeles County only:  If you live in or expect to work from Los Angeles County if hired for this position, please visit this page for important additional information: https://careers.bms.com/california-residents/\n\nFor roles based in Washington State only: If you live in or expect to work from Washington State if hired for this position, please visit this page for important information about the Washington Fair Chance Act.\n\nData Protection\nWe will never request payments, financial information, or social security numbers during our application or recruitment process. Learn more about protecting yourself at https://careers.bms.com/fraud-protection.\n\nAny data processed in connection with role applications will be treated in accordance with applicable data privacy policies and regulations.\n\nIf this posting is missing required information required by local law or incorrect, contact BMS at TAEnablement@bms.com with the Job Title and Requisition number. Do not send application-related inquiries to this email. To check your application status, please login to your Candidate Home Account.\n\nR1608955 : Senior Director, Global Clinical Development, Indication Lead - Cell Therapy",
     "external_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Uxbridge---GB/Senior-Director--Global-Clinical-Development--Indication-Lead_R1608955",
@@ -2512,7 +2301,7 @@
     "title": "PAT Lab Scientist (Process Analytical Technology) – 2 year temporary position",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-07",
+    "posted_date": "2026-12-08",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2527,7 +2316,7 @@
     "title": "Strategy and Portfolio Leader - Early Development",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -2544,7 +2333,7 @@
     "title": "Data Scientist / Engineer - DNA-Encoded Library Technology (DELT)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2561,7 +2350,7 @@
     "title": "Scientist – Oligonucleotide Chemistry & Innovation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -2577,7 +2366,7 @@
     "title": "Experienced Discovery Scientist in Immunology",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 10,
     "matched_keywords": [
@@ -2600,7 +2389,7 @@
     "title": "\"Principal Scientist siRNA Design",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2609,10 +2398,10 @@
   "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/jobs": {
     "external_url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/jobs",
     "status": "matched",
-    "title": "Research Scientist II – Mammalian Cell Engineering",
+    "title": "Senior Scientist – Neuroscience",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-03",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2671,7 +2460,7 @@
     "title": "(Senior) Scientist Automation Workflows, Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-26",
+    "posted_date": "2026-11-27",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -2688,7 +2477,7 @@
     "title": "Scientist - Analytical Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2773,7 +2562,7 @@
     "title": "Key Account & Portfolio Manager Biosimilars (m/f/d)",
     "company": "Pfizer",
     "location": "Switzerland - Zurich",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2812,7 +2601,7 @@
     "title": "Medical Science Liaison Lung Cancer(m/f/d)",
     "company": "GSK",
     "location": "Switzerland - Field Worker",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2868,7 +2657,7 @@
     "title": "Executive Assistant, Regulatory Affairs",
     "company": "BeiGene",
     "location": "Basel",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2899,7 +2688,7 @@
     "title": "Scientific Consultant",
     "company": "Danaher",
     "location": "Basel, Switzerland",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -2958,20 +2747,6 @@
     "matched_keywords": [],
     "deducted_keywords": []
   },
-  "https://www.michaelpage.ch/fr/job-detail/regulatory-affairs-officer-euch/ref/jn-122026-7166359?lang=en": {
-    "external_url": "https://www.michaelpage.ch/fr/job-detail/regulatory-affairs-officer-euch/ref/jn-122026-7166359?lang=en",
-    "status": "matched",
-    "title": "Regulatory Affairs Officer EU/CH",
-    "company": "Michael Page Switzerland",
-    "location": "Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland"
-    ]
-  },
   "/job/Warsaw/Data-Scientist_202609-122958": {
     "description": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections,  where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters.\n\nThe Position\nData Scientist\n\nRoche Digital Technology (RDT) is where innovation meets purpose. \n\nAs a global team at the heart of Roche, we are a community of business-minded technologists committed to help shape tomorrow’s digital future of healthcare. Our mission is to power Roche through cutting-edge digital technologies, harnessing the potential of artificial intelligence, data, and scalable tech innovations. Driven by purpose and passion, we’re building a future where digital is a core strength across all of Roche, enabling smarter ways of working, unlocking human potential, and driving breakthroughs that truly matter for millions of patients around the world. \n\nYou'll work alongside curious, ambitious technologists who value ownership, rigour, and fast, visible impact over process for its own sake. Rather than settling into one fixed lane, you'll move with the work as priorities shift, growing your expertise across a genuinely wide range of problems. If you want your day-to-day work to reach millions of patients and to help shape what a still-emerging technology looks like in practice, this is a rare moment to join at the ground floor.\n\nAt Roche, we offer a hybrid work model that combines flexibility with in-person collaboration. For now, we require our employees to be in our Warsaw or Poznań office on average two days per week. The specific office days may vary depending on business needs, such as workshops, conferences, town halls, team meetings, and other collaborative events.\n\nThe opportunity: \n\nRoche's AI Function builds the platforms, tools, and data science muscle that let teams across Roche turn AI, GenAI, and agentic ideas into real products, fast. We make it safe, simple, and scalable to build with LLMs, enterprise data, and orchestration, so experimentation stops staying experimental and starts driving real business value. And now we're pushing further into agentic AI: systems that reason, plan, and act on their own, under human oversight. Join us and help define how Roche builds, evaluates, and governs that next generation of AI at enterprise scale.\n\nThe kind of work you'll do \nBuild and ship\nDesign and ship AI/ML solutions, from prototype to a monitored capability people actually depend on, including Roche's next generation of agentic AI: systems that plan and execute complex, multi-step work autonomously. Work closely with product owners, engineers, and business stakeholders throughout.\nTurn ambiguous problems into clear modelling approaches, and explain the trade-offs in language anyone can follow. Choose the right tool for the problem: a classical model, a fine-tuned model, retrieval over a foundation model or an agentic workflow, rather than reaching for an LLM by default.\nWrite clean, production-ready, reproducible code, and help shape the reusable patterns the wider team relies on.\nBring rigour\nBring rigour to every experiment. Solid baselines, held-out testing, real error analysis. No shortcuts.\nTreat evaluation as core craft, not an afterthought. Build eval sets and harnesses for GenAI systems, use golden datasets and regression checks for prompts, and statistically evaluate outputs for safety, reliability and consistency, offline and in production.\nRoot solutions in real user feedback, not just lab results.\nMeasure and inform\nPower decisions with analytics. Surface the cost, value, adoption, and usage data that tells AI leadership what's working and where to invest next.\nGovern and share\nBuild within Roche's governance, security, and compliance guardrails, from day one of a project to the last.\nContribute to those guardrails in practice: help design the checks that help embed fairness, explainability and privacy into pipelines so they are enforced rather than aspirational.\nShare what you learn through reviews, demos, and onboarding docs. No lesson stays siloed.\n\nWho you are :\n\nTechnical depth\nHands-on expertise in data science and software engineering. Python, LLMs, RAG pipelines, agentic workflows. Equally comfortable writing production code, designing system architecture, or setting integration standards.\nEvaluate and fine-tune pre-trained models for domain use. Design RAG and search/synthesis architectures. Build evaluation harnesses and statistically evaluate outputs for safety, reliability, and consistency.\nStrong NLP foundations: preprocessing, language modelling, sentiment analysis, NER.\nA solid core in statistics, model evaluation, feature engineering and standard algorithms\nReal depth on vector embeddings, search theory, and vector database selection and architecture, along with prompt and context engineering.\n\nStrategic and operational range\nComfortable moving from strategic roadmap planning to solving ad-hoc technical problems on the ground. Skilled at bridging non-technical stakeholders and technical implementation.\nComfortable building MLOps/LLMOps pipelines for continuous deployment and monitoring, including observability for LLM systems (tracing, tokens, latency, cost telemetry and drift and hallucination monitoring). \nComfortable forecasting and optimising infrastructure and API costs, and managing platform vendor relationships to keep tools interoperable, secure, and future-proof.\nCommunication\nStrong written and verbal English, with the ability to explain technical trade-offs to technical and non-technical audiences alike.\nA learning posture that keeps pace with a fast-changing field, with enthusiasm for knowledge-sharing.  \nPreferred/nice to have:\nHands-on experience deploying enterprise AI solutions on AWS or Azure (GCP exposure a plus).\nModel risk management, fairness and bias mitigation, transparency, explainability, and data privacy.\nPharma, healthcare, or financial services, including GxP compliance and handling sensitive information, plus awareness of emerging compliance standards for GenAI and foundation models.\n\nWhat You Get\nSalary Range: 170’100.00 - 243’000.00 - 315’900.00 PLN Annual based on an employment contract (Umowa o Pracę).\nAnnual Performance Bonus: Target bonus of 15% based on performance.\nDedicated Training Budget: Funding for certifications, AI/tech courses, global conferences, and diversified career paths.\nRecharge Fridays: 2 additional paid Fridays off per quarter available to completely disconnect.\nTake Time Program: Up to 3 months of sabbatical leave to use for any personal purpose.\nFlex Location: Freedom to work remotely from different global locations for specified periods throughout the year.\nTake Time for Charity: Up to 2 weeks of additional paid leave to engage in volunteering initiatives.\nComprehensive Benefits: Private healthcare (LuxMed packages), group life insurance (UNUM), MultiSport card, and vacation subsidy.\nStock & Tech Perks: Roche stock share purchase program, yearly sales of company laptops and cars, and much more!\n\nApply directly and join us in shaping the future of healthcare.\nIf you feel this offer suits a friend of yours, feel free to share it.\nWant to know what it’s like to be a part of Roche IT first-hand? Check out our blog!\n👉 https://careers.roche.com/global/en/we-are-roche\nThe controller of your personal data is Roche Polska Sp. z o.o., ul. Domaniewska 28, 02-672 Warsaw. The data is processed for the purpose of recruitment. You have the right to access your data, rectify it, delete it, limit processing, transfer it and - if processing is based on your consent - withdraw this consent at any time. Contact the Data Protection Officer at: Ochrona.danych@roche.com. More information on the principles o",
     "external_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Warsaw/Data-Scientist_202609-122958",
@@ -2984,7 +2759,7 @@
     "title": "Director, International Medical Affairs, Dermatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -3002,7 +2777,7 @@
     "title": "Director, International Medical Affairs, Rheumatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -3012,5 +2787,44 @@
       "medical affairs"
     ],
     "deducted_keywords": []
+  },
+  "/job/CHE---Geneva---7-rue-Moise-Marcinhes/Regulatory-Coordinator--12-month-contract-_2642018": {
+    "description": "Labcorp is a global leader in laboratory services, providing the insights and answers that help healthcare providers, patients, researchers, pharmaceutical companies and health systems make confident decisions and improve outcomes. Through our unparalleled science, data, technology and laboratory network, we advance diagnostics, accelerate innovation and help address some of the world’s most important health challenges. As we shape the future of healthcare, we are leveraging advanced technologies, intelligent digital solutions and data-driven innovation across our operations to enhance how work gets done and deliver greater value to customers and patients. With our global scale and deep expertise, you’ll have the opportunity to do meaningful work, grow your career and make a real impact on people’s health around the world. Together, we’re improving health and improving lives.\n\nLabcorp is seeking a Regulatory Coordinator to join our Central Labs Services team in Switzerland.\n \nWork schedule\n12-month contract.\nMonday-Friday.\nStandard working hours.\n \nJob Responsibilities\nDocument Management - Assists with creating, sourcing, compiling, and maintaining essential records and documents required to ascertain regulatory status of activities performed/equipment used by Laboratory Testing groups.\nResponsible for global/local communication with Laboratory Operations and other  departments such as but not limited to Project Management, Medical Affairs and Quality Assurance on all topics related to Regulatory Coordination\nResponsible for policies, procedures and maintenance required for TELG.\nMonitor and report individual performance metrics and take corrective actions when appropriate.\nLiaises with departmental level Liaisons as needed.\nBased on business need, supports the other positions of the group upon request.\nIndividual is responsible for maintaining his/her complete up-to-date training file. Individual is responsible for ensuring he/she is trained and training is documented prior to performing a task. Individual is accountable for any deficiencies found in his/her training file.\nSupport a culture of continuous improvement, quality and productivity.\nProvide a monthly report to the TELG management.\nOther duties as assigned.\n \nMinimum Qualifications\nCFC or TAB degree in Biology or Chemistry\n \nPreferred Qualifications\n6 or more months of experience in a laboratory testing environment\n6 or more months of experience working with Microsoft Excel\n1 or more years in regulatory coordination\n \nAdditional Job Standards\nFluency in French and intermediate level in English\nMust have been trained on Swiss and European regulations on chemical security\nStrong planning, organizational, and problem-solving skills.\nStrong attention to detail and ability to multi-task\n\nLabcorp is proud to be an Equal Opportunity Employer:\nLabcorp strives for inclusion and belonging in the workforce and does not tolerate harassment or discrimination of any kind. We make employment decisions based on the needs of our business and the qualifications and merit of the individual. Qualified applicants will receive consideration for employment without regard to race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), family or parental status, marital, civil union or domestic partnership status, sexual orientation, gender identity, gender expression, personal appearance, age, veteran status, disability, genetic information, or any other legally protected characteristic. Additionally, all qualified applicants with arrest or conviction records will be considered for employment in accordance with applicable law. \n\nIf you are an individual with a disability who needs assistance using our online tools to search and apply for jobs, or needs an accommodation, please visit our accessibility site or contact us at Candidate_Accommodations@labcorp.com. For more information about how we collect and store your personal data, please see our Privacy Statement.",
+    "external_url": "https://labcorp.wd1.myworkdayjobs.com/External/job/CHE---Geneva---7-rue-Moise-Marcinhes/Regulatory-Coordinator--12-month-contract-_2642018",
+    "status": "matched",
+    "title": "Regulatory Coordinator (12-month contract)",
+    "company": "Labcorp",
+    "location": "CHE - Geneva - 7 rue Moise-Marcinhes",
+    "posted_date": "2026-11-28",
+    "department": "",
+    "score": 6,
+    "matched_keywords": [
+      "French",
+      "location:geneva",
+      "medical affairs"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/Basel/Scientist---Assay-Data--AI---Workflows_202610-126479": {
+    "description": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections,  where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters.\n\nThe Position\nIn Roche’s Pharmaceutical Research and Early Development organization (pRED), we make transformative medicines for patients in order to tackle some of the world’s toughest unmet healthcare needs. At pRED, we are united by our mission to transform science into medicines. Together, we create a culture defined by curiosity, responsibility, and humility, where our talented people are empowered and inspired to bring forward extraordinary life-changing innovation at speed.\n\nTherapeutic Modality (TMo) organization, accountable for translating disease biology into high-quality drug candidates across small molecules, large molecules, oligonucleotides, and genomic medicines. By integrating deep modality expertise with cross-disciplinary collaboration, TMo drives innovation within and across platforms to enable differentiated, sustainable therapeutic impact.\n\nThe Opportunity\nWe are looking for a highly versatile Scientist  to serve as our primary operational and computational architect embedded in the wet-lab scientific community. In this role, you will bridge the gap between physical laboratory benches and advanced digital infrastructure. You will have the chance to shape how active learning loops could fundamentally rethink small molecule assay development for screening and profiling by building future ready agentic AI workflows from assay design to data delivery. Concurrently, you will champion platform adoption across the department, ensuring bench scientists are trained and supported on core tools. This profile requires a unique combination of biological literacy and data engineering acumen to successfully design closed-loop analytical systems, minimize operational bottlenecks, and transition raw screening readouts into predictive, FAIR-compliant data assets.\n\nLead the co-development, operational rollout, and continuous training for our end-to-end assay development and screening laboratory information management systems (LIMS), ensuring complete, traceable data trails and digital twins.\nDesign and integrate cutting-edge Agentic AI tools and Design of Experiments (DoE) frameworks.\nBuild and adjust pipelines that connect specialized raw instrument outputs directly with databases to achieve robust FAIR (Findable, Accessible, Interoperable, and Reusable) data standards.\nAct as a change agent by coordinating user onboarding, training bench scientists, and championing platform adoption across the broader scientific community.\nMake a direct impact by accelerating assay design and execution times, lowering processing error rates, and resolving operational bottlenecks for specialized teams.\n\nWho You Are\nYou hold a Ph.D. or M.S. in Computational Biology, Scientific Informatics, Bioinformatics, Biology/Biochemistry with a strong computational focus, or a related quantitative scientific discipline.\nYou bring solid experience in cellular, biochemical, or biophysical systems and are familiar with FAIR data management standards.\nYou have proven experience working with laboratory informatics environments (such as LIMS or electronic lab notebooks) alongside wet-lab operations incl. Design of Experiments.\nYou demonstrate strong programming proficiency, including building or maintaining databases, automating data extraction, and working with ML/LLM API integration.\nYou are a collaborative communicator with a customer-centric mindset, ready to train cross-functional users and manage stakeholder relationships effectively.\n\nAt Roche, we aim high to deliver life-changing healthcare solutions. If you’re ready to make a meaningful impact on patients and healthcare systems worldwide, this is the place for you.\n\n \n \n\nWho we are\nA healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products. We empower each other to explore new possibilities, foster creativity, and keep our ambitions high, so we can deliver life-changing healthcare solutions that make a global impact.\n\nLet’s build a healthier future, together.\n\nRoche is an Equal Opportunity Employer.",
+    "external_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Scientist---Assay-Data--AI---Workflows_202610-126479",
+    "status": "matched",
+    "title": "Scientist – Assay Data, AI & Workflows",
+    "company": "Roche",
+    "location": "Basel",
+    "posted_date": "2026-11-17",
+    "department": "",
+    "score": 3,
+    "matched_keywords": [
+      "assay development",
+      "bioinformatics",
+      "computational biology"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/London-The-Westworks/Senior-Clinical-Development-Medical-Director_REQ-10094885-1": {
+    "description": "Salary Range:£96,036.50 - £178,353.50\n\n \nJob Description Summary#LI-Hybrid\nWork Arrangement: Hybrid Working\nLocation: London (The Westworks), United Kingdom\n\nAre you passionate about shaping the future of clinical development and making a meaningful impact in Cardiovascular medicine? We are looking for an experienced and visionary, proactive Senior Clinical Development Medical Director (Sr CDMD) to take the lead in driving the strategic planning and execution of our cutting-edge cardiovascular clinical programs. As the internal medical/clinical expert in his/her field, the Sr CDMD is the Global clinical/medical lead of a section of a clinical development program or one or more large, complex trial(s), under the leadership of the Global Program Clinical Head (GPCH). This is a key leadership role requiring hands-on experience in cardiovascular clinical drug development with the ability to translate emerging data into a clear clinical and regulatory path, drive delivery in a global matrix, and ensure rigorous benefit–risk decision making throughout the program lifecycle.\n\n \nJob Description\nMajor accountabilities:\nYour responsibilities will include, but are not limited to:\nProviding clinical leadership and strategic medical input for all clinical deliverables in the assigned project or section of a clinical program\nLeading development of clinical sections of trial and program level regulatory documents hands on\nDriving execution of the assigned clinical program and/or clinical trial in partnership with global line functions, assigned Global Trial Directors (GTDs), and regional/country medical associates, where applicable\nSupporting (Senior) Global Program Clinical Head (GPCH) in ensuring overall safety of the molecule for the assigned section, and may act as a core member of the Safety Management Team (SMT), supporting overall program safety reporting in collaboration with Patient Safety colleagues\nSupporting the Clinical Development Head (CDH) by providing medical input into Clinical Development Plan (CDP), Integrated Development Plan (IDP) and Clinical Trial Protocol (CTP) reviews, and contributing to/driving development of disease clinical standards for new disease areas\nAs a medical expert, supporting the (Sr.) GPCH or CDH in interactions with external and internal stakeholders and decision boards\nMay work with BR (Biomedical Research/ Translational Medical Sciences) to drive transition of pre-PoC (Proof of Concept) projects to DDP (Development Decision Point) and with BD&L (Business Development & Licensing) including target identification and due diligences together with other medical matters, as needed.\n\nMinimum Requirements:\nMD or equivalent medical degree is required in addition to advanced knowledge and clinical training in medical/scientific area; Clinical practice experience 4 years (including residency) and board certification or eligibility in disease area preferred\n>7 years of experience in clinical research or drug development is preferred\nExperience in an academic clinical research or industry environment spanning clinical activities in Phases I through IV is required. \nWorking knowledge of cardiovascular disease and coagulation, with proven ability to interpret, discuss and present efficacy and safety data relating to clinical trial(s) and proven ability to understand and interpret basic and clinical scientific research reports\nPrior experience in regulatory submissions is strongly preferred\nDemonstrated ability to establish effective scientific partnerships with key stakeholders\nWorking knowledge of GCP, clinical trial design, statistics, and regulatory and clinical development processes\nPrevious global people management experience is preferred, though this may include management in a matrix environment.\n\nExpected Annual Base Salary Range for role: 96,036 - 178,353 GBP Annual\n  \nThe base salary offered is determined based on gender-neutral objectives, such as relevant skills, competencies and experience in accordance with the Novartis pay setting policy and upon joining Novartis will be reviewed periodically. \n  \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. \n  \nThe rewards of being part of our team go far beyond base pay and incentives. We also offer a variety of competitive benefits in kind to help you thrive personally and professionally, such as insurance plans, retirement plans, wellbeing resources and global recognition programs. In addition, we provide flexible and hybrid working options, where possible, and minimum 14 weeks paid parental leave. \n  \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. Long-term equity awards granted at group level may also be part of your package. Further details will be provided during the application process.  \n \nPay equity is a fundamental principle of our employment policy and reflects our commitment to create a diverse, equitable and inclusive environment that treats all employees with dignity and respect, as outlined in our Code of Ethics. \n  \nRead our brochure to learn more about our global total rewards offering: \n  \nhttps://www.novartis.com/sites/novartis_com/files/novartis-life-handbook.pdf \n  \nNote: Benefits and compensation may vary by country and are subject to local legal requirements, including provisions of collective bargaining agreements where applicable. A full overview of your compensation package, including any relevant collective bargaining agreement details applicable to your role based on your employment location and Novartis employer entity, will be communicated separately to you during the application process. \n\nWhy Novartis: Helping people with disease and their families takes more than innovative science. It takes a community of smart, passionate people like you. Collaborating, supporting and inspiring each other. Combining to achieve breakthroughs that change patients’ lives. Ready to create a brighter future together? https://www.novartis.com/about/strategy/people-and-culture\nBenefits and Rewards: Learn about all the ways we’ll help you thrive personally and professionally.\nRead our handbook (PDF 30 MB)\n\n \nSkills DesiredClinical Trials, Data Analysis, Data Monitoring, Drug Development, Drug Discovery Process, Medical Research, People Management, Strategy Development",
+    "external_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Senior-Clinical-Development-Medical-Director_REQ-10094885-1",
+    "status": "matched"
   }
 }
