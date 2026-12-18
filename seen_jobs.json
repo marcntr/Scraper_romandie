@@ -88,7 +88,7 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:roche:roche-ext": {
     "facets": {},
@@ -96,7 +96,7 @@
       "Basel",
       "Kaiseraugst"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:novartis:Novartis_Careers": {
     "facets": {},
@@ -104,63 +104,63 @@
       "Basel",
       "Stein"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:sanofi:SanofiCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:abbott:abbottcareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:pfizer:PfizerCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:gsk:GSKCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:astrazeneca:Careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:amgen:Careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:gilead:gileadcareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:modernatx:M_tx": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:takeda:External": {
     "facets": {},
@@ -176,21 +176,21 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:msd:SearchJobs": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:vrtx:Vertex_Careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:lonza:Lonza_Careers": {
     "facets": {},
@@ -199,7 +199,7 @@
       "Visp",
       "Stein"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:csl:CSL_External": {
     "facets": {},
@@ -209,7 +209,7 @@
       "St. Gallen",
       "Romont"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:alcon:careers_alcon": {
     "facets": {},
@@ -218,7 +218,7 @@
       "Hünenberg",
       "Zurich"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:galderma:External": {
     "facets": {},
@@ -227,63 +227,63 @@
       "La Tour-de-Peilz",
       "Lausanne"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:iqvia:IQVIA": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:icon:broadbean_external": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:parexel:Parexel_External_Careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:syneoshealth:Syneos_Health_External_Site": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:myhrabc:Global": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:thermofisher:ThermoFisherCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:danaher:DanaherJobs": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:illumina:illumina-careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:qiagen:QIAGEN": {
     "facets": {},
@@ -297,14 +297,14 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_facets:jsrglobal:KBI_Biopharma": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-10"
+    "cached_at": "2026-12-18"
   },
   "_generic:Tigen Pharma": {
     "keywords": "npp"
@@ -1368,7 +1368,7 @@
     "title": "Business Development Director",
     "company": "KBI Biopharma",
     "location": "Switzerland - Plan-les-Ouates",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -1391,7 +1391,7 @@
     "title": "Regulatory Affairs Consultant (German and French language skills)",
     "company": "Parexel",
     "location": "Switzerland-Remote",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -1535,16 +1535,6 @@
       "medical affairs"
     ],
     "deducted_keywords": []
-  },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000163816411": {
-    "description": "You will join the Service Management and Support Group, which promotes service management best practices and tools across CERN. Working with an integrated service management platform and Service Portal based on ServiceNow, you will contribute to the configuration, customisation, extension and support of tools serving all CERN services.\nAs a member of the ServiceNow developer team, you will play an active role in shaping the future of the platform, supporting continuous improvement and helping deliver efficient, high-quality services across the Organization.\nYour responsibilities:\nYou contribute to various new developments and platform customisations, including exploration and implementation of AI features offered by the platform.\nYou participate to the introduction of AI driven chat based support through the CERN Service Portal complemented by AI enabled automations replacing largely manual service request and support processes.\nYour contribution will be key to refactoring existing processes, such as service catalogue, incident and request-management as well as integration with CERN's personnel and asset management databases.\nYou contribute to the operation, configuration and support of the platform to ensure first-class availability, including rota and end-user support duties, smooth application of patches and platform-wide upgrades released by the platform provider, for a system handling tickets for over 750 services across CERN.\nYour profile:\nPrevious work experience in managing a large scale commercial software platform such as ServiceNow in a customised local environment is an advantage but not a requirement.\nExperience with complex data models, database design and data integration (ETL) would be an asset but not required.\nPractical experience building applications that use LLMs or machine learning, such as chatbots or assistants, retrieval-augmented generation (RAG), text classification or AI-driven automation would be an asset.\nSkills:\nStrong programming skills, in particular good knowledge of JavaScript. Python is a plus.\nWeb application debugging and web services (REST/SOAP).\nExperience with front-end technologies (HTML/CSS/jQuery). AngularJS is an advantage.\nSpoken and written English or French, with a commitment to learn the basics of the other language.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Computing (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000163816411-it-developer-service-management-platform-osi-sms-2026-181-grap-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000163856804": {
-    "description": "Join the CERN Neutrino Platform and contribute to the DUNE (Deep Underground Neutrino Experiment), an international scientific collaboration at the forefront of neutrino physics research. We are looking for a Detector Physicist with a background in High Energy Physics and specialised expertise in Liquid Argon (LAr) Time Projection Chamber (TPC) detectors.\nThe successful candidate will take responsibility for specific technical activities related to the DUNE Vertical Drift Far Detector, focusing on the assembly, testing, characterisation and validation of detector components and systems, in close collaboration with scientists and engineers at the CERN Neutrino Platform.\nYour responsibilities:\nCarry out the testing and characterisation of Charge Readout Planes for the DUNE Vertical Drift Far Detector.\nPerform the assembly and validation of Charge Readout Units and their associated readout electronics under cryogenic conditions.\nCoordinate and follow up on technical activities with industrial partners involved in the production and assembly of LAr TPC electrodes.\nAnalyse and assess the quality of manufactured detector components against the required specifications.\nPlan and carry out the testing and validation of detector systems, analyse their performance and document the results.\nThis role includes team supervision responsibilities.\nYour profile:\nManufacturing and assembly of large printed circuit boards (PCBs) for the readout electrodes of particle detectors.\nQuality Assurance and Quality Control (QA/QC) of detector components.\nTesting and characterisation of small- and large-scale particle detectors.\nDetector readout and Data Acquisition (DAQ) systems.\nSkills:\nKnowledge of signal formation and process in noble liquid-based detector.\nProficiency in software development in C++ and Python for detector data analysis.\nExpertise in developing program of data acquisition systems to control and monitor real-time detector performance.\nExcellent communication skills, flexibility and adaptability, with the ability to work effectively in large international collaborations.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Applied Physics, Detector Technologies (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000163856804-particle-detector-production-physicist-ep-nu-2026-184-grap-?oga=true",
-    "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000163825619": {
     "description": "Vous intégrez l’équipe Gestion du Temps pour le projet ePop en tant que Coordinateur ou Coordinatrice de Supports Applicatifs RH. Vous jouez un rôle essentiel dans l’assistance aux utilisateurs et utilisatrices, la gestion des incidents et l’amélioration continue des outils. Le projet ePop vise à développer un outil institutionnel unique et intégré au système d’information des HUG pour la planification. Il prend en compte la complexité des plannings ainsi que les règles légales et institutionnelles.\nDans votre rôle, vous formez et accompagnez les utilisateurs et utilisatrices afin de garantir l’adoption et l’utilisation optimale du nouvel outil de planification. Vous leur apportez un soutien efficace et adapté à leurs besoins. Grâce à votre expertise en gestion du temps et en planification, vous conseillez vos interlocuteurs et interlocutrices sur l’application des règles en vigueur.\nGrâce à votre vision d’ensemble, vous analysez, diagnostiquez et résolvez les incidents liés à l’outil, identifiez les éventuels dysfonctionnements et créez des tâches Jira en réalisant une analyse macro. Vous répartissez les tickets aux équipes dédiées. De plus, lorsque vous identifiez un disfonctionnement de l’outil, vous transmettez de manière détaillée les informations aux équipes développement pour la correction de l’outil.\nDans le cadre de la gestion des incidents, vous assurez le suivi et la traçabilité des incidents via l’outil interne. Vous garantissez une communication régulière aux responsables sur l’état des demandes en cours. Vous participez également aux tests et à la validation des nouvelles fonctionnalités, tout en identifiant et proposant des axes d’amélioration.\nVous veillez à entretenir une relation de qualité avec les utilisateurs et utilisatrices, en assurant des délais d’intervention optimaux, une communication claire et courtoise, ainsi qu’une stricte confidentialité des informations.\nVous prenez également en charge la gestion des droits d’accès en lien avec la gestion du temps. Vous vérifiez, attribuez et supprimez les accès tout en garantissant leur conformité. Vous élaborez et mettez à jour les manuels d’utilisation du nouvel outil, organisez et dispensez les formations aux ayants droit et suivez les validations des modules e-learning.\nEnfin, votre mission inclut une forte collaboration et un partage d’expertise. Vous participez aux groupes de travail et aux comités utilisateurs et utilisatrices afin d’améliorer les processus et les outils en place. Vous assurez également l’accompagnement des nouveaux collaborateurs et collaboratrices, des étudiants et étudiantes ainsi que des stagiaires en support applicatif.",
@@ -2185,7 +2175,7 @@
     "title": "PAT Lab Scientist (Process Analytical Technology) – 2 year temporary position",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-07",
+    "posted_date": "2026-12-08",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2200,7 +2190,7 @@
     "title": "Strategy and Portfolio Leader - Early Development",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -2217,7 +2207,7 @@
     "title": "Data Scientist / Engineer - DNA-Encoded Library Technology (DELT)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2234,7 +2224,7 @@
     "title": "Scientist – Oligonucleotide Chemistry & Innovation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -2249,7 +2239,7 @@
     "title": "\"Principal Scientist siRNA Design",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2258,14 +2248,14 @@
   "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/jobs": {
     "external_url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/jobs",
     "status": "matched",
-    "title": "Director, International Medical Affairs, Cell Therapy",
+    "title": "Translational Medicine Director/Associate*- Cardiovascular & Metabolic",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 1,
     "matched_keywords": [
-      "medical affairs"
+      "translational medicine"
     ],
     "deducted_keywords": []
   },
@@ -2309,7 +2299,7 @@
     "title": "Executive Director, Global Hematology HEOR & RWE",
     "company": "BeiGene",
     "location": "Basel",
-    "posted_date": "2026-12-17",
+    "posted_date": "",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2339,7 +2329,7 @@
     "title": "Scientist Quality Control – Stability Studies 80%-100% (m/f/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-17",
+    "posted_date": "",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2424,7 +2414,7 @@
     "title": "Key Account & Portfolio Manager Biosimilars (m/f/d)",
     "company": "Pfizer",
     "location": "Switzerland - Zurich",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2463,7 +2453,7 @@
     "title": "Medical Science Liaison Lung Cancer(m/f/d)",
     "company": "GSK",
     "location": "Switzerland - Field Worker",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2519,7 +2509,7 @@
     "title": "Executive Assistant, Regulatory Affairs",
     "company": "BeiGene",
     "location": "Basel",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2550,7 +2540,7 @@
     "title": "Scientific Consultant",
     "company": "Danaher",
     "location": "Basel, Switzerland",
-    "posted_date": "",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -2616,7 +2606,7 @@
     "title": "Director, International Medical Affairs, Dermatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2634,7 +2624,7 @@
     "title": "Director, International Medical Affairs, Rheumatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2652,7 +2642,7 @@
     "title": "Regulatory Coordinator (12-month contract)",
     "company": "Labcorp",
     "location": "CHE - Geneva - 7 rue Moise-Marcinhes",
-    "posted_date": "2026-11-27",
+    "posted_date": "2026-11-28",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -2998,7 +2988,7 @@
     "title": "Scientific AI Platform Lead, Data Science, Disease Area X",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-17",
+    "posted_date": "2026-11-18",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -3059,7 +3049,7 @@
     "title": "Senior Scientist – Neuroscience",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-18",
     "department": "",
     "score": 9,
     "matched_keywords": [
@@ -3196,6 +3186,143 @@
     "score": 4,
     "matched_keywords": [
       "location:boudry"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/Princeton---NJ---US/Director--Medical-Evidence-Generation-Lead--Cell-Therapy_R1608760": {
+    "description": "At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the lives of patients, and the careers of those who do it.\n\nThe Director, Medical Evidence Generation (MEG) Lead, MEG Cell Therapy (CT) at Bristol Myers Squibb supports evidence generation for the Cell Therapy portfolio, including Clinical Research Collaborations (CRCs), Medical Affairs Sponsored Studies (MAST), and Investigator-Sponsored Research Studies (ISRs), ensuring alignment with internal strategies to accelerate pipeline development. Key responsibilities include fostering relationships with thought leaders, managing the lifecycle of CRCs and ISRs, and addressing evidence gaps by partnering with academic and professional networks. This role will report to the Senior Director, Team Lead, MEG CT.\n\nThis role will report to the Senior Director, Team Lead, MEG Cell Therapy. Responsibilities will include, but are not limited to, the following:\n\nFacilitate collaborative exchange between BMS and thought leaders in community practice and academia, including scientific dialogue and representing BMS as a trusted, inclusive, and innovative industry collaborator and partner of choice\nBe accountable for delivering CRCs, ISRs, and/or MASTs from concept ideation to governance approval and throughout the study lifecycle, including protocol development, data review and internal/external presentation\nAct as point of contact for CRCs, ISRs, and/or MASTs within relevant teams to drive clinical trial conduct\nDesign and drive strategies to accelerate the development of BMS’s evidence generation pipeline leveraging external research platforms, technologies, and insights\nAlign with and advise senior functional and therapeutic area leaders on new external opportunities that will inform strategy and influence decisions in the creation/refinement of integrated evidence generation plans\nPersonally lead a limited number of high-visibility projects leveraging relevant disease subject matter expertise\nContribute to the evolution of MEG Cell Therapy strategy and value proposition\n\nQualifications & Experience\n\nAdvanced scientific degree (MD, PhD, PharmD or the equivalent) required with extensive, relevant scientific, and/or clinical experience.\nAt least 7 years of experience in pharmaceutical Clinical Development, Medical Affairs or relevant Clinical Development experience; previous clinical trial management and customer-facing role experience highly desirable.\nDemonstrated ability to strategically analyze data generation opportunities with minimal supervision\nDemonstrated ability to develop and sustain high-performing relationships with external thought leaders and internal matrix stakeholders across the cell therapy organization\nAdeptness at building credibility with external investigators and collaborative partners competently balancing business and scientific acumen complemented by strong leadership behaviors, authenticity, agility, and an enterprise mindset\nUnderstanding of global healthcare systems and academic settings with a demonstrated ability to lead in ambiguous and changing healthcare/business environments\nExceptional communication and interpersonal skills to influence decision-making at all levels of the organization\nIn depth knowledge of overall project planning and project management of clinical trials\nProven ability to partner effectively with colleagues across multiple functions and at all levels of the enterprise\nExceptional interpersonal and communication skills appropriately flexing based on audience; expertly leverages effective communication and negotiation skills to influence decisions\nExperience in Hematology and/or Autoimmune Diseases preferred\nExpected travel is 30% - globally\n \n#LI-HYBRID\n\nWe hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway.\n\nCompensation Overview:Madison - Giralda - NJ - US: $207,490 - $251,433&#xa;Princeton - NJ - US: $207,490 - $251,433 &#xa;\n\nThe starting pay range(s) listed above is for full-time employees (FTE). You may also be eligible for additional discretionary incentive cash and stock opportunities. We determine starting pay thoughtfully – carefully considering the nature of the role, required skills, work location, schedule and the knowledge and experience you bring. Final compensation is guided by pay equity principles and applicable employment laws. Compensation programs are reviewed on an ongoing basis and may be adjusted over time to reflect evolving market factors, and individual, team or Company performance.\n\nBenefits:\n\nSubject to the terms and conditions of the applicable plans then in effect, you may be eligible to participate in our comprehensive benefit plans – including wellbeing support, retirement and financial protection benefits, and insurance offerings (medical, dental, vision, life and disability).\n\nU.S.-based exempt employees are eligible for Flexible Time Off (FTO), which provides paid time off without a set accrual limit, subject to manager approval, along with 11 paid company holidays each year.\n\nNon-exempt employees, RayzeBio employees, and employees located in Puerto Rico receive 160 hours of paid vacation annually for new hires (subject to manager approval), 11 paid company holidays, and 3 optional holidays.\n\nDepending on eligibility, employees may also have access to additional time-off benefits, including paid sick leave, up to two paid volunteer days per year, summer hours flexibility, and leaves of absence for medical, personal, parental, caregiver, bereavement, or military needs. Eligible employees also enjoy an annual Global Shutdown between Christmas Day and New Year's Day.\n\nU.S.-based job seekers can explore full benefit offerings at https://careers.bms.com/benefits\n\nHow We Work\nWhere you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at https://careers.bms.com/ways-of-working.\n\nSupporting People with Disabilities\nBMS is dedicated to ensuring that people with disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in any part of the recruitment process, direct your inquiries to adastaffingsupport@bms.com. Visit careers.bms.com/eeo-accessibility to access our complete Equal Employment Opportunity statement.\n\nCandidate Rights\nBMS will consider qualified applicants with arrest and conviction records, pursuant to applicable laws in your area.\n\nFor roles based in Los Angeles County only:  If you live in or expect to work from Los Angeles County if hired for this position, please visit this page for important additional information: https://careers.bms.com/california-residents/\n\nFor roles based in Washington State only: If you live in or expect to work from Washington State if hired for this position, please visit this page for important information about the Washington Fair Chance Act.\n\nData Protection\nWe will never request payments, financial information, or social security numbers during our application or recruitment process. Learn more about protecting yourself at https://careers",
+    "external_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Director--Medical-Evidence-Generation-Lead--Cell-Therapy_R1608760",
+    "status": "matched",
+    "title": "Director, Medical Evidence Generation Lead, Cell Therapy",
+    "company": "Bristol Myers Squibb",
+    "location": "Princeton - NJ - US; Boudry - CH; Madison - Giralda - NJ - US",
+    "posted_date": "2026-11-21",
+    "department": "",
+    "score": 4,
+    "matched_keywords": [
+      "PhD",
+      "location:boudry",
+      "medical affairs"
+    ],
+    "deducted_keywords": [
+      "clinical trial management"
+    ]
+  },
+  "/job/Basel/Head-of-Data-Science---ML-Engineering_202612-131771-1": {
+    "description": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections,  where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters.\n\nThe Position\nRoche – We advance science so that we all have more time with the people we love. We’re passionate about delivering on Our Promise to improve the lives of patients and create healthier communities for all. We foster a culture of inclusivity, integrity and creativity while boldly pursuing answers to the world’s most complex health challenges and transforming society.\n\nGlobal Digital, Data & Analytics (GDDA) drives a unified global Pharma Commercial digital strategy to enable scale, innovation, and data-driven customer and patient experiences. It oversees digital portfolio planning, investment prioritization, and global program delivery, while establishing consistent standards, strengthening value realization, and building future-ready digital capabilities to ensure aligned and measurable business outcomes at scale. GDDA also builds and runs the digital, data, and AI products used across Pharma Commercial.\n\nThe Opportunity\nAs the Head of Data Science & ML Engineering within the GDDA organization, you will lead the quantitative modeling, predictive analytics, and machine learning engineering capabilities powering Roche’s global Pharma Commercial digital products—turning bold analytical concepts into resilient, compliant production models at scale while holding ultimate accountability for the scientific rigor, engineering resilience, regulatory adherence, and business impact of all production models within GDDA. \n\nThe Head of Data Science & ML Engineering defines and drives the analytical and algorithmic strategy across all GDDA offerings by integrating multi-disciplinary expertise spanning Business Intelligence, Data Science, Advanced Analytics, and ML Engineering to solve complex commercial and operational challenges. As a strategic catalyst across GDDA, this role challenges conventional approaches by pioneering novel quantitative methodologies and predictive architectures that elevate product intelligence and business performance, influencing senior product and commercial leaders to shift their perspectives and embed advanced quantitative capabilities at the core of their strategy while individual product squads retain ownership. \n\nReporting to the Head of Advanced Analytics & AI, you will unite, scale, and inspire a high-performing, multi-disciplinary organization of Data Scientists, ML Engineers, and Analysts embedded across product squads, complying with all laws, regulations, and policies that govern the conduct of Roche activities. \n\nKey Accountabilities\n\nQuantitative Vision & Innovation: Lead a large team of leaders and professionals by challenging the status quo across GDDA’s analytical landscape by introducing next-generation statistical, forecasting, and machine learning methodologies; solve complex, ambiguous business problems and influence senior stakeholders to adopt model-driven decision-making.\nEnterprise ML Engineering & Architecture: Lead the data science and ML engineering organization to define the strategic architectural vision for end-to-end machine learning engineering across all GDDA products, establishing enterprise standards for scalable, efficient, and resilient production code and MLOps lifecycles.\nGlobal Cross-Functional Leadership: Spearhead and sponsor large-scale, global cross-functional initiatives with RDT and Product teams to co-design robust data infrastructure and seamlessly transition complex analytical models from experimentation to mission-critical production.\nMulti-Disciplinary Talent & Capability Leadership: Senior leader that builds and inspires a premier organization of Data Scientists, ML Engineers, and Analysts that are embedded in product squads; design enterprise competency frameworks, career architectures, and upskilling programs to elevate technical mastery.\nResource & Portfolio Optimization: Allocate talent across global product squads to maximize strategic impact, balance workloads, and ensure high-priority commercial initiatives are delivered\nLifecycle Governance & Regulatory Compliance: Hold ultimate accountability for the end-to-end lifecycle, reliability, and auditability of production models, ensuring continuous performance and strict compliance with global regulatory expectations and Roche policies.\n\nWho you are\nWe are looking for a leader with deep experience in machine learning and statistical modelling who can take models from the first idea into dependable daily use inside product squads. You combine strong analytical and problem-solving skills with the ability to lead data scientists and ML engineers as one team.\n\nYou hold a Bachelor’s degree in computer science, engineering, mathematics, statistics, data science, or a related field, paired with 12+ years of senior leadership experience (including leading leaders) and 10+ years of executive leadership delivering enterprise-scale data science solutions.\nStrategic mastery of advanced analytics methods and big data architectures, with a track record of driving large-scale business transformation\nRecognized industry leader with deep expertise in advanced statistical modeling and enterprise-grade machine learning algorithms\nProven track record as an industry leader shaping modern AI/ML technology vision, including deep learning and natural language processing leveraging frameworks in enterprise cloud environments\nProven executive oversight of the complete machine learning lifecycle, establishing enterprise standards from ideation to production rollout and ongoing governance\nProven leader of leaders with extensive experience building, scaling, and inspiring high-performing global talent and multi-disciplinary teams\nProven ability to establish and lead global organizations of data scientists, ML engineers, and quantitative analysts embedded across product squads.\nYou communicate with exceptional executive presence and clarity in English, articulating complex technical and AI strategies to senior business and board-level stakeholders.\nPreferred\nA Master’s or PhD degree in data science, statistics, computer science, or a related quantitative discipline.\nPrior experience operating within the healthcare, pharmaceutical, or another highly regulated industry.\nHands-on experience analyzing secondary market research data, such as syndicated sales and marketing data, claims data, and longitudinal patient data.\nProven success managing large-scale, complex digital products requiring deep AI/ML expertise and rigorous operational execution.\nA VACC leadership mindset (Visionary, Architect, Catalyst, Coach) and proficiency in additional languages beyond English.\n\nLocation\nPossible Locations: Basel (CH), Madrid (Sp), San Francisco (US) with a preference for the Madrid location \nFor the location Spain: Please note Roche Spain Pharma is under the \"Colectivo General de la Industria Química\n\n \n Where pay transparency applies, details are provided based on the primary posting location. For this role, the primary location is Basel. If you are interested in additional locations where the role may be available, we will provide the relevant compensation details later in the hiring process.\n\nWho we are\nA healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products. We empower each other to explore new possibilities, fos",
+    "external_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Head-of-Data-Science---ML-Engineering_202612-131771-1",
+    "status": "matched"
+  },
+  "/job/Basel/Clinical-Scientist---Ophthalmology_202611-130210-1": {
+    "description": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections,  where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters.\n\nThe Position\nWithin Pharma Research & Early Development (pRED), our Ophthalmology teams are redefining how precision medicine can transform the detection and treatment of complex retinal diseases. \nWe are committed to realizing the vision of the Roche One Pharma Strategy in Ophthalmology to preserve and restore people’s vision. With strengths across diverse disciplines, Roche is uniquely positioned to lead in transforming science to medicines for patients with eye disorders. \nWe are looking for an experienced and passionate Clinical Scientist to join our team. \n\nThe opportunity:\n\nShape the future of global Phase 0–2 studies in Ophthalmology, making a direct impact on patient care and innovative scientific research. \nCollaborate closely with Clinical Operations and Medical Directors to plan, execute, interpret and oversee clinical studies in a supportive, high-performance team environment. \nDevelop and write critical study documentation, including protocols and study reports, while guiding operational and regulatory strategies. \nDrive clinical data review plans and oversee study conduct, ensuring data quality from collection through to analysis, interpretation, and decision-making. \nPerform medical and safety data review in clinical studies and interact with study sites \nRepresent clinical science in study management, fostering a culture of excellence by training and supporting operations teams and study sites. \nEnsures GCP compliance in assigned studies\nPartner with Data Management to design clinical forms and instructions, while continuously reviewing clinical and safety data to ensure patient wellbeing. \nAdvance scientific knowledge by collaborating with leading academics, contributing to publications, and representing our innovative research at global conferences. \n\nWho You Are:\nYou hold a PhD, PharmD, or MD (or equivalent advanced scientific/medical degree) and bring 3+ years of experience in drug development, including at least 1 year supporting early clinical programs.\nYou bring strong analytical and quantitative skills, with a proven track record in clinical data review, analysis, and reporting.\nYou have a solid understanding of clinical development processes, study design principles, and international clinical research and safety guidelines.\nYou are a collaborative, solution-oriented scientist who values diverse perspectives, communicates clearly across teams, and makes sound, independent decisions.\nYou communicate effectively in both written and spoken formats, and you adapt easily when managing multiple priorities in a dynamic environment.\n\nAt Roche, we aim high to deliver life-changing healthcare solutions. If you’re ready to make a meaningful impact on patients and healthcare systems worldwide, this is the place for you.\n\n \n Where pay transparency applies, details are provided based on the primary posting location. For this role, the primary location is Basel. If you are interested in additional locations where the role may be available, we will provide the relevant compensation details later in the hiring process.\n\nWho we are\nA healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products. We empower each other to explore new possibilities, foster creativity, and keep our ambitions high, so we can deliver life-changing healthcare solutions that make a global impact.\n\nLet’s build a healthier future, together.\n\nRoche is an Equal Opportunity Employer.",
+    "external_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Clinical-Scientist---Ophthalmology_202611-130210-1",
+    "status": "matched",
+    "title": "Clinical Scientist - Ophthalmology",
+    "company": "Roche",
+    "location": "Basel; Welwyn",
+    "posted_date": "2026-11-28",
+    "department": "",
+    "score": 0,
+    "matched_keywords": [
+      "PhD",
+      "drug development"
+    ],
+    "deducted_keywords": [
+      "clinical operations"
+    ]
+  },
+  "/job/London-The-Westworks/Expert-Regulatory-Writer_REQ-10090861": {
+    "description": "Salary Range:£67,900.00 - £126,100.00\n\n \nJob Description Summary#LI-Hybrid\n\nPrimary Location: London, United Kingdom (for candidates residing within 50 miles of the office)\nOther Locations: Remote, United Kingdom (UK based candidates living more than 50 miles from the office)\n\nRelocation Support: This role is based in London, United Kingdom. Novartis is unable to offer relocation support: please only apply if accessible.\n\nYour expertise in regulatory writing can help transform complex science into clear, impactful documentation that supports medicines reaching patients worldwide. As an Expert Regulatory Writer at Novartis, you’ll take ownership of high-complexity regulatory documents and programmes, working closely with cross-functional teams to shape high-quality submissions. You’ll bring your expertise to complex challenges, influence best practices and help evolve how regulatory writing is delivered through collaboration, innovation and emerging technologies.\n\n \nJob Description\nKey Responsibilities\nLead the authoring of high-complexity regulatory documents, ensuring quality, accuracy, consistency and compliance.\nProvide expert regulatory writing guidance to clinical trial and submission teams.\nPartner with cross-functional teams to develop clear, scientifically robust regulatory content.\nShape data analysis planning and the effective presentation of scientific information in regulatory documents.\nLead regulatory writing plans and timelines, coordinating contributors to achieve critical submission milestones.\nAct as Program Writer for complex programmes, overseeing writing strategy, coordination, planning and resourcing.\nChampion best practices, new technologies and artificial intelligence tools to enhance regulatory writing quality and efficiency.\n\nEssential Requirements\nDegree in science, healthcare, regulatory affairs, or an equivalent combination of education and relevant pharmaceutical industry experience.\nStrong medical writing or relevant pharmaceutical industry experience, combined with scientific and regulatory knowledge.\nExpert knowledge of medical writing processes and the global regulatory environment.\nAdvanced understanding of biostatistics principles and their application to regulatory documentation.\nDemonstrated cross-functional leadership, with strong collaboration, communication and organisational skills.\nAbility to solve complex problems proactively and adopt new technologies, including artificial intelligence tools.\n\nBenefits & Rewards \nAt Novartis, we’re committed to reimagining medicine together - and rewarding the people who make it happen. \n  \nExpected Annual Base Salary Range for role: £67,900 to £126,100\n  \nThe base salary offered is determined based on gender-neutral objectives, such as relevant skills, competencies and experience in accordance with the Novartis pay setting policy and upon joining Novartis will be reviewed periodically. \n  \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. \n  \nThe rewards of being part of our team go far beyond base pay and incentives. We also offer a variety of competitive benefits in kind to help you thrive personally and professionally, such as insurance plans, retirement plans, wellbeing resources and global recognition programs. In addition, we provide flexible and hybrid working options, where possible, and minimum 14 weeks paid parental leave. \n\nYou may be eligible for a company vehicle or a car allowance in accordance with the applicable local Novartis policies and guidelines.\n\nPay equity is a fundamental principle of our employment policy and reflects our commitment to create a diverse, equitable and inclusive environment that treats all employees with dignity and respect, as outlined in our Code of Ethics.\n \nRead our brochure to learn more about our global total rewards offering:\n \nhttps://www.novartis.com/sites/novartis_com/files/novartis-life-handbook.pdf\n\nNote: Benefits and compensation may vary by country and are subject to local legal requirements, including provisions of collective bargaining agreements where applicable. A full overview of your compensation package, including any relevant collective bargaining agreement details applicable to your role based on your employment location and Novartis employer entity, will be communicated separately to you during the application process. \n\nCommitment to Diversity and Inclusion / EEO paragraph \nNovartis is committed to building an outstanding, inclusive work environment and diverse teams’ representative of the patients and communities we serve.\n\n \nSkills Desired",
+    "external_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Expert-Regulatory-Writer_REQ-10090861",
+    "status": "matched"
+  },
+  "/job/Basel-City/Patent-Attorney-II_REQ-10090896-2": {
+    "description": "Salary Range:CHF126,000.00 - CHF234,000.00\n\n \nJob Description Summary#LI-Hybrid\nLocation: Basel, Switzerland or Cambridge, United States (see separate posting)\n\nReady to shape the future of innovation at Novartis? As a Patent Attorney, you will play a pivotal role in protecting groundbreaking scientific discoveries and enabling life-changing medicines to reach patients worldwide. Partnering closely with R&D teams, you will drive strategic intellectual property decisions, build robust patent portfolios, and navigate complex legal landscapes to safeguard innovation across the product lifecycle.\n\n \nJob Description\nKey Responsibilities\nProvide clear, strategic, and business-focused counsel to Novartis R&D clients on invention protection, portfolio development, publication strategy, and third-party risks.\nBuild and manage patent portfolios for Novartis R&D projects by identifying inventions and preparing, prosecuting, maintaining, and defending patent filings across areas such as new molecular entities, processes, manufacturing, platforms, technologies, and clinical developments.\nRender legal opinions on patentability, validity, and freedom to operate, and develop patent strategies that strengthen IP positions, support freedom to operate, and enable effective IP defense.\nApply deep knowledge of national patent law and practice, including relevant legal developments and patent trends, to shape strategy and advice.\nUnderstand and apply other forms of exclusivity protection, as appropriate.\nCommunicate effectively with colleagues and leaders across the legal, IP, and R&D organizations.\nBuild and manage relationships with outside counsel and collaborators, including extensive interaction within a multicultural global patent function.\nConduct due diligence and provide counsel based on those assessments, including freedom-to-operate, infringement, validity, risk evaluation, and risk mitigation strategies.\nProvide IP support for transactional matters, including M&A, research collaborations, and in-licensing opportunities, with advice on contract drafting and negotiation\nEnsure high-quality, timely delivery of work aligned with business goals and budgets\n \nEssential Requirements\nUniversity degree in law, admission to the bar and qualification as a European Patent Attorney / Lawyer\nAdvanced degree in chemistry or related field, with strong preference for a doctoral degree\nSignificant experience as a patent attorney within a law firm or pharmaceutical or biotechnology environment\nStrong technical expertise in chemistry, preferably including experience with small molecules, synthesis, or pharmaceutical development.\nExpertise in U.S. and PCT patent law, filing processes, and prosecution practice, with a detailed understanding of European patent law and other major global patent systems\nProven ability to partner with scientific and business stakeholders to deliver strategic intellectual property advice\nStrong analytical, communication, and decision-making skills with high attention to detail\nAbility to manage multiple priorities effectively within a fast-paced, global environment\n \nBenefits & Rewards \nAt Novartis, we’re committed to reimagining medicine together - and rewarding the people who make it happen. \n  \nExpected Annual Base Salary Range for role: CHF 126.000 - CHF 234.000\n  \nThe base salary offered is determined based on gender-neutral objectives, such as relevant skills, competencies and experience in accordance with the Novartis pay setting policy and upon joining Novartis will be reviewed periodically. \n  \nThe rewards of being part of our team go far beyond base pay and incentives. We also offer a variety of competitive benefits in kind to help you thrive personally and professionally, such as insurance plans, retirement plans, wellbeing resources and global recognition programs. In addition, we provide flexible and hybrid working options, where possible, and minimum 14 weeks paid parental leave. \n \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. Further details will be provided during the application process.  \n  \nRead our brochure to learn more about our global total rewards offering: \nhttps://www.novartis.com/sites/novartis_com/files/novartis-life-handbook.pdf \n  \nNote: Benefits and compensation may vary by country and are subject to local legal requirements, including provisions of collective bargaining agreements where applicable. A full overview of your compensation package, including any relevant collective bargaining agreement details applicable to your role based on your employment location and Novartis employer entity, will be communicated separately to you during the application process. \n \nCommitment to Diversity and Inclusion:\nNovartis is committed to building an outstanding, inclusive work environment and diverse teams representative of the patients and communities we serve.\n \nAccessibility and Accommodation:\nNovartis is committed to working with and providing reasonable accommodation to all individuals. If, because of a medical condition or disability, you need a reasonable accommodation for any part of the recruitment process, or in order to receive more detailed information about the essential functions of a position, please send an e-mail to diversity.inclusion_ch@novartis.com and let us know the nature of your request and your contact information. Please include the job requisition number in your message. \n\n \nSkills DesiredAdaptability, Business Acumen, Critical Thinking, Curious Mindset, Decision Making, Freedom to Operate Analysis, Intellectual Property Law, Negotiation, Patentability, Patent Drafting, Patent Law, Patent Litigation, Patent Portfolio Management, Patent Prosecution, Persuasion, Planning, Problem Solving, Relationship Building, Stakeholder Management, Strategic Thinking",
+    "external_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Patent-Attorney-II_REQ-10090896-2",
+    "status": "ignored",
+    "title": "Patent Attorney II",
+    "company": "Novartis",
+    "location": "Basel (City)",
+    "posted_date": "2026-11-18",
+    "department": "",
+    "score": 0,
+    "matched_keywords": [],
+    "deducted_keywords": []
+  },
+  "/job/London-The-Westworks/Clinical-Development-Medical-Director_REQ-10095461-1": {
+    "description": "Salary Range:£96,036.50 - £178,353.50\n\n \nJob Description SummaryAs a Clinical Development Medical Director in the Cardio Metabolic TA, you will be responsible for the scientific and clinical strategy of assigned clinical trials, scientific monitoring, and reporting of quality data.\nThe Clinical Development Medical Director (CDMD) is the clinical leader of defined program level activities (e.g., submission activities, briefing books, clinical study reports, etc.) and/or a large, complex trial, under the leadership of the Global Program Clinical Head (GPCH). May also lead a section of a clinical program (e.g., an indication, a new formulation, or a specific development phase).\n\n \nJob Description\nMajor accountabilities:\nProvide clinical leadership and medical strategic input for deliverables in the assigned project/program. Deliverables may include sections of individual protocols consistent with the clinical development plan (CDP), data review, program specific standards, clinical components of regulatory documents/registration dossiers, and publications (e.g., investigator brochures, briefing books, safety updates, submission dossiers, and responses to health authorities)\nDrive execution of the section of the program in partnership with global line functions, assigned Clinical Study Leads, and regional/country medical associates.\nOversee/conduct medical and scientific review of trial data with Clinical Development Scientists (CDS). May function as study medical monitor.\nSupport GPCH in ensuring overall safety of the molecule. May be a core member of the Safety Management Team, and supports program safety reporting (e.g., PSURs, DSURs, and safety related documents) in collaboration with Patient Safety\nSupport the Clinical Development Head by providing medical input into CDP and clinical trial package reviews and contributing/driving development of disease clinical standards for disease areas\nProvide support to the GPCH or CDH in interactions with external partners (e.g., regulatory authorities, key opinion leaders, data monitoring boards, advisory boards, patient advocacy groups), internal partners (e.g., clinical trial team, Medical Affairs, Commercial, Health Economics & Outcomes Research), and decision boards)\nWork with BR (Novartis Biomedical Research)/Translational Medicine) to drive transition of early development projects to Transition Decision Point and with Business Development, including target identification and due diligences\nEnsure career development of Program Reports and clinical colleagues through active participation in performance management and talent planning processes. Provide on-boarding, training, & mentoring support\nContribute to medical/scientific training of relevant Novartis stakeholders on the disease area and compound/molecule. May serve as speaker for Global Clinical team\nMinimum Requirements:\nMD (or equivalent medical degree) required. Training in cardiology preferred\nMedical Board certification preferred. 4+ years Clinical practice experience (including residency) preferred\nPossess advanced knowledge and clinical training in a medical/scientific area (e.g., internal medicine or sub-specialty) required\n5+ years of experience in clinical research or drug development from the pharmaceutical/biotechnology industry, preferably spanning clinical activities in phases I through IV\n3+ years of contribution to and accomplishment in all aspects of conducting clinical trials (e.g., planning, executing, reporting, and publishing) in a global/matrixed environment\nShowcase advanced knowledge of assigned therapeutic area\nDemonstrate ability to establish strong scientific partnership with key partners\nNeed thorough knowledge of Good Clinical Practice, clinical trial design, statistical analysis methodology, and regulatory/clinical development processes\nPeople management experience preferred, especially at the global level (this may include management in a matrixed environment)\n\nExpected Annual Base Salary Range for role: 96,036 - 178,353 GBP Annual\n  \nThe base salary offered is determined based on gender-neutral objectives, such as relevant skills, competencies and experience in accordance with the Novartis pay setting policy and upon joining Novartis will be reviewed periodically. \n  \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. \n  \nThe rewards of being part of our team go far beyond base pay and incentives. We also offer a variety of competitive benefits in kind to help you thrive personally and professionally, such as insurance plans, retirement plans, wellbeing resources and global recognition programs. In addition, we provide flexible and hybrid working options, where possible, and minimum 14 weeks paid parental leave. \n  \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. Long-term equity awards granted at group level may also be part of your package. Further details will be provided during the application process.  \n \nPay equity is a fundamental principle of our employment policy and reflects our commitment to create a diverse, equitable and inclusive environment that treats all employees with dignity and respect, as outlined in our Code of Ethics. \n  \nRead our brochure to learn more about our global total rewards offering: \n  \nhttps://www.novartis.com/sites/novartis_com/files/novartis-life-handbook.pdf \n  \nNote: Benefits and compensation may vary by country and are subject to local legal requirements, including provisions of collective bargaining agreements where applicable. A full overview of your compensation package, including any relevant collective bargaining agreement details applicable to your role based on your employment location and Novartis employer entity, will be communicated separately to you during the application process. \n\nWhy Novartis: Helping people with disease and their families takes more than innovative science. It takes a community of smart, passionate people like you. Collaborating, supporting and inspiring each other. Combining to achieve breakthroughs that change patients’ lives. Ready to create a brighter future together? https://www.novartis.com/about/strategy/people-and-culture\nBenefits and Rewards: Learn about all the ways we’ll help you thrive personally and professionally.\nRead our handbook (PDF 30 MB)\n\n \nSkills DesiredClinical Trials, Data Analysis, Data Monitoring, Drug Development, Drug Discovery Process, Medical Research, People Management, Strategy Development",
+    "external_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Clinical-Development-Medical-Director_REQ-10095461-1",
+    "status": "matched"
+  },
+  "/job/LaJollaSD/Patent-Attorney_REQ-10089773-1": {
+    "description": "Job Description SummaryThe Patent Attorney II will lead and manage designated patent and related intellectual property (IP) activities within the Novartis research and development (R&D) organization.\n\nThis role is based out of our San Diego or Cambridge office 3x/week.\n\n \nJob Description\nJob responsibilities:\nProvide clear, strategic, and business-focused counsel to Novartis R&D clients on invention protection, portfolio development, publication strategy, and third-party risks. \nBuild and manage patent portfolios for Novartis R&D projects by identifying inventions and preparing, prosecuting, maintaining, and defending patent filings across areas such as new molecular entities, processes, manufacturing, platforms, technologies, and clinical developments. \nRender legal opinions on patentability, validity, and freedom to operate, and develop patent strategies that strengthen IP positions, support freedom to operate, and enable effective IP defense. \nApply deep knowledge of national patent law and practice, including relevant legal developments and patent trends, to shape strategy and advice. \nUnderstand and apply other forms of exclusivity protection, as appropriate. \nCommunicate effectively with colleagues and leaders across the legal, IP, and R&D organizations. \nBuild and manage relationships with outside counsel and collaborators, including extensive interaction within a multicultural global patent function. \nConduct due diligence and provide counsel based on those assessments, including freedom-to-operate, infringement, validity, risk evaluation, and risk mitigation strategies. \nProvide IP support for transactional matters, including M&A, research collaborations, and in-licensing opportunities, with advice on contract drafting and negotiation.\n\nEssential requirements:\nJ.D. degree, admission to at least one state bar, and registration to practice before the U.S. Patent and Trademark Office. AND\nAdvanced degree (Ph.D. strongly preferred) in chemistry or a closely related field (e.g., organic chemistry, medicinal chemistry, chemical engineering) and preferably with 1–2 years of exposure to drug discovery and development processes used in pharmaceutical and/or biotechnology companies. \n7+ years of experience as a qualified patent attorney in a law firm or within the pharmaceutical or biotechnology industry.\nStrong technical expertise in chemistry, preferably including experience with small molecules, synthesis, or pharmaceutical development.\nExpertise in U.S. and PCT patent law, filing processes, and prosecution practice, with a detailed understanding of European patent law and other major global patent systems.\nStrong client-service orientation, with the ability to build and sustain effective partnerships with key stakeholders and project teams.\n\nDesirable requirements:\nStrong analytical, presentation, and communication skills.\nDemonstrated ability to work effectively both independently and collaboratively.\nStrong research, critical thinking, and decision-making skills, with close attention to detail and a commitment to consistently accurate work.\nExcellent organizational and time-management skills, with the flexibility, creativity, and resourcefulness to manage multiple competing priorities successfully.\nStrong interpersonal skills, including partnership building, influence, persuasion, and teamwork.\n\nBenefits & Rewards\nThe salary for this position is expected to range between $185,500 and $344,500 per year. The final salary offered is determined based on factors like, but not limited to, relevant skills and experience, and upon joining Novartis will be reviewed periodically. Novartis may change the published salary range based on company and market factors. Your compensation will include a performance-based cash incentive and, depending on the level of the role, eligibility to be considered for annual equity awards. US-based eligible employees will receive a comprehensive benefits package that includes health, life and disability benefits, a 401(k) with company contribution and match, and a variety of other benefits. In addition, employees are eligible for a generous time off package including vacation, personal days, holidays and other leaves.\n \nWhy Novartis: Helping people with disease and their families takes more than innovative science. It takes a community of smart, passionate people like you. Collaborating, supporting and inspiring each other. Combining to achieve breakthroughs that change patients’ lives. Ready to create a brighter future together? https://www.novartis.com/about/strategy/people-and-culture\n \nJoin our Novartis Network: Not the right Novartis role for you? Sign up to our talent community to stay connected and learn about suitable career opportunities as soon as they come up: https://talentnetwork.novartis.com/network\n \nBenefits and Rewards: Read our handbook to learn about all the ways we’ll help you thrive personally and professionally: https://www.novartis.com/careers/benefits-rewards\n\n \nEEO Statement:\n\nThe Novartis Group of Companies are Equal Opportunity Employers. We do not discriminate in recruitment, hiring, training, promotion or other employment practices for reasons of race, color, religion, sex, national origin, age, sexual orientation, gender identity or expression, marital or veteran status, disability, or any other legally protected status. \n\n \nAccessibility and reasonable accommodations\n\nThe Novartis Group of Companies are committed to working with and providing reasonable accommodation to individuals with disabilities. If, because of a medical condition or disability, you need a reasonable accommodation for any part of the application process, or to perform the essential functions of a position, please send an e-mail to us.reasonableaccommodations@novartis.com or call +1(877)395-2339 and let us know the nature of your request and your contact information. Please include the job requisition number in your message.\n\n \nSalary Range$185,500.00 - $344,500.00\n\n \nSkills DesiredAdaptability, Business Acumen, Critical Thinking, Curious Mindset, Decision Making, Freedom to Operate Analysis, Intellectual Property Law, Negotiation, Patentability, Patent Drafting, Patent Law, Patent Litigation, Patent Portfolio Management, Patent Prosecution, Persuasion, Planning, Problem Solving, Relationship Building, Stakeholder Management, Strategic Thinking",
+    "external_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/LaJollaSD/Patent-Attorney_REQ-10089773-1",
+    "status": "matched"
+  },
+  "/job/Basel-City/Director--International-Medical-Affairs--Cell-Therapy_REQ-10093547-1": {
+    "description": "Salary Range:CHF150,500.00 - CHF279,500.00\n\n \nJob Description Summary#LI-Hybrid\n\nLocation: Basel, Switzerland\nRelocation Support: Yes\n\nReady to shape the future of Cell Therapy and help translate scientific innovation into meaningful impact for patients across international markets?\n\nAs Director, International Medical Affairs, Cell Therapy, you will help lead the International Medical Affairs strategy for the Cell Therapy portfolio, bringing the needs and perspectives of priority international markets into medical strategy, integrated evidence planning, scientific engagement, Field Medical, medical education, and scientific communications. You will have a particular focus on ensuring strong pre-launch and launch readiness and supporting the evidence and stakeholder engagement needed to deliver value for patients and healthcare systems.\n\nWorking closely with International Commercial, Value & Access, Global, Regional and Country Medical Affairs, and Development, you will translate complex science and market insights into high-impact medical strategies and execution plans. Reporting to the Executive Director, International Medical Affairs, Cell Therapy, you will act as a strategic medical partner and subject-matter expert, helping shape and execute the Cell Therapy medical strategy across international markets.\n\n \nJob Description\nKey Responsibilities:\nLead the International Medical Affairs strategy for priority Cell Therapy assets and indications, ensuring international market needs are reflected in medical priorities and plans.\nRepresent and translate perspectives from priority international markets into actionable medical strategies, evidence requirements, and execution plans that strengthen launch readiness and medical impact.\nShape integrated evidence plans and evidence-generation priorities to ensure timely availability of data supporting scientific exchange, clinical adoption, and access-related decision-making.\nProvide strategic input into Field Medical and medical engagement priorities, ensuring country insights and scientific requirements inform high-quality, market-relevant plans.\nDrive external scientific engagement and communication strategies, including medical education, major congress activities, symposia, and other high-impact scientific exchange initiatives.\nBuild and strengthen strategic relationships with healthcare professionals, scientific societies, and other external stakeholders to advance scientific leadership and medical impact in Cell Therapy.\nServe as a strategic medical partner to International Commercial, International Value & Access, Global, Regional and Country Medical Affairs, Development, and other cross-functional teams to ensure aligned, high-quality plans and execution.\nProvide proactive medical leadership for lifecycle management and future therapeutic opportunities, identifying where medical strategy, evidence, and stakeholder engagement can deliver the greatest value and impact.\nEnsure all International Medical Affairs activities meet the highest standards of medical quality, ethics, and compliance, including appropriate support for access-related and patient-focused initiatives.\n\nEssential Requirements:\nAdvanced scientific degree (MD, PhD, or PharmD) in Health or Life Sciences.\nMinimum 8 years of Medical Affairs experience within the pharmaceutical industry, including global and/or international above-country experience.\nPrevious pre-launch and launch experience across international markets, with the ability to translate medical strategy into effective execution.\nProven experience designing and executing international medical strategies, from identifying unmet medical needs and evidence requirements through scientific dissemination and stakeholder engagement.\nMedical Affairs experience across the full product lifecycle, from early-stage assets through launch and mature in-market brands.\nDeep understanding of international healthcare systems and key external stakeholders, including healthcare professionals, medical societies, guideline committees, and payers.\nStrong experience working within matrix organizations and leading complex cross-functional Medical Affairs initiatives, with the ability to influence and collaborate across functions and geographies.\nFull professional proficiency in English, both written and spoken.\n\nDesirable Requirements:\nExperience in Cell Therapy, particularly CAR-T, and/or autoimmune diseases, with an understanding of relevant scientific landscapes, treatment pathways, and medical strategies.\nProficiency in additional languages beyond English is an advantage.\n\nAccessibility and accommodation\nNovartis is committed to working with and providing reasonable accommodation to all individuals. If, because of a medical condition or disability, you need a reasonable accommodation for any part of the recruitment process, or in order to receive more detailed information about the essential functions of a position, please send an e-mail to diversity.inclusion_ch@novartis.com and let us know the nature of your request and your contact information. Please include the job requisition number in your message.\n\nBenefits: Read our handbook to learn about all the ways we’ll help you thrive personally and professionally: Novartis Life Handbook\n\nExpected Annual Base Salary Range for role:  150,500.00 - 279,500.00 CHF\n\nThe base salary offered is determined based on gender-neutral objectives, such as relevant skills, competencies and experience in accordance with the Novartis pay setting policy and upon joining Novartis will be reviewed periodically. \n  \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. \n  \nThe rewards of being part of our team go far beyond base pay and incentives. We also offer a variety of competitive benefits in kind to help you thrive personally and professionally, such as insurance plans, retirement plans, wellbeing resources and global recognition programs. In addition, we provide flexible and hybrid working options, where possible, and minimum 14 weeks paid parental leave. \n  \nIn addition to your base salary, you may be eligible for a performance-based bonus depending on certain performance parameters. Long-term equity awards granted at group level may also be part of your package. Further details will be provided during the application process. \n\nNote: Benefits and compensation may vary by country and are subject to local legal requirements, including provisions of collective bargaining agreements where applicable. A full overview of your compensation package, including any relevant collective bargaining agreement details applicable to your role based on your employment location and Novartis employer entity, will be communicated separately to you during the application process. \n\nCommitment to Diversity & Inclusion: Novartis is committed to building an outstanding, inclusive work environment and diverse teams representative of the patients and communities we serve.\n\n \nSkills DesiredChange Agility, Change Agility, Clinical Protocols, Cross-Functional Collaboration, Data Analysis, Drug Development, Employee Development, Evidence Generation, Graduate Medical Education (GME), Healthcare Industry, Health Sciences, Influencing Skills, Innovation, Inspirational Leadership, Medical Affairs, Medical Communications, Patient Care, People Management, Pharmaceutics, Product Launches, Product Strategies, Real World Evidence (RWE), Regulatory Compliance, Research Methodologies, Results-Oriented {+ 4 more}",
+    "external_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Director--International-Medical-Affairs--Cell-Therapy_REQ-10093547-1",
+    "status": "matched",
+    "title": "Director, International Medical Affairs, Cell Therapy",
+    "company": "Novartis",
+    "location": "Basel (City)",
+    "posted_date": "2026-12-03",
+    "department": "",
+    "score": 3,
+    "matched_keywords": [
+      "PhD",
+      "drug development",
+      "medical affairs"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/USA---Pennsylvania---Upper-Providence/Director--CMC-Regulatory-Affairs--Small-Molecules-Development-Projects_451480": {
+    "description": "Business Introduction\nAt GSK, we have bold ambitions for patients, aiming to positively impact the health of 2.5 billion people by the end of the decade. Our R&D focuses on discovering and delivering vaccines and medicines, combining our understanding of the immune system with cutting-edge technology to transform people’s lives. GSK fosters a culture ambitious for patients, accountable for impact, and committed to doing the right thing, making sure that we focus our efforts on accelerating significant assets that meet patients’ needs and have the highest probability of success. We’re uniting science, technology, and talent to get ahead of disease together.\nFind out more:\nOur approach to R&D\nDirector, CMC Regulatory Affairs, Small Molecules Development Projects\n\nPosition Summary\nJoin us to lead Chemistry, Manufacturing, and Controls (CMC) regulatory activities for small molecule development projects. You will partner closely with cross-functional teams to create clear regulatory strategies that enable timely patient access to new medicines. We value professionals who bring collaboration, adaptability, and a passion for science to every challenge. At GSK, your work will contribute to meaningful health innovations while growing your expertise and impact in a supportive and inclusive environment. Together, we unite science, technology, and talent to get ahead of disease.\n\nKey Responsibilities\nRepresents Global CMC Regulatory, on Regulatory Networks and Matrix Teams as the primary interface with physical product development teams and the commercial supply organisation for global development products including in licensed assets.\nIdentifies key risks to the business associated with submission strategy and information packages and provides and communicates to senior management well defined risk mitigation strategies.\nIndividual contributor with future direct line management responsibility. Coaches and mentors staff across CMC RA. Successfully navigates internal/external networks. Leads influences and motivates staff within and across departments.\nInvolved in and lead current, business critical activities across internal and external networks on behalf of the company, according to business needs. Leads the company position to influence the internal/external CMC Regulatory environment through specialist areas of intelligence.\nHas accountability for submission content.  Understands, interprets, and advises on regulations, guidelines, procedures, policies and strategies relating to development, registration and manufacturing of pharmaceutical products, to expedite submission, review, and approval of global CMC applications in alignment with regional requirements.\nDirects resources (across multiple projects and teams simultaneously) to ensure all appropriate CMC regulatory aspects across teams are delivered to agreed timelines.\nFormulates novel approaches and influences people, evaluating/improving CMC Regulatory processes, policies, and systems to enhance the efficiency and quality of departmental work.\nOperates with independence.  Directs and communicates complex regulatory issues independently at senior levels across the business and with external agencies and third parties as necessary, to influence CMC project and policy issues that are aligned with business needs ensuring optimum position for the business.\n\nBasic Qualifications\nBachelor’s degree in life sciences, pharmacy, chemistry, or a related field.\n5 years of experience in the preparation or review of CMC regulatory strategy or submission.\nExperience in presenting and defending a regulatory or technical position internally or externally.\nExperience handling complex CMC issues.\nExperience in project management managing multiple priorities effectively.\nExperience in engaging with cross-functional teams and regulators.\nPreferred Qualifications\nAdvanced degree (Master’s or PhD) in a scientific discipline related to pharmaceutical development.\nDevelopment experience ideally including previous roles within pharmaceutical and/or vaccines product development.\nKnowledge of worldwide CMC regulatory requirements\nHas identified opportunities to further educate colleagues and formulate  approaches to most effectively meet new requirements.\nIdentified as CMC Regulatory expert in a specific subject area.\nExperience in supervising and training staff within and across the organisation.\nExcellent communication skills.\n\n#LI-GSK*\n#Hybrid*\n\nSkillsCommunication, Digital Fluency, Influencing Without Authority, Learning Agility, Pharmaceutical Regulatory Compliance, Problem Solving, Regulatory Strategies, Strategic Leadership\n \n • If you are based in Cambridge, MA; Waltham, MA; Rockville, MD; or San Francisco, CA, the annual base salary for new hires in this position ranges $173,250 to $288,750. The US salary ranges take into account a number of factors including work location within the US market, the candidate’s skills, experience, education level and the market rate for the role. In addition, this position offers an annual bonus and eligibility to participate in our share based long term incentive program which is dependent on the level of the role. Available benefits include health care and other insurance benefits (for employee and family), retirement benefits, paid holidays, vacation, and paid caregiver/parental and medical leave. If salary ranges are not displayed in the job posting for a specific country, the relevant compensation will be discussed during the recruitment process.\n\nPlease visit  GSK US Benefits Summary to learn more about the comprehensive benefits program GSK offers US employees.\n\nWhy GSK?\nUniting science, technology and talent to get ahead of disease together.\n\nGSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale.\n\nPeople and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people.\n\nIf you require an accommodation or other assistance to apply for a job at GSK, please contact the appropriate Recruitment Staff by emailing us at - usrecruitment.adjustments@gsk.com.\n\nGSK is an Equal Opportunity Employer. This ensures that all qualified applicants will receive equal consideration for employment without regard to race, color, religion, sex (including pregnancy, gender identity, and sexual orientation), parental status, national origin, age, disability, genetic information (including family medical history), military service or any basis prohibited under federal, state or local law.\n\nImportant notice to Employment businesses/ Agencies\nGSK does not accept referrals from employment businesses and/or employment agencies in respect of the vacancies posted on this site. All employment businesses/agencies are required to contact GSK's commercial and general procurement/human resources department to obtain prior written authorization before referring any candidates to GSK. The obtaining of prior written authorization is a condition precedent to any agreement (verbal or written) between the employment business/ agency and GSK. In the absence of such written authorization being obtained any actions undertaken by the employment business/agency shall be deemed to have been performed without the consent or contractual agreement of GSK. GSK shall therefore no",
+    "external_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Upper-Providence/Director--CMC-Regulatory-Affairs--Small-Molecules-Development-Projects_451480",
+    "status": "matched"
+  },
+  "/job/United-Kingdom-Remote/Senior-Associate--Regulatory-Affairs--Dx-CDx-and-Medical-Devices_R37996": {
+    "description": "BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated, collaborative, and most importantly, share our passionate interest in fighting cancer.\n\nGeneral Description:\nBeOne is seeking a highly motivated professional to support the development and preparation of submissions supporting IVDs, CDx and Medical Devices across EU, UK and emerging markets.\n \nThe Senior Associate, Regulatory Affairs, Dx/CDx and Medical Devices, will serve as the regional regulatory resource for assigned programs, partnering closely with local drug regulatory teams, cross-functional stakeholders, and external diagnostic partners, when requested, to develop and execute regulatory strategies that support product development and registration objectives for EU IVDR and UK Clinical Performance Studies (CPS) and associated regulatory requirements for BeOne clinical studies.\n \nThe individual will provide regulatory guidance, support regulatory submission planning and health authority interactions, and ensure alignment of regional activities with global development and registration strategies. This role will be expected to work independently, proactively drive assigned programs, and effectively manage multiple priorities across a dynamic regional environment.\n\nEssential Functions of the job:\nSupport the development and implementation of regulatory activities for assigned Dx/CDx and Medical Device programs.\nManage the preparation, including writing as necessary, assembly, review, and timely submission of regulatory documentation, as required for investigation and registration of products in applicable regions.\nReview Dx/CDx-related language in protocols, ICFs and other study documents.\nEnsure regulatory submissions and activities comply with applicable regulatory requirements.\nProvide support for regional health authority interactions, including meeting preparation, briefing packages and responses to regulatory inquiries upon request.\nProvide general regulatory guidance to study teams reflecting best practices as aligned with management on Dx/CDx and Medical Device matters.\nMay coordinate with diagnostic partners regarding product development deliverables and registration activities, as applicable.\nSupport cross-regional initiatives and Dx/CDx programs, as needed.\nMonitor regulatory requirements, guidance and industry trends, and communicate regulatory impacts to stakeholders.\nSupport regulatory processes, tools, best practices, policy initiatives and regulatory intelligence activities across the region.\nMaintain accurate regulatory records and documentation in accordance with internal procedures.\nSupport additional regulatory and cross-functional initiatives in line with evolving business objectives and organizational priorities.\n\nCore Competencies, Knowledge and Skill Requirements:  \n \nExcellent oral and written communications skills are a must as are superior planning, project management and interpersonal skills.\nWorking knowledge/experience in preparation of CPS and supportive amendments and supplements.\nWorking knowledge EU IVDR (Regulation (EU) 2017/746), particularly Articles 5 and 58.\nKnowledge/experience with regulatory requirements for other regions also desirable.\nWorking knowledge of GMP, GLP, and GCP regulations, as well an understanding of the pharmaceutical product life cycle.\nKnowledge of regulatory requirements and registration pathways for IVDs, CDx, and Medical Devices across EU and UK regions, and emerging markets as applicable.\nDemonstrated knowledge of EU Clinical Performance Study requirements.\nExperience determining appropriate notification versus CPS authorization pathways.\nUnderstanding of CTA and IVDR interactions within EU clinical trials.\nKnowledge of Competent Authority and Ethics Committee processes across Europe.\nProven ability to work effectively in a cross-functional and matrixed environment.\nDemonstrated ability to independently and proactively drive projects to completion.\nAbility to manage competing priorities and multiple projects simultaneously.\nDetail-oriented self-starter with the ability to manage competing priorities in a fast-paced, cross-functional environment.\n\nExperience:\n \nUndergraduate degree in science (e.g. Chemistry, Pharmacy, Biochemistry, Biotechnology, Biology) or equivalent.\nExperience in regulated industry, IVDs preferred. Direct experience in IVD/CDx development and regulatory environment preferred.\nLanguage: Fluent English required (oral and written).\nComputer skills: proficiency with Microsoft Office (Word, Excel, Power point, OneNote etc.) and with Adobe Acrobat software for publishing.\nundefined\n\nOther Qualifications:    \nTravel: \nMinimal travel (<10%).\n\nSalary Range UK: 56,000.00 GBP - 70,000.00 GBP\nSalary Range Switzerland: 122,500.00 CHF - 153,100.00 CHF\nSalary Range Spain: 58,500.00 EUR - 73,100.00 EUR\n\nGlobal Competencies\nWhen we exhibit our values of Patients First, Driving Excellence, Bold Ingenuity, and Collaborative Spirit, through our twelve global competencies below, we help get more affordable medicines to more patients around the world.\nFosters Teamwork\nProvides and Solicits Honest and Actionable Feedback\nSelf-Awareness\nActs Inclusively\nDemonstrates Initiative\nEntrepreneurial Mindset\nContinuous Learning\nEmbraces Change\nResults-Oriented\nAnalytical Thinking/Data Analysis\nFinancial Excellence\nCommunicates with Clarity\n\nWe are proud to be an equal opportunity employer. BeOne does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, disability, national origin, veteran status or any other basis covered by appropriate law. All employment is decided on the basis of qualifications, merit, and business need.",
+    "external_url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/United-Kingdom-Remote/Senior-Associate--Regulatory-Affairs--Dx-CDx-and-Medical-Devices_R37996",
+    "status": "matched",
+    "title": "Senior Associate, Regulatory Affairs, Dx/CDx and Medical Devices",
+    "company": "BeiGene",
+    "location": "United Kingdom Remote; Spain Remote; Switzerland Remote",
+    "posted_date": "2026-11-27",
+    "department": "",
+    "score": 4,
+    "matched_keywords": [
+      "location:remote"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/CH---Visp/Senior-Scientist-Quality-Control--Environmental-Monitoring--f-m-d-_R81339": {
+    "description": "The actual location of this job is in Visp, Switzerland.\nRelocation assistance is available for eligible candidates and their families, if needed.\n\nIn this role, you will contribute to robust monitoring activities by evaluating complex data, improving processes, and supporting compliance in a GMP‑regulated environment. You will work closely with cross‑functional partners and play an active role in inspections and continuous improvement initiatives.\n\nWhat you will get:\n\nAn agile scientific career in a dynamic, GMP‑regulated environment.\n\nAn inclusive and ethical workplace that values collaboration and accountability.\n\nCompensation programs that recognize performance and technical expertise.\n\nOpportunities to deepen your expertise and take ownership of impactful projects.\n\nExposure to cross‑functional collaboration and regulatory interactions.\n\nA supportive culture that encourages continuous improvement and learning.\n\nCompetitive local benefits.\n\nBenefits in Visp\n\nWhat you will do:\n\nYou collect, evaluate, and summarize monitoring data using MODA, LIMS, and digital analysis tools.\n\nYou document GMP‑relevant activities and lead investigations of alert or action level excursions.\n\nYou drive root‑cause investigations and align corrective actions with key stakeholders.\n\nYou create, review, and approve DMS documents to ensure accuracy and compliance.\n\nYou improve monitoring processes to enhance data quality, efficiency, and robustness.\n\nYou implement monitoring updates and manage MODA‑related changes under change control.\n\nYou represent the team during inspections, audits, and customer visits with confidence.\n\nWhat we are looking for:\n\nYou hold a degree in life sciences or a related scientific field.\n\nYou bring around two years of relevant experience in a GMP‑regulated environment.\n\nExperience in environmental monitoring and/or microbiology is an advantage.\n\nYou have strong digital skills, including Microsoft Office and documentation systems.\n\nKnowledge of regulatory requirements, pharmacopoeias, and EU Annex 1 is ideal but not required.\n\nYou communicate confidently in English; German skills are a plus.\n\nYou work independently and bring a proactive, detail‑oriented, solution‑focused mindset.\n\nAbout Lonza\nAt Lonza, our people are our greatest strength. With 30+ sites across five continents, our globally connected teams work together every day to manufacture the medicines of tomorrow. Our core values of Collaboration, Accountability, Excellence, Passion and Integrity reflect who we are and how we work together. Everyone’s ideas, big or small, have the potential to improve millions of lives, and that’s the kind of work we want you to be part of.\nInnovation thrives when people from all backgrounds bring their unique perspectives to the table. At Lonza, we value diversity and are committed to creating an inclusive environment for all employees. If you’re ready to help turn our customers’ breakthrough ideas into viable therapies, we look forward to welcoming you on board.\nReady to shape the future of life sciences? Apply now.",
+    "external_url": "https://lonza.wd3.myworkdayjobs.com/Lonza_Careers/job/CH---Visp/Senior-Scientist-Quality-Control--Environmental-Monitoring--f-m-d-_R81339",
+    "status": "matched",
+    "title": "Senior Scientist Quality Control, Environmental Monitoring (f/m/d)",
+    "company": "Lonza",
+    "location": "CH - Visp",
+    "posted_date": "2026-12-16",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:CH - Visp"
+    ]
+  },
+  "/job/EMEA-CH-Kanton-Bern-Bern-CSL-Behring/Global-Regulatory-Affairs-CMC-Manager_R-290948": {
+    "description": "At CSL, our work is driven by a simple purpose: to save lives and protect the health of people around the world. We are seeking two GRA CMC Scientists, to be based at either of the following sites: Bern (Switzerland), Waltham (US) or Melbourne (Australia).\n\nYou will play a critical role in developing and executing global Chemistry, Manufacturing and Controls (CMC) regulatory strategies that support the development, registration, and lifecycle management of innovative biologic therapies.\n\nWorking within a highly collaborative global environment, you will partner with technical experts, manufacturing teams, and regulatory colleagues to ensure high-quality, compliant regulatory submissions that enable patients to access life-changing therapies.\n\nYour Responsibilities\n\nDevelop and implement global CMC regulatory strategies for product development programs, clinical trial applications, marketing applications, and post-approval changes.\nCoordinate the preparation, review, and maintenance of CMC regulatory documentation to support global submissions.\nEnsure regulatory dossiers remain accurate, current, and compliant throughout the product lifecycle.\nPartner with cross-functional technical teams to assess manufacturing, facility, equipment, and process changes and determine regulatory impact.\nPrepare and review regulatory content for submissions including marketing applications, clinical trial applications, lifecycle variations, and responses to health authority questions.\nProvide regulatory input into development projects, product quality reviews, risk assessments, and change management activities.\nInterpret evolving global regulatory requirements and assess their impact on products and development programs.\nSupport inspection readiness activities and contribute to continuous improvement of regulatory processes.\nAct as a key regulatory partner within cross-functional project teams, providing CMC expertise and strategic guidance.\n\nYour Qualifications, Skills and Experience\n\nTo be successful in this role you will bring:\nDegree in a scientific discipline such as Biotechnology, Biological Sciences, Chemistry, Pharmacy, or a related field.\n3 years' experience within the biotechnology, pharmaceutical, or related life sciences industry.\nExperience within Regulatory Affairs, CMC, manufacturing, quality, process development, or a related function.\nUnderstanding of regulatory requirements associated with biological medicinal products.\nKnowledge of regulatory frameworks within Australia and experience preparing or contributing to regulatory submissions.\nStrong communication and stakeholder management skills.\nExcellent planning, project management, and organisational abilities to manage competing priorities\nAnalytical thinker with strong problem-solving capability.\nAbility to influence and collaborate across diverse, global teams.\n\nWe are looking forward to receiving your online application. Applications must include a motivation letter and CV, as well as letters of references and diplomas.\n\nAbout CSL Behring\nCSL Behring is a global biotherapeutics leader driven by our promise to save lives. Focused on serving patients’ needs by using the latest technologies, we discover, develop and deliver innovative therapies for people living with conditions in the immunology, hematology, cardiovascular and metabolic, respiratory, and transplant therapeutic areas. We use three strategic scientific platforms of plasma fractionation, recombinant protein technology, and cell and gene therapy to support continued innovation and continually refine ways in which products can address unmet medical needs and help patients lead full lives.\n\nCSL Behring operates one of the world’s largest plasma collection networks, CSL Plasma. Our parent company, CSL, headquartered in Melbourne, Australia, employs 32,000 people, and delivers its lifesaving therapies to people in more than 100 countries.\nTo learn more about CSL, CSL Behring, CSL Seqirus and CSL Vifor  visit https://www.csl.com/ and CSL Plasma at https://www.cslplasma.com/.\n \nOur Benefits\nFor more information on CSL benefits visit How CSL Supports Your Well-being | CSL.\n \nYou Belong at CSL\nAt CSL, Inclusion and Belonging is at the core of our mission and who we are. It fuels our innovation day in and day out. By celebrating our differences and creating a culture of curiosity and empathy, we are able to better understand and connect with our patients and donors, foster strong relationships with our stakeholders, and sustain a diverse workforce that will move our company and industry into the future.\n To learn more about inclusion and belonging visit https://www.csl.com/careers/inclusion-and-belonging\n \nEqual Opportunity Employer\nCSL is an Equal Opportunity Employer. If you are an individual with a disability and need a reasonable accommodation for any part of the application process, please visit https://www.csl.com/accessibility-statement.",
+    "external_url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/EMEA-CH-Kanton-Bern-Bern-CSL-Behring/Global-Regulatory-Affairs-CMC-Manager_R-290948",
+    "status": "matched",
+    "title": "GRA CMC Scientist",
+    "company": "CSL Behring / Vifor",
+    "location": "EMEA, CH, Kanton Bern, Bern, CSL Behring; APAC, AU, Victoria, Melbourne, CSL Limited Melbourne; Americas, US-MA, Waltham, CSL Behring",
+    "posted_date": "2026-12-18",
+    "department": "",
+    "score": 1,
+    "matched_keywords": [
+      "immunology"
     ],
     "deducted_keywords": []
   }
