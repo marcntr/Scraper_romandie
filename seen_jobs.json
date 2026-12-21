@@ -1227,11 +1227,6 @@
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000162291952-junior-materials-engineer-hse-ohs-2026-261-grae-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000162453369": {
-    "description": "Introduction:\nBuild your expertise in power electronics and high-voltage engineering by working on pulsed power systems that steer CERN's particle beams. Join CERN's Pulsed Power Generators team to develop, test and operate the pulse generators behind the beam transfer and beam dump systems of our accelerators.\nYou will combine hands-on engineering with innovative research, working alongside experienced colleagues who will support your development, and you will have the opportunity to share your results at conferences and in scientific publications. Together, you will develop reliable technologies for today’s accelerators and those of the future.\nFunctions:\nDevelop your expertise and progressively take responsibility for the testing, commissioning and operation of safety-critical pulsed power generators used in the beam dump systems of CERN's Super Proton Synchrotron (SPS) and Large Hadron Collider (LHC), supported by hands-on training and knowledge sharing with experienced colleagues.\nContribute to the full lifecycle of pulsed power systems, from initial studies and design to development, testing, commissioning and operation. Apply engineering and safety principles, using tools such as analogue circuit simulation and numerical field calculations to solve technical challenges and help define specifications for upgrades and future systems.\nDrive research and innovation in next-generation solid-state pulse generators and high-voltage switching technologies. Working with colleagues and specialists across CERN, help develop and validate new solutions for existing accelerator infrastructure and future projects, including the Future Circular Collider (FCC).\nSupport high standards of quality and knowledge sharing by contributing to engineering specifications, testing procedures, technical documentation and scientific publications, while collaborating with colleagues across different disciplines.\nMentor and supervise students and early-career professionals.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000162453369-power-electronics-engineer-pulsed-power-sy-abt-ppg-2026-225-ld-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000162472689": {
     "description": "The operation of accelerator facilities at CERN leads to the production of radioactive material and waste, which we need to radiologically characterise (i.e. determine what radionuclides they contain and assess their activity levels).\nYou will become a member of our Characterisation Team, which is part of the Radiation Protection Group within the HSE Department. This team has the mandate to develop innovative characterisation methodologies by means of cutting-edge research and state-of-the-art technologies.\nYou will also have a unique opportunity to:\napply your skills to concrete, challenging physical problems,\ndevelop new competences by collaborating with other CERN physicists and engineers,\nbenefit from an extensive package of online training covering programming, statistics and communication.\nYour responsibilities\nCombine measurements and calculations to radiologically characterise activated material.\nDevelop and apply advanced computational tools (e.g. machine learning) to predict material activation.\nPresent your work in seminars, international conferences and scientific articles.\nMore information here.\nYour profile\nConducting scientific studies in radiation protection, nuclear physics, or a related field.\nScientific programming (e.g., Python or R) and data analysis.\nSkills\nKnowledge of at least two of the following domains:\nRadiation protection.\nMachine learning and data analysis.\nTechniques of radiation measurements.\nMonte Carlo simulations.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Applied Physics (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000162472689-radiological-characterisation-physicist-hse-rp-cs-2026-177-grap-?oga=true",
@@ -1367,11 +1362,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000163825619-coordinateur-ou-coordinatrice-de-support-applicatifs-rh-100-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000164034475": {
-    "description": "As a Computing Engineer (Project Graduate / QUEST) in the EP-NU group, you will develop and operate Data Acquisition (DAQ) software and online infrastructure for CERN Neutrino Platform experiments and the Deep Underground Neutrino Experiment (DUNE).\nYou will take end-to-end ownership of two core deliverables: a dynamic resource-management and configuration layer for deterministic DUNE-DAQ readout performance, and real-time stream reordering within the Data Handling Library of the Readout and Trigger systems.\nYou will generalise these solutions into reusable components for the CERN Controls, DAQ, and Online (CDO) project and integrate them into the DAQling framework. In parallel, you will support online cluster operations and data-taking runs at the Neutrino Platform.\nYour responsibilities:\nHW/SW co-design & dynamic resource management: Design, implement, and benchmark dynamic sizing and resource allocation mechanisms for DUNE-DAQ readout functions to guarantee deterministic processing performance under varying detector data rates.\nOut-of-order stream handling: Evaluate, develop, and integrate low-latency algorithms within the Data Handling Library of the Readout and Trigger systems to detect, sort, and resolve intra-stream disorder and out-of-order events in high-throughput data streams.\nLibrary reusability & integration: Generalise validated readout, buffering, and resource-management modules into reusable components within the CDO project, integrating them into the DAQling framework.\nControl & configuration interfaces: Develop software interfaces and configuration workflows connecting front-end readout hardware, resource managers, and the DUNE-DAQ Run Control.\nAutomated dataflow & cluster infrastructure: Maintain automated data transfer pipelines to CERN central storage (EOS/CTA) alongside Linux cluster provisioning (Ansible) and system telemetry (Prometheus, Grafana).\nOnline operations & commissioning: Provide hands-on operational support, performance profiling, and troubleshooting during detector integration tests and data-taking runs at the CERN Neutrino Platform.\nThis role includes team supervision responsibilities.\nYour profile:\nDemonstrated experience in developing, debugging, and maintaining software applications using modern C++ and Python in a Linux environment.\nHands-on experience with real-time data handling, network socket programming, and high-throughput data streaming.\nExperience in distributed systems administration, Linux kernel tuning, and network and storage configuration (e.g., NVMe RAID arrays and NAS file systems).\nExposure to automated deployment tools (e.g., Ansible or Puppet), as well as centralised monitoring and logging systems (e.g., Prometheus, Grafana, and OpenSearch/ELK).\nExperience with relational databases (e.g., Oracle) and/or managing data movement and file transfers.\nExperience with hardware-near software development, high-throughput data-plane communication (e.g., Ethernet or custom protocols), or supervisory control interfaces (e.g., WinCC OA).\nSkills:\nStrong programming skills in C++ and Python, with a solid understanding of software engineering fundamentals and version control.\nGood understanding of Linux operating system concepts, including process lifecycle, file systems, and network I/O.\nFamiliarity with multithreaded programming concepts, concurrency concepts, and memory management.\nA versatile mindset with the adaptability to work across application code, scripting, and system infrastructure.\nMethodical problem-solving and diagnostic skills to troubleshoot technical issues across software and system boundaries.\nStrong communication skills in English and the ability to collaborate effectively within an international, multidisciplinary team.f\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in IT or a related field (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000164034475-computing-engineer-for-daq-ep-nu-2026-185-grap-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000164015404": {
     "description": "Are you a Mechanical Technician interested in both design and hands-on manufacturing? In this role, you will contribute to the design and prototyping of vacuum systems for accelerators. This will include the production of 3D mechanical models and 2D detailed drawings with CAD software, and the manufacturing and assembly of parts.\nWe will provide training and necessary support in vacuum technology, making this an excellent opportunity to develop skills in a unique international environment. What matters is your curiosity, practical mindset and eagerness to learn.\nYour responsibilities\nDesign and integrate mechanical parts with CAD software, namely CATIA, for UHV applications.\nProduce detailed 2D drawings, including dimensions and tolerances, according to ISO GPS standards.\nProgram a 5 axis CNC machine for the manufacturing of parts, including using the WorkNC software.\nParticipate in the assembly and validation tests.\nCommunicate with the different stakeholders, including the final user, design team and workshop.\nYour profile\nBasic knowledge of using CAD software to design, dimension and tolerance mechanical parts.\nBasic knowledge in machining metal parts using lathe and milling machines.\nBasic knowledge in programming CNC machines and in using CAM software.\nPractical experience in assembling mechanical equipment.\nSkills\nCurious and proactive, with a willingness to learn.\nAbility to work effectively in a team.\nPractical and hands-on approach.\nKnowledge of CATIA and/or WorkNC would be an advantage.\nSpoken and written English or French, with a commitment to learn the basics of the other language.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Mechanical Design and Fabrication (or a related field) and your highest educational qualification is a general secondary education diploma.\nYou have never had a CERN fellow or graduate contract before.\nApplicants with a Bachelor's, Master's or PhD degree are not eligible.",
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000164015404-mechanical-technician-for-vacuum-applications-te-vsc-dlm-2026-265-grae-?oga=true",
@@ -1380,11 +1370,6 @@
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000164011029": {
     "description": "Introduction:\nAre you an applied physicist or computing engineer with a strong track record in digital electronics, FPGA development, high-energy physics data acquisition and artificial intelligence? Join the CERN Next Generation Triggers (NGT) project and the ATLAS Trigger and Data Acquisition team to develop real-time processing and readout systems that combine programmable logic, AI accelerators, GPUs and high-performance software. Your work will help turn advanced algorithms into reliable systems for the High-Luminosity LHC and future HEP experiments.\nYou will join the Trigger Section of the ATLAS Group (EP-ATL-TRG) in the Experimental Physics Department (EP). The section has major responsibilities in the ATLAS trigger project. Its activities span the development and operation of custom trigger hardware, data transfer and control infrastructure, and high-level physics selection algorithms. Within the NGT project, you will focus on extending the physics reach of the ATLAS Global Trigger system through new statistical and AI methods, as well as exploring novel hardware and networking technologies.\nThe position connects detector electronics and FPGA processing to high-speed networks and accelerated computing, from hardware prototypes to integrated DAQ systems. The technical scope includes fixed-latency AI inference, streaming trigger-level data to GPU backends, and joint optimisation of trigger algorithms under physics and hardware constraints.\nFunctions:\nDevelop, validate and integrate hardware, firmware and software for advanced trigger and readout systems.\nDesign and validate digital processing and readout architectures; develop FPGA firmware for data aggregation, formatting, high-speed links and deterministic processing, including simulation, timing closure and laboratory testing.\nDevelop and benchmark AI inference on FPGA and heterogeneous devices, including AMD Versal AI Engines; optimise precision, parallelism, interfaces and resource use to meet fixed-latency requirements.\nPrototype high-rate streaming DAQ paths from FPGA sources to GPU backends; develop C++/Python software and accelerated processing for packet handling, buffering and inference, and measure throughput, latency and data integrity.\nDevelop end-to-end optimisation of trigger pipelines, linking encoding, denoising, clustering and calibration to physics objectives; evaluate sensitivity at fixed rate and validate models against deployment constraints.\nIntegrate and commission prototypes with ATLAS teams; establish automated tests, monitoring and documentation, support operation and fault diagnosis, and share results through technical reports, publications and mentoring.",
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000164011029-applied-physicist-for-trigger-and-online-data-processing-ep-atl-trg-2026-229-ld-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000164033129": {
-    "description": "You will contribute to the development and maintenance of data analysis tools and database solutions in support of superconducting magnet testing. This includes working across the full stack using Python, SQL, and modern web technologies to manage QA data storage and deliver insights within a scientific research environment.\nYour responsibilities\nMaintain and improve a web application and database used for quality assurance and data storage of superconducting magnet tests.\nDevelop new data analysis tools using Python and Jupyter notebooks on a cloud-based platform.\nDesign and implement a new database to consolidate magnet test information from laboratories around the world.\nRegularly communicate with end-users to gather feedback and incorporate new functionalities into existing and new tools.\nWork with modern web technologies including backend and frontend frameworks for application development.\nMore information here.\nYour profile\nExperience with relational databases and SQL.\nKnowledge of web application development.\nFamiliarity with software quality assurance techniques and tools.\nSkills\nPython.\nGit.\nBasic knowledge of DevOps.\nBasic knowledge of PHP is an asset.\nBasic knowledge of JavaScript is an asset.\nYou do not need to have every technical skill listed above. If you are motivated to learn, we encourage you to apply.\nLanguage skills:\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nBy the application deadline, you have a maximum of two years of professional experience since graduation in Software Engineering and/or IT (or a related field) and your highest educational qualification is either a Bachelor's or Master's degree.\nYou have never had a CERN fellow or graduate contract before.\nApplicants without University degree are not eligible.\nApplicants with a PhD are not eligible.",
-    "external_url": "https://jobs.smartrecruiters.com/CERN/744000164033129-software-engineer-for-superconducting-magnets-te-msc-mqa-2026-266-grae-?oga=true",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000163986581": {
@@ -2349,7 +2334,7 @@
     "title": "(Senior) Associate Scientist (2-Year Temporary Position, Basel)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-15",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2362,7 +2347,7 @@
     "title": "Strategy & Portfolio Analyst",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-15",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -2385,7 +2370,7 @@
     "title": "PAT Lab Scientist (Process Analytical Technology) – 2 year temporary position",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-08",
+    "posted_date": "2026-12-07",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2400,7 +2385,7 @@
     "title": "Oral Enabling Formulation Technologies Scientist",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-24",
+    "posted_date": "2026-11-23",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2486,7 +2471,7 @@
     "title": "AI Scientist – AI-Driven Target Identification",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -2505,7 +2490,7 @@
     "title": "Director, International Medical Affairs, Rheumatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-12-01",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2586,7 +2571,7 @@
     "title": "AI Strategy & Portfolio Lead",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-12-09",
+    "posted_date": "2026-12-08",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2599,7 +2584,7 @@
     "title": "Scientist - Analytical Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2610,10 +2595,10 @@
   "https://lonza.wd3.myworkdayjobs.com/en-US/Lonza_Careers/jobs": {
     "external_url": "https://lonza.wd3.myworkdayjobs.com/en-US/Lonza_Careers/jobs",
     "status": "ignored",
-    "title": "Senior QC Scientist 80-100%",
+    "title": "(Senior) Scientist Automation Workflows, Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-26",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2663,20 +2648,6 @@
       "location:geneva"
     ],
     "deducted_keywords": []
-  },
-  "https://jsrglobal.wd1.myworkdayjobs.com/en-US/KBI_Biopharma/jobs": {
-    "external_url": "https://jsrglobal.wd1.myworkdayjobs.com/en-US/KBI_Biopharma/jobs",
-    "status": "matched",
-    "title": "Business Development Director",
-    "company": "KBI Biopharma",
-    "location": "Switzerland - Plan-les-Ouates",
-    "posted_date": "2026-11-21",
-    "department": "",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Switzerland - Plan-les-Ouates"
-    ]
   },
   "/job/Princeton---NJ---US/Associate-Director--Medical-Evidence-Generation-Cell-Therapy--AutoImmune-Diseases_R1608706": {
     "description": "At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the lives of patients, and the careers of those who do it.\n\nThis Associate Director, MEG Lead, Medical Evidence Generation (MEG) Cell Therapy (CT) role in Medical Affairs manages the evidence generation for the CT portfolio (including Medical Affairs Sponsored studies [MAST]) and provides clinical support for other studies in the MEG book of work (BOW). As an integral member of the MEG CT Team, he/she will have a key role ensuring the strategic data generation needs for the CT organization are executed with speed and rigor. The MEG lead will drive and participate in cross-functional matrix leadership teams focused on execution of MASTs that address critical evidence gaps for early and late assets being developed in prioritized indications. This role will report to the Senior Director, Team Lead, MEG Cell.\n\nThis role will report to the Senior Director, Team Lead, MEG Cell Therapy and will be expected to: \n\nResponsible for partnering closely with key stakeholders across Medical, and the broader CT organization to ensure cohesiveness and one MEG voice.\nProvide medical/clinical accountability and oversight for the various medical affairs-led studies (interventional and non-interventional), in alignment with the Integrated Evidence Plans (IEP) for the assets in company’s portfolio.\nEnsure quality execution of deliverables for all phases of assigned MASTs (start-up/conduct/closure), through activities such as:\nProtocol design concept sheet, Protocol and ICF development.\nSite-facing activities.\nCRA training materials.\nCollaborate with data management on the development of study-specific CRFs.\nData quality activities; including clinical data review and interpretation ensuring consistent, quality data review across trials.\nInvestigator Meetings, SIVs, Advisory Board, and Study committee (e.g., DMC) activities.\nClinical contributions to clinical study reports (CSRs) and clinical portions of Regulatory Documents (e.g., IB, regulatory responses).\nAssist with developing IEP that reflects asset strategy, market priorities, and medical data generation support in partnership with cross-functional teams including (but not limited to) GDD, Translational Development, & HEOR.\nAssist with developing Areas of Interest based on key open data questions identified in the IEP with market input in collaboration with WWM.\nAssist in reviews of concepts through RFP process, including providing context for ongoing book of work, area of interest development, and upcoming data read outs.\nEmploy strong business acumen and fiscal stewardship focused on driving reciprocal scientific value creation and allocate resources consistent with company priorities.\n\nQualifications & Experience\n\nDegree in Life Sciences (MD, PhD, PharmD, MS, or other scientific field preferred) with at least 2 years’ experience with clinical trial oversight.\nDemonstrated proficiency in driving and managing company-sponsored clinical trials.\nDemonstrated track record of leadership in a complex, matrix environment.  Experience delivering successful results in a variety of business situations.\nExcellent communication and presentation skills and experience with difficult discussions.\nSuccessful track record of leading through influence and working across complex, global organizational matrices.\nAdeptness at building credibility with external investigators and collaborative partners competently balancing business and scientific acumen complemented by strong leadership behaviors, authenticity, agility, and an enterprise mindset.\nExceptional interpersonal skills and the ability to influence decision-making at all levels of the organization.\nExperience in Hematology and/or Autoimmune Diseases preferred.\nExpected travel 20% globally.\n \n\n#LI-HYBRID\n\nWe hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway.\n\nCompensation Overview:Madison - Giralda - NJ - US: $166,350 - $201,571&#xa;Princeton - NJ - US: $166,350 - $201,571 &#xa;\n\nThe starting pay range(s) listed above is for full-time employees (FTE). You may also be eligible for additional discretionary incentive cash and stock opportunities. We determine starting pay thoughtfully – carefully considering the nature of the role, required skills, work location, schedule and the knowledge and experience you bring. Final compensation is guided by pay equity principles and applicable employment laws. Compensation programs are reviewed on an ongoing basis and may be adjusted over time to reflect evolving market factors, and individual, team or Company performance.\n\nBenefits:\n\nSubject to the terms and conditions of the applicable plans then in effect, you may be eligible to participate in our comprehensive benefit plans – including wellbeing support, retirement and financial protection benefits, and insurance offerings (medical, dental, vision, life and disability).\n\nU.S.-based exempt employees are eligible for Flexible Time Off (FTO), which provides paid time off without a set accrual limit, subject to manager approval, along with 11 paid company holidays each year.\n\nNon-exempt employees, RayzeBio employees, and employees located in Puerto Rico receive 160 hours of paid vacation annually for new hires (subject to manager approval), 11 paid company holidays, and 3 optional holidays.\n\nDepending on eligibility, employees may also have access to additional time-off benefits, including paid sick leave, up to two paid volunteer days per year, summer hours flexibility, and leaves of absence for medical, personal, parental, caregiver, bereavement, or military needs. Eligible employees also enjoy an annual Global Shutdown between Christmas Day and New Year's Day.\n\nU.S.-based job seekers can explore full benefit offerings at https://careers.bms.com/benefits\n\nHow We Work\nWhere you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at https://careers.bms.com/ways-of-working.\n\nSupporting People with Disabilities\nBMS is dedicated to ensuring that people with disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in any part of the recruitment process, direct your inquiries to adastaffingsupport@bms.com. Visit careers.bms.com/eeo-accessibility to access our complete Equal Employment Opportunity statement.\n\nCandidate Rights\nBMS will consider qualified applicants with arrest and conviction records, pursuant to applicable laws in your area.\n\nFor roles based in Los Angeles County only:  If you live in or expect to work from Los Angeles County if hired for this position, please visit this page for important additional information: https://careers.bms.com/california-residents/\n\nFor roles based in Washington State only: If you live in or expect to work from Washington State if hired for this position, please visit this page for important information about the Washington Fair Chance Act.\n\nData Protection\nWe will never request payments, financial information, or social security numbers during our appl",
@@ -2760,7 +2731,7 @@
     "title": "Strategy and Portfolio Leader - Early Development",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-12-01",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -2805,7 +2776,7 @@
     "title": "Director, International Medical Affairs, Cell Therapy",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-03",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2905,7 +2876,7 @@
     "title": "Scientist Quality Control – Stability Studies 80%-100% (m/f/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-18",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -2937,7 +2908,7 @@
     "title": "Scientific Consultant",
     "company": "Danaher",
     "location": "Basel, Switzerland",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -3011,7 +2982,7 @@
     "title": "Accelerated Rotational/Trainee Program - Strategy Portfolio Career Kickstart (SPOCK)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-18",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -3026,7 +2997,7 @@
     "title": "Process Development Scientist TIDES Downstream",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-14",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3061,7 +3032,7 @@
     "title": "Senior Scientist – Neuroscience",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-18",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 9,
     "matched_keywords": [
@@ -3103,7 +3074,7 @@
     "title": "Director, International Medical Affairs, Dermatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-12-01",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -3160,7 +3131,7 @@
     "title": "Medical Science Liaison Lung Cancer(m/f/d)",
     "company": "GSK",
     "location": "Switzerland - Field Worker",
-    "posted_date": "2026-12-05",
+    "posted_date": "2026-12-04",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -3240,7 +3211,7 @@
     "title": "Associate Principal Scientist, Process Development 80-100% (f/m/d)",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3302,7 +3273,7 @@
     "title": "Senior Scientist Quality Control, Environmental Monitoring (f/m/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3460,7 +3431,7 @@
     "title": "Data Scientist - Synthesis & Screening Automation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3507,7 +3478,7 @@
     "title": "Associate Principal Scientist (m/w/d) – Microbial Cell Banking",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-15",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3522,7 +3493,7 @@
     "title": "Senior Scientist – Analytical Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3545,5 +3516,73 @@
       "pharmacology"
     ],
     "deducted_keywords": []
+  },
+  "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000168171739": {
+    "description": "Introduction\nHelp protect the world's largest particle accelerator. You will develop, test and maintain the FPGA firmware for upgrades of the acquisition systems of LHC beam instrumentation, and play a key role in the design of the digital electronics behind them. A central system is the Beam Loss Monitoring (BLM) system: thousands of detectors across the CERN accelerator complex that detects dangerous beam losses in microseconds and triggers a beam dump, protecting the LHC's superconducting magnets from damage.\nYou will join a team of electronics and electrical engineers and physicists, and take systems from technical specification through design, installation and commissioning to operation. The work covers GHz-range front-end acquisition electronics and safety-critical FPGA firmware that processes the signals of the BLM detectors (ionisation chambers and semiconductor detectors). Your designs will run in machines that operate around the clock.\nThis role suits an experienced engineer who combines a solid theoretical grounding in digital electronics and signal processing with hands-on experience of building, testing and commissioning real systems, and who wants to see their work through from the lab to real-world operation.\n \nFunctions\nDesign FPGA-based digital acquisition electronics for beam instrumentation.\nDesign and test front-end digital acquisition systems that operate in the GHz range.\nDesign and verify safety-critical FPGA firmware, using structured verification methods.\nDevelop high-reliability, high-availability readout electronics for beam loss detectors, with technical responsibility for sub-systems.\nTake part in manufacturing, testing and installing large-scale electronic systems across the accelerator complex.\nSupport hardware commissioning, maintenance and operation of the beam loss systems with the CERN Operations Group.\nDocument designs and share knowledge with colleagues in engineering and physics.",
+    "external_url": "https://jobs.smartrecruiters.com/CERN/744000168171739-digital-electronics-engineer-sy-bi-bl-2026-249-ld-?oga=true",
+    "status": "matched"
+  },
+  "https://www.stettlerconsulting.ch/en/current-vacancies/conseiller-medical-en-urologie-a-definir/": {
+    "external_url": "https://www.stettlerconsulting.ch/en/current-vacancies/conseiller-medical-en-urologie-a-definir/",
+    "status": "matched",
+    "title": "Conseiller médical (f/h) en Urologie (% à définir)",
+    "company": "Stettler Consulting",
+    "location": "Tessin, Westschweiz & Zentralschweiz, Switzerland",
+    "posted_date": "",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Tessin, Westschweiz & Zentralschweiz, Switzerland"
+    ]
+  },
+  "/job/CH---Visp/Senior-QC-Scientist-80-100-_R79168-1": {
+    "description": "Der Arbeitsort dieser Stelle befindet sich in Visp, Schweiz. Anspruchsberechtigten Bewerbern und ihren Familien steht bei Bedarf Unterstützung beim Umzug zur Verfügung.\n\nZur Verstärkung unserer QC Nasschemie suchen wir eine engagierte und fachlich versierte Persönlichkeit als Senior QC Scientist. In dieser Rolle übernehmen Sie neben anspruchsvollen analytischen Tätigkeiten im Labor auch technische Verantwortung für definierte Methoden und Fachgebiete. Sie unterstützen den Laborleiter bei der Sicherstellung eines effizienten, GMP-konformen Laborbetriebs und fungieren als dessen Vertretung bei Abwesenheit\n\nWas auf Sie wartet:\n\nEine agile Karriere und eine dynamische Arbeitskultur.\n\nEin integratives und ethisches Arbeitsumfeld.\n\nVergütungsprogramme, die hohe Leistung anerkennen.\n\nEine Vielzahl von Vorteilen, abhängig von Funktion und Standort.\nDie vollständige Liste unserer globalen Vorteile finden Sie hier: https://www.lonza.com/careers/benefits.\n\nIhre Aufgaben:\n\nSelbstständige Durchführung komplexer analytischer Prüfungen und methodenbezogener Tätigkeiten im QC-Labor.\n\nÜbernahme der fachlichen Verantwortung für definierte Analysenmethoden, Geräte oder Fachgebiete.\n\nUnterstützung des Laborleiters bei der Organisation und Koordination der täglichen Laboraktivitäten.\n\nWahrnehmung der Stellvertreterfunktion des Laborleiters und Unterstützung bei operativen sowie technischen Fragestellungen.\n\nSicherstellung einer termingerechten, qualitativ hochwertigen und GMP-konformen Bereitstellung von Analysenergebnissen.\n\nUnterstützung bei der Bearbeitung von Abweichungen, OOS-/OOT-Ergebnissen, CAPAs und Change Controls.\n\nFachliche Begleitung von Methodenvalidierungen, Methodenverifizierungen und Methodentransfers.\n\nDurchführung von Fehleranalysen und Troubleshooting bei analytischen oder methodischen Herausforderungen.\n\nIdentifikation und Umsetzung von Verbesserungen im Bereich analytischer Methoden, Prozesse und Arbeitsabläufe.\n\nUnterstützung von Audits, Inspektionen sowie behördlichen Anfragen im Verantwortungsbereich.\n\nFörderung einer hohen Datenintegrität sowie der Einhaltung von GMP- und Qualitätsanforderungen.\n\nFachliche Unterstützung und Coaching von Mitarbeitenden bei methodenbezogenen Fragestellungen.\n\nWas wir suchen:\n\nAbgeschlossenes Studium der Chemie, Biochemie, Pharmazie, Life Sciences oder einer vergleichbaren naturwissenschaftlichen Fachrichtung.\n\nMehrjährige Berufserfahrung in einem GMP-regulierten QC-Labor.\n\nFundierte Kenntnisse analytischer Methoden und Laborprozesse.\n\nErfahrung in Methodenvalidierung, Methodentransfer und analytischem Troubleshooting.\n\nGute Kenntnisse von GMP-Anforderungen, Datenintegrität und Qualitätssystemen.\n\nErfahrung im Umgang mit Abweichungen, CAPAs und Change-Control-Prozessen.\n\nAusgeprägte analytische und konzeptionelle Fähigkeiten sowie eine strukturierte Arbeitsweise.\n\nHohe Eigenverantwortung, Teamfähigkeit und Kommunikationsstärke.\n\nSehr gute Deutsch- und Englischkenntnisse in Wort und Schrift.\n\nÜber Lonza:\n\nBei Lonza sind unsere Mitarbeiter unsere größte Stärke. An über 30 Standorten auf fünf Kontinenten arbeiten unsere global vernetzten Teams täglich zusammen, um die Medikamente von morgen herzustellen. Unsere Grundwerte: Zusammenarbeit, Verantwortlichkeit, Exzellenz, Leidenschaft und Integrität spiegeln wider, wer wir sind und wie wir zusammenarbeiten. Die Ideen jedes Einzelnen, ob groß oder klein, haben das Potenzial, Millionen von Leben zu verbessern, und genau daran möchten wir Sie teilhaben lassen.\n\nInnovation gedeiht, wenn Menschen unterschiedlichster Herkunft ihre einzigartigen Perspektiven einbringen. Bei Lonza schätzen wir Vielfalt und setzen uns für ein integratives Umfeld für alle Mitarbeiter ein. Wenn Sie bereit sind, die bahnbrechenden Ideen unserer Kunden in praktikable Therapien umzusetzen, freuen wir uns, Sie an Bord begrüßen zu dürfen.\n\nBereit die Zukunft der Life Sciences zu gestalten? Jetzt bewerben.",
+    "external_url": "https://lonza.wd3.myworkdayjobs.com/Lonza_Careers/job/CH---Visp/Senior-QC-Scientist-80-100-_R79168-1",
+    "status": "matched",
+    "title": "Senior QC Scientist 80-100%",
+    "company": "Lonza",
+    "location": "CH - Visp",
+    "posted_date": "2026-11-21",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:CH - Visp"
+    ]
+  },
+  "/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Associate-Director_R-296823": {
+    "description": "The Opportunity:\nThe Associate Director of Health Economics and Outcomes Research (HEOR) supports the development and leads the execution of HEOR strategies for CSL assets within a specific disease area or for a peri-launch asset.\n\nThe role plans, delivers and disseminates payer evidence to demonstrate product value, address evidence gaps, and support pricing, reimbursement and patient access across the product life cycle.\n\nThe position requires strong expertise in health economics, real-world evidence (RWE) and health technology assessment (HTA), together with a hands-on approach to study execution, economic modeling and HTA deliverables.\n\nThe Role:\nSupport the development of comprehensive HEOR strategies and lead defined workstreams that demonstrate the value of CSL products and enable timely and optimal access worldwide.\nPlan, manage, execute and disseminate global value evidence generation studies and tools, including RWE studies, patient preference and patient-reported outcomes research, systematic literature reviews, indirect treatment comparisons, global value dossiers, economic models and practical tools for payer engagement.\nPartner with Access Leads and Product Strategy Teams to identify payer evidence needs, contribute to evidence generation in pivotal trials, assess gaps and develop mitigation strategies for HTA requirements.\nContribute to the planning and execution of early scientific advice with key pricing and reimbursement and HTA agencies.\nProvide HEOR input into pivotal trial design, particularly payer-relevant PICO requirements covering population, intervention, comparator and outcomes, and support early mitigation planning.\nCollaborate with Medical Affairs, Epidemiology, Biostatistics and other relevant functions to develop and execute integrated evidence generation plans aligned with brand strategy.\nLead or coordinate assigned HEOR workstreams for EU Joint Clinical Assessment dossiers, Joint Scientific Consultations and payer consultations, ensuring high-quality deliverables and cross-functional alignment.\nSupport local HTA submissions through adaptation of global value dossiers, economic models and evidence tools, and respond to market-specific evidence needs.\nManage vendors, study budgets, timelines, quality and compliance for assigned HEOR initiatives, escalating risks and proposing solutions as needed.\nManage effective collaborations with internal stakeholders, external experts and research partners to strengthen HEOR strategy, methods and evidence quality.\nContribute to internal HEOR processes, procedures, capabilities and best-practice sharing, and educate stakeholders on evolving HTA and value evidence requirements.\nCommunicate study findings through appropriate scientific, payer and internal channels in compliance with applicable standards and processes.\n\nSkills and Experience:\nAdvanced degree in Health Economics, Public Health, Epidemiology, Pharmacy, Statistics or a related field is required; a doctoral degree is an advantage.\nTen or more years of relevant experience in HEOR, market access, outcomes research or a closely related field, with exposure to international healthcare systems and cross-functional evidence generation.\nStrong working knowledge of health economics, RWE, economic modeling, evidence synthesis, data analysis and interpretation, and HTA evidence requirements.\nDemonstrated ability to independently manage and deliver HEOR studies, models, value communication tools or HTA-related workstreams with high quality and on time.\nGood understanding of HTA and benefit assessment processes and dynamics in key international markets; experience supporting global or local HTA submissions is preferred.\nAbility to work effectively in cross-functional and matrix teams, influence without direct authority, and communicate complex evidence clearly to technical and non-technical stakeholders.\nStrong project management skills, including vendor oversight, budget and timeline management, risk identification and prioritization across multiple deliverables.\n\nAbout CSL Behring\nCSL Behring is a global biotherapeutics leader driven by our promise to save lives. Focused on serving patients’ needs by using the latest technologies, we discover, develop and deliver innovative therapies for people living with conditions in the immunology, hematology, cardiovascular and metabolic, respiratory, and transplant therapeutic areas. We use three strategic scientific platforms of plasma fractionation, recombinant protein technology, and cell and gene therapy to support continued innovation and continually refine ways in which products can address unmet medical needs and help patients lead full lives.\n\nCSL Behring operates one of the world’s largest plasma collection networks, CSL Plasma. Our parent company, CSL, headquartered in Melbourne, Australia, employs 32,000 people, and delivers its lifesaving therapies to people in more than 100 countries.\nTo learn more about CSL, CSL Behring, CSL Seqirus and CSL Vifor  visit https://www.csl.com/ and CSL Plasma at https://www.cslplasma.com/.\n \nOur Benefits\nFor more information on CSL benefits visit How CSL Supports Your Well-being | CSL.\n \nYou Belong at CSL\nAt CSL, Inclusion and Belonging is at the core of our mission and who we are. It fuels our innovation day in and day out. By celebrating our differences and creating a culture of curiosity and empathy, we are able to better understand and connect with our patients and donors, foster strong relationships with our stakeholders, and sustain a diverse workforce that will move our company and industry into the future.\n To learn more about inclusion and belonging visit https://www.csl.com/careers/inclusion-and-belonging\n \nEqual Opportunity Employer\nCSL is an Equal Opportunity Employer. If you are an individual with a disability and need a reasonable accommodation for any part of the application process, please visit https://www.csl.com/accessibility-statement.",
+    "external_url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Associate-Director_R-296823",
+    "status": "matched",
+    "title": "Associate Director of Health Economics and Outcomes Research (HEOR)",
+    "company": "CSL Behring / Vifor",
+    "location": "Americas, US-PA, King of Prussia, CSL Behring; EMEA, CH, Kanton Bern, Bern, CSL Behring",
+    "posted_date": "2026-12-10",
+    "department": "",
+    "score": 2,
+    "matched_keywords": [
+      "immunology",
+      "medical affairs"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/Switzerland---Plan-les-Ouates/Business-Development-Director_R00008636": {
+    "description": "Job summary\n\nIdentifies, evaluates, develops and closes new customers and expands business at existing customers.  Identifies and assists in progressing biopharmaceutical business opportunities including new scientific and strategic partnerships, collaborations, licensing opportunities, joint ventures and alliances.  Establishes and implements appropriate development strategies to support business objectives. Interacts with corporate contacts, facilitates communication, keeps tracks of milestones and identifies scope for enhancing these relationships. Work with and lead internal stakeholders including CDM, SMEs, management to ensure maximum success output on new business opportunities. Proactively delegate work and responsibilities to stakeholders, notably CDM and hold yourself accountable for success.\n\nJob Responsibilities\nAssist Vice President of Business Development with activities as directed.\nIdentify new potential clients, qualify new sales leads, develop new client relationships, solicit RFPs, and manage the proposal process; Manage existing client relationships within accounts designated by VP of BD.\nAssist VP of BD with key client accounts as needed.\nParticipate in trade shows and scientific meetings as directed including coordinating preparation for trade shows with KBI marketing, setup and teardown of booth, meeting with clients/prospects in the booth, and trade show follow-up\nVisit client sites to deliver KBI capabilities presentations, probe for opportunities, establish personal relationships, follow-up  on proposals, and otherwise advance the sales process toward closure.\nCoordinate client technical visits to KBI sites including developing agendas, coordinating with KBI scientific staff, and arranging hospitality.\nCoordinate CDA and MSA review with client and KBI legal.\nFacilitate client Quality Audits and Quality Agreements with KBI Quality. Negotiate and successfully close contracts for KBI services with Biopharmaceutical clients in the designated accounts/areas.\nMaintain and update CRM with opportunities status.\nMaintain industry awareness on all biopharmaceutical companies in the territory with respect to potential process development and manufacturing opportunities.\nCoordinate with management and other business development personnel to ensure that initiatives and decisions are consistent and complimentary.\nAble to react to change productively and handle other essential tasks as assigned.\n\nMinimum Requirements\nKnowledge, Skills, Abilities\nTechnical PhD or MSc degree (science preferred) with a minimum of 4 years’ experience in business development in a life science industry.\nTrack record of success in technical business development (contract services or capital equipment in a life sciences industry preferred).\nExperienced in business development fundamentals including prospecting for suitable clients, establishing relationships with new prospects, scheduling face-to-face meetings, delivering presentations, uncovering opportunities, soliciting RFP’s, delivering proposals, gaining solid feedback on proposals, understanding and addressing client objections, and closing contracts.\nExperience in working on complex life science projects involving multiple internal company personnel and client personnel with relatively long lead times (3-6+ months) is an asset\nExperience in dealing with corporate partners and in negotiating and completing agreements is required. \nExcellent communication and interpersonal skills required.  Must possess the ability to build positive internal and external working relationships in a team-based environment. Familiarity with biopharmaceutical manufacturing and regulatory requirements, and/or the ability to quickly learn and understand these processes and requirements is important.\nAbility to travel up to 50% to visit client sites, travel to KBI sites for client meetings, and travel to trade shows and scientific meetings.\n\n    \n\nKBI Biopharma, Inc. is an EEO/AA employer and actively seeks to diversify its work force. Therefore, all qualified applicants, regardless of race, color, national origin, religion, gender, gender identity, sexual orientation, age, disability or veteran status, are strongly encouraged to apply.\n\nI understand that neither the completion of this application nor any other part of my consideration for employment establishes any obligation for KBI Biopharma, Inc. to hire me. If I am hired, I understand that either KBI Biopharma, Inc. or I can terminate my employment at any time and for any reason, with or without cause and without prior notice. I understand that no representative of KBI Biopharma, Inc. has the authority to make any assurance to the contrary.\n\nI attest with my signature below that I have given to KBI Biopharma, Inc. true and complete information on this application. No requested information has been concealed. I authorize KBI Biopharma, Inc. to contact references provided for employment reference checks. If any information I have provided is untrue, or if I have concealed material information, I understand that this will constitute cause for the denial of employment or immediate dismissal.",
+    "external_url": "https://jsrglobal.wd1.myworkdayjobs.com/KBI_Biopharma/job/Switzerland---Plan-les-Ouates/Business-Development-Director_R00008636",
+    "status": "ignored",
+    "title": "Business Development Director",
+    "company": "KBI Biopharma",
+    "location": "Switzerland - Plan-les-Ouates",
+    "posted_date": "2026-11-21",
+    "department": "",
+    "score": 0,
+    "matched_keywords": [
+      "MSc",
+      "PhD"
+    ],
+    "deducted_keywords": [
+      "location:Switzerland - Plan-les-Ouates"
+    ]
   }
 }
