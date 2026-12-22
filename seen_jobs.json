@@ -9,7 +9,7 @@
     "keywords": "npp"
   },
   "_generic:Charles River Laboratories": {
-    "keywords": "regulatory"
+    "keywords": "biomarker,biomarqueur,regulatory"
   },
   "_generic:MoonLake Immunotherapeutics": {
     "keywords": "clinical development,medical affairs"
@@ -361,7 +361,7 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-14"
+    "cached_at": "2026-12-22"
   },
   "_facets:alirahealth:AliraHealth": {
     "facets": {},
@@ -898,7 +898,7 @@
     "deducted_keywords": []
   },
   "_generic:CK QLS": {
-    "keywords": "medical affairs,medical writer,regulatory,scientist"
+    "keywords": "scientist"
   },
   "_facets:edwards:EdwardsCareers": {
     "facets": {},
@@ -1596,21 +1596,6 @@
     "description": "Sous la supervision de la responsable du secteur, vous êtes la personne de référence des gestionnaires en matière d'admission, de facturation, de gestion des réclamations et de contentieux. Vous répondez à leurs questions sur les processus, les méthodes de travail et les outils informatiques, vous identifiez les difficultés récurrentes et vous les portez auprès de votre hiérarchie et des interlocuteurs concernés, internes comme externes.\nVous intervenez en appui sur les situations de recouvrement qui nécessitent une expertise métier, notamment lorsqu'elles concernent les prestations des assurances ou des demandes émanant des autorités, en fondant vos réponses sur les bases légales pertinentes, les conventions tarifaires et les directives institutionnelles. Vous systématisez le traitement des cas particuliers et complexes et vous en assurez le suivi, en veillant en particulier aux délais légaux, à l'interruption de la prescription et à l'exhaustivité des recherches.\nVous concevez et dispensez les formations internes destinées aux collaborateurs et collaboratrices du secteur, aux apprentis et aux stagiaires, vous élaborez les plans de formation en cohérence avec les objectifs fixés et vous animez les séances de partage d'informations métier consacrées aux évolutions légales et aux nouveautés applicatives. Vous rédigez et tenez à jour les modes opératoires, procédures et schémas de processus destinés à harmoniser les pratiques de l'équipe.\nVous êtes un interlocuteur ou une interlocutrice privilégiée des centres d'admission et de facturation ainsi que des partenaires externes du secteur, et vous contribuez activement aux projets d'évolution des outils applicatifs. Vous assurez enfin le suivi de la conformité comptable des comptes débiteurs, vous produisez les relevés sur demande motivée et vous mettez à jour les indicateurs de performance du secteur en proposant les ajustements de pratique qui en découlent.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000165924529-referent-ou-referente-metier-en-recouvrement-100-?oga=true",
     "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000165923855": {
-    "description": "Dans le cadre du développement et de la modernisation de nos infrastructures techniques, nous recherchons un ou une ingénieure Automatisme du Bâtiment (AdB) spécialiste HMI - SCADA pour prendre en charge les tâches liées au déploiement et à l'exploitation de nos systèmes de supervision.\nLes missions consisteront à assurer le suivi des projets liés à la supervision des équipements techniques des bâtiments, à être le correspondant de la Direction de la Transition Numérique et de l’Intelligence Augmentée (DTN-IA) pour les logiciels et le parc de machines virtuelles du secteur AdB, à coordonner les migrations de nos systèmes et leur maintien en conditions opérationnelles avec nos fournisseurs, à planifier, suivre et contrôler la mise en place des solutions techniques et la bonne exécution des projets d’imagerie de nos fournisseurs.\nGestion des systèmes d'automatisme du bâtiment\nVous assurez l'exploitation et l'évolution des systèmes de Gestion Technique du Bâtiment (GTB/GTC). Vous participez à l'intégration, à la configuration et à la mise en service des équipements techniques, tout en veillant à garantir la disponibilité et la performance des installations supervisées. Vous coordonnez les actions de maintenance corrective et évolutive avec les prestataires spécialisés et vous veillez à la conformité des installations ainsi qu'à la qualité des données transmises par les équipements.\nPilotage des projets de supervision et d'hypervision GTB\nVous assurez le suivi technique et fonctionnel des projets de supervision et d'hypervision GTB. Vous recueillez et formalisez les besoins des utilisateurs et utilisatrices et des différents métiers, puis coordonnez les intervenantes et intervenants internes et externes. Vous suivez les plannings, les livrables et les indicateurs de performance, participez aux tests d'intégration et aux mises en production et assurez la formation ainsi que le transfert de compétences auprès des équipes d'exploitation.\nInterface avec la Direction de la Transformation Numérique et de l’Intelligence Augmentée (DTN-IA)\nVous êtes le ou la correspondante de la DTN-IA pour les logiciels et le parc de machines virtuelles dédiés à l'automatisme du bâtiment. Vous assurez l'intégration des systèmes d'automatisme du bâtiment (AdB) dans l'architecture informatique des HUG. Vous rédigez et maintenez la documentation relative aux Plans de Continuité Informatique et aux Plans de Reprise Informatique (PCI/PRI) des logiciels de supervision. Vous participez également aux démarches liées à la cybersécurité, aux réseaux et à la gestion des accès, tout en contribuant à la définition des standards techniques et des bonnes pratiques. Enfin, vous assurez la programmation des dispositifs de transmission des alarmes techniques.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000165923855-ingenieur-ou-ingenieure-automatisme-du-batiment-adb-specialiste-hmi-scada-100-?oga=true",
-    "status": "ignored",
-    "title": "Ingénieur ou Ingénieure Automatisme du Bâtiment (AdB) / spécialiste HMI-SCADA - 100%",
-    "company": "HUG",
-    "location": "Rue Gabrielle-Perret-Gentil 4, Switzerland",
-    "posted_date": "2026-12-08",
-    "department": "Analyst",
-    "score": -2,
-    "matched_keywords": [],
-    "deducted_keywords": [
-      "location:Rue Gabrielle-Perret-Gentil 4, Switzerland"
-    ]
   },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166320039": {
     "description": "You will join the team that designs, installs, operates, and optimises high power radio-frequency systems across CERNs accelerator complex. Your focus will be to contribute to the R&D on high-efficiency RF power sources with the Future Circular Collider (FCC-ee) as the main application. Working across the whole simulation chain, from beam dynamics to the RF components, you will contribute to the design studies of novel tube concepts and of the high-power RF components around them.\nDoing so, you will be able to collaborate with other RF Engineers in your team as well as Engineers from other teams within CERN.\nYour responsibilities\nPerform electromagnetic and beam dynamics simulations of RF power sources (1D to 3D, including particle-in-cell) to optimise efficiency, gain and stability.\nModel RF structures and assess high-power limits such as multipacting, arcing and thermal load.\nCompare simulation results with measurements on test vehicles and prototypes.\nDevelop Python scripts to automate simulation workflows, parameter scans and post-processing.\nDocument and present the work in technical notes, collaboration meetings, workshops and conference papers.\nMore information here.\nYour profile\nHands-on experience with 3D electromagnetic simulation codes (CST Studio Suite, HFSS, KlyC or similar).\nBasic knowledge of Python programming for automation, data analysis and plotting.\nSkills\nExtensive knowledge in electromagnetism and microwave engineering.\nInitial knowledge of charged particle beam dynamics, ideally of electron beams.\nGood communication and documentation skills.\nAbility to work both independently and within a multidisciplinary team.\nSpoken and written English, with a commitment to learn French.\nEligibility criteria:\nYou are a national of a CERN Member or Associate Member State.\nYou have a professional background in Electronics Engineering, Applied Physics (or a related field) and have either:\na Master's degree with 2 to 6 years of post-graduation professional experience;\nor a PhD with no more than 3 years of post-graduation professional experience.\nYou have never had a CERN fellow or graduate contract before.",
@@ -2324,7 +2309,7 @@
     "title": "(Senior) Associate Scientist (2-Year Temporary Position, Basel)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2337,7 +2322,7 @@
     "title": "Strategy & Portfolio Analyst",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -2360,7 +2345,7 @@
     "title": "PAT Lab Scientist (Process Analytical Technology) – 2 year temporary position",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-07",
+    "posted_date": "2026-12-08",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2375,7 +2360,7 @@
     "title": "Oral Enabling Formulation Technologies Scientist",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2411,7 +2396,7 @@
     "title": "Data Scientist / Engineer - DNA-Encoded Library Technology (DELT)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2427,7 +2412,7 @@
     "title": "Scientist – Oligonucleotide Chemistry & Innovation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2440,7 +2425,7 @@
     "title": "AI Scientist – AI-Driven Target Identification",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -2459,7 +2444,7 @@
     "title": "Director, International Medical Affairs, Rheumatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2527,7 +2512,7 @@
     "title": "Executive Assistant, Regulatory Affairs",
     "company": "BeiGene",
     "location": "Basel",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2540,7 +2525,7 @@
     "title": "AI Strategy & Portfolio Lead",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-12-08",
+    "posted_date": "2026-12-09",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2553,7 +2538,7 @@
     "title": "Scientist - Analytical Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2567,7 +2552,7 @@
     "title": "(Senior) Scientist Automation Workflows, Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-26",
+    "posted_date": "2026-11-27",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2581,7 +2566,7 @@
     "title": "Associate Scientist, Tech Ops (Analytical Testing)",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Bern, Bern, CSL Behring",
-    "posted_date": "2026-12-21",
+    "posted_date": "2026-12-22",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2700,7 +2685,7 @@
     "title": "Strategy and Portfolio Leader - Early Development",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -2732,7 +2717,7 @@
     "title": "Patent Attorney II",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2745,7 +2730,7 @@
     "title": "Director, International Medical Affairs, Cell Therapy",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-12-03",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2845,7 +2830,7 @@
     "title": "Scientist Quality Control – Stability Studies 80%-100% (m/f/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-18",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -2877,7 +2862,7 @@
     "title": "Scientific Consultant",
     "company": "Danaher",
     "location": "Basel, Switzerland",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -2951,7 +2936,7 @@
     "title": "Accelerated Rotational/Trainee Program - Strategy Portfolio Career Kickstart (SPOCK)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-18",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2966,7 +2951,7 @@
     "title": "Process Development Scientist TIDES Downstream",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-14",
+    "posted_date": "2026-12-15",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3001,7 +2986,7 @@
     "title": "Senior Scientist – Neuroscience",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-18",
     "department": "",
     "score": 9,
     "matched_keywords": [
@@ -3024,7 +3009,7 @@
     "title": "Scientific AI Platform Lead, Data Science, Disease Area X",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -3043,7 +3028,7 @@
     "title": "Director, International Medical Affairs, Dermatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -3076,7 +3061,7 @@
     "title": "Translational Medicine Director/Associate*- Cardiovascular & Metabolic",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -3100,7 +3085,7 @@
     "title": "Medical Science Liaison Lung Cancer(m/f/d)",
     "company": "GSK",
     "location": "Switzerland - Field Worker",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -3180,7 +3165,7 @@
     "title": "Associate Principal Scientist, Process Development 80-100% (f/m/d)",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3196,7 +3181,7 @@
     "title": "Regulatory Affairs Consultant (German and French language skills)",
     "company": "Parexel",
     "location": "Switzerland-Remote",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -3242,7 +3227,7 @@
     "title": "Senior Scientist Quality Control, Environmental Monitoring (f/m/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3257,7 +3242,7 @@
     "title": "Data Scientist - Synthesis & Screening Automation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3273,7 +3258,7 @@
     "title": "Cardio-Renal Discovery & Scientific Strategy Area Leader",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 7,
     "matched_keywords": [
@@ -3304,7 +3289,7 @@
     "title": "Associate Principal Scientist (m/w/d) – Microbial Cell Banking",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3319,7 +3304,7 @@
     "title": "Senior Scientist – Analytical Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3334,7 +3319,7 @@
     "title": "Manager, Regional Regulatory Lead (EU)",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Zurich, Opfikon, CSL Vifor",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3369,7 +3354,7 @@
     "title": "Senior QC Scientist 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3400,7 +3385,7 @@
     "title": "Business Development Director",
     "company": "KBI Biopharma",
     "location": "Switzerland - Plan-les-Ouates",
-    "posted_date": "2026-11-21",
+    "posted_date": "2026-11-22",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -3449,7 +3434,7 @@
     "title": "Internship in Data Science",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-21",
+    "posted_date": "2026-12-22",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3480,7 +3465,7 @@
     "title": "Scientist, DNA-Encoded Library Chemistry",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-11-26",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3512,7 +3497,157 @@
     "title": "Senior Business Development Manager – Mass Spectrometry Enterprise Software",
     "company": "Danaher",
     "location": "Basel, Switzerland",
-    "posted_date": "2026-12-21",
+    "posted_date": "2026-12-22",
+    "department": "",
+    "score": 0,
+    "matched_keywords": [],
+    "deducted_keywords": []
+  },
+  "https://careers.ompharma.com/job/Meyrin-Medical-Affairs-Trainee-Geneva-Gene/1460744433/": {
+    "description": "OM Pharma is an international biopharmaceutical company specializing in the prevention of respiratory and urinary tract infections. As a committed local employer, we support and develop the talents of tomorrow through meaningful and hands-on internship opportunities.\n\n \n\nIn this context, we are offering a paid 6-month internship starting between February and April , based at our headquarters in Meyrin. Reporting to the Medical Affairs Lead, your mission is to contribute to the development of medical communication and educational, while supporting the review and management of relevant scientific literature.\n\nYour main responsibilities are as follows:\n\nSupport the development of medical presentations, scientific communication materials and training content\n\nContribute to medical-marketing projects and product-related communication activities\n\nProvide operational support in managing, reviewing and updating medical materials\n\nAssist with bibliographic research and the organization of scientific literature\n\nSupport the administration and maintenance of medical content management platforms, including Veeva Vault PromoMats\n\nContribute to the preparation and organization of medical events and meetings Work closely with Marketing, Legal, and Regulatory teams to ensure alignment and compliance\n\n \n\nTo succeed in this role, we are looking for a person with the following profile:\n\nCurrently enrolled in a Master’s degree in pharmacy, Life Sciences, Biology, Biomedical Sciences or a related scientific field. A tripartite internship agreement through your school is mandatory\n\nStrong interest in Medical Affairs, scientific communication and healthcare innovation\n\nGood command of Microsoft Office tools\n\nFluent in written and spoken English, with at least a basic level of French\n\nAbility to read, understand, and reference scientific articles accurately\n\n \n\nThis internship will give you the opportunity to:\n\nGain practical experience within an international Medical Affairs environment\n\nDevelop your understanding of scientific communication and the pharmaceutical industry\n\nCollaborate with experienced professionals and interact with a variety of internal stakeholders\n\nStrengthen your project coordination, communication and analytical skills\n\nContribute to meaningful projects that support healthcare professionals and patients\n\n \n\nYou are a proactive and curious individual with strong organizational skills and a scientific mindset. You are eager to learn, capable of managing multiple priorities, and comfortable working collaboratively in a cross-functional environment. Your attention to detail and ability to communicate clearly will enable you to contribute effectively to the team's activities.\n\nIf you are looking for an opportunity to gain valuable exposure to Medical Affairs and develop your skills within an international biopharmaceutical company, we would be delighted to hear from you.\n\nIMPORTANT: This internship opportunity is reserved for students whose academic curriculum requires the completion of a mandatory internship. Candidates must be able to provide a valid tripartite internship agreement, and the internship duration must comply with their educational institution's requirements.\n\n \n\n \nAbout Us\n\nOM Pharma is a global Geneva-based biopharmaceutical company. It is a leader in the prevention of recurrent respiratory and urinary tract infections and is also active in the treatment of vascular diseases.\n\nIt operates worldwide through a strong network of international partners and invests its profits in R&D to develop microbial derived immunotherapeutic products to treat acute and chronic immunological disorders resulting from inflammation and infections. \n\nThe company strives to improve the quality of life of patients around the world by providing access to better treatment of immunological imbalances.\n\nFor more information, visit the website: ompharma.com.",
+    "external_url": "https://careers.ompharma.com/job/Meyrin-Medical-Affairs-Trainee-Geneva-Gene/1460744433/",
+    "status": "ignored",
+    "title": "Medical Affairs Trainee - Geneva",
+    "company": "OM Pharma",
+    "location": "Meyrin, Geneva, CH",
+    "posted_date": "",
+    "department": "",
+    "score": 6,
+    "matched_keywords": [
+      "French",
+      "location:geneva",
+      "medical affairs"
+    ],
+    "deducted_keywords": []
+  },
+  "https://gloorlang.starhunter.software/Headhunter/project/job-ad/hash/6b096f9900c6f": {
+    "external_url": "https://gloorlang.starhunter.software/Headhunter/project/job-ad/hash/6b096f9900c6f",
+    "status": "matched",
+    "title": "Scientist MS&T – Pharma Sterile Manufacturing Drug Product",
+    "company": "Gloor & Lang",
+    "location": "Neuchatel - Lausanne Region, Switzerland",
+    "posted_date": "",
+    "department": "",
+    "score": 4,
+    "matched_keywords": [
+      "location:lausanne"
+    ],
+    "deducted_keywords": []
+  },
+  "https://jobdetails.nestle.com/job/Orbe-Sp%C3%A9cialiste-Automation/1466354333/": {
+    "description": "Lieu : Orbe, Suisse\nModèle de travail : Sur site / Temps plein\nType de contrat / durée : CDI\nDate d’entrée : dès le 1er mars 2027\n\n \n\nRésumé du poste\n\nEn tant que Spécialiste Automation chez Nestlé Orbe, ta mission est de piloter des projets d’automation, de l’analyse fonctionnelle jusqu’à la mise en service et à l’atteinte des performances , et de garantir la fiabilité des installations. Tu évolueras dans un environnement dynamique qui favorise l’initiative, au sein d’un site industriel en plein développement, en collaborant avec des équipes multidisciplinaires. Ce rôle clé te permettra de développer ton expertise et de créer un impact pour la fabrique Nescafé.\n\n \n\nTon impact en tant que Spécialiste Automation \n\nDévelopper les programmes d’automates dans le cadre de nouveaux projets et réaliser la mise en service des nouvelles installations automatisées.\n\nProposer et gérer des projets d’amélioration (programmation des automates et réalisation des HMI) ainsi que de gestion de l’obsolescence.\n\nParticiper à des activités d’optimisation au sein d’équipes multidisciplinaires et intervenir sur les dépannages complexes.\n\nTenir à jour la documentation technique et garantir le respect des standards MES-E&A.\n\nFournir un support opérationnel aux départements Production, Engineering et Qualité, et assurer le service de piquet automation.\n\nPartager les bonnes pratiques, participer à la formation de l’équipe technique et contribuer à la digitalisation de la fabrique, en menant tes missions en toute autonomie.\n\n \n\nCe qui fera ta réussite dans le rôle\n\nÊtre titulaire d’un diplôme d’ingénieur·e HES en automation ou de technicien·ne ES en automation (ou jugé équivalent) et justifier d'au minimum 5 à 7 ans d'expérience dans un environnement industriel de process (agroalimentaire, pharmaceutique, pétrole et gaz)\n\nMaîtriser les automates Allen-Bradley / Rockwell et les systèmes de supervision Wonderware (InTouch, ArchestrA). \n\nMaîtriser le contrôle de procédé : régulation et réglage de boucles PID, gestion des séquences et des phases, et connaissance de la norme ISA-88 (S88) pour la structuration des recettes et des modes de fonctionnement.\n\nMaîtriser le cycle de vie d'un projet d'automation selon les bonnes pratiques GAMP: de l'URS et de la FDS aux essais FAT/SAT, jusqu'à la validation et au transfert à l'exploitation.\n\nComprendre les réseaux industriels (adressage IP, sous-réseaux, VLAN, EtherNet/IP) et diagnostiquer les problèmes de communication entre automates, supervision et MES.\n\nLire aisément les schémas électriques pour la mise en service et le dépannage.\n\nContribuer au service de piquet dans une rotation d’équipe.\n\nFaire preuve d’autonomie, de précision, de rigueur et d’esprit d’analyse pour maintenir un haut niveau d’exigence en sécurité, qualité et technique, en coordination avec les autres services. \n\nCommuniquer en français et en anglais ; des connaissances en allemand sont un atout. \n\nFaire preuve de courage, de collaboration, de réactivité et de curiosité, avec une approche proactive du suivi des indicateurs et de l’atteinte des objectifs. \n\n \n\nChez NCH, nous plaçons les personnes au cœur de tout ce que nous faisons.\n\nNous offrons un ensemble d’avantages compétitif et complet, conçu pour soutenir ta croissance et ton bien-être au travail comme dans ta vie personnelle :\n\n5 semaines de vacances\n\nParticipation aux frais de santé et programme d’aide aux employés pour toi et ta famille\n\nForte contribution de l’employeur à ton plan de prévoyance\n\nCongé parental généreux et solutions complètes de soutien à la famille\n\nOpportunités d’apprentissage et de développement pour faire grandir tes compétences\n\nRemises attractives pour les employés sur des produits et services du quotidien\n\n \n\nCe à quoi t’attendre dans notre processus de recrutement\n\nNous nous engageons à offrir une expérience de recrutement inclusive et respectueuse, et nous sommes disponibles pour mettre en place des aménagements raisonnables si nécessaire. Nos lieux de travail sont entièrement accessibles et soutenus par une forte culture sécurité, avec des installations modernes et des procédures visant à garantir un environnement sûr pour toutes et tous.\n\nLe processus de recrutement comprend généralement un premier échange avec la recruteuse, un entretien avec le responsable MES Electricité&Automation incluant une étude de cas, avant une éventuelle offre. Nous examinons les candidatures au fur et à mesure et nous clôturons le poste dès qu’une liste solide de candidat·e·s pertinent·e·s est identifiée ; nous t’encourageons donc à postuler dès que possible. Toutes les informations sont traitées de manière confidentielle.\n\n \n\nPrêt·e à contribuer à la performance de notre fabrique ? Postule maintenant.",
+    "external_url": "https://jobdetails.nestle.com/job/Orbe-Sp%C3%A9cialiste-Automation/1466354333/",
+    "status": "matched",
+    "title": "Spécialiste Automation",
+    "company": "Nestlé",
+    "location": "Orbe, CH",
+    "posted_date": "",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Orbe, CH"
+    ]
+  },
+  "https://jobdetails.nestle.com/job/Henniez-Automaticien_ne-&-Sp%C3%A9cialiste-Digital/1383951133/": {
+    "description": "Division « Eau » du groupe Nestlé, Nestlé Waters (Suisse) SA est le leader suisse du marché des eaux minérales avec des marques telles que Henniez, S.Pellegrino, Vittel, Contrex, Perrier et Acqua Panna, ainsi que d’autres grandes marques de boissons sans alcool.\n\n \n\nRésumé de la position\n\nLieu de travail: Henniez\n\nType de contrat: Contrat à durée indéterminée\n\nTaux de travail: 80%-100%\n\n \n\nEn tant qu'Automaticien(ne) & Spécialiste Digital, vous jouerez un rôle clé dans le bon fonctionnement de nos installations de production et dans la digitalisation de l’usine. Véritable référent technique, vous assurerez la fiabilité des systèmes d’automation, participerez aux dépannages et contribuerez au développement des outils digitaux qui soutiennent nos opérations au quotidien.\n\n \n\n \n\nUn jour dans la vie d’un(e) Automaticien(ne) & Spécialiste Digital\n\nAssurer le bon fonctionnement et la fiabilité des systèmes d’automation de l’usine.\n\nDiagnostiquer les pannes et participer activement aux interventions sur le terrain.\n\nAméliorer les programmes, équipements et systèmes afin d’optimiser la performance des lignes de production.\n\nDévelopper la maintenance préventive et contribuer à l’amélioration continue des équipements.\n\nParticiper à l’installation, au démarrage et à la mise en service de nouveaux équipements.\n\nAssurer le support et le développement des outils digitaux de l’usine (MES, SAP, Power BI, Power Apps, POKA, etc.).\n\nGarantir la fiabilité des échanges de données entre les équipements de production, les systèmes de supervision et les applications digitales.\n\nAssurer le rôle d’administrateur FAS (Factory Automation System) du site.\n\nMaintenir à jour la documentation technique, les standards et les équipements critiques.\n\n \n\nCe qui fera votre réussite\n\nCFC d’Automaticien(n), Électronicien(n) ou formation jugée équivalente avec expérience dans un environnement industriel\n\nConnaissances des automates Siemens et des réseaux industriels.\n\nIntérêt marqué pour les nouvelles technologies, l’automation et la digitalisation industrielle.\n\nBonne maîtrise des outils informatiques ; une expérience avec SAP, MES, Power BI, Power Apps ou POKA constitue un atout.\n\nEsprit d’analyse, autonomie et orientation solutions.\n\nGoût pour le travail de terrain et la résolution de problèmes techniques.\n\nExcellentes capacités de collaboration et de communication.\n\nFrançais courant ; anglais technique un atout.",
+    "external_url": "https://jobdetails.nestle.com/job/Henniez-Automaticien_ne-&-Sp%C3%A9cialiste-Digital/1383951133/",
+    "status": "matched",
+    "title": "Automaticien.ne & Spécialiste Digital",
+    "company": "Nestlé",
+    "location": "Henniez, CH",
+    "posted_date": "",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Henniez, CH"
+    ]
+  },
+  "https://jobdetails.nestle.com/job/Vevey-Operations-Strategy-Consultant/1467898533/": {
+    "description": "Location: Vevey, Switzerland\nWork model: Full-time 100%\nContract type / duration: Permanent\nTravel rate: Up to 20%\n\nDeadline for applications: 29th January 2027\nAssessment Center dates: Week of 8th March 2027\nStart date: ASAP\n\nBe a force for good and inspire high-performing Operations teams\n\nAs part of Nestlé's Global Operations Strategy team, you will help shape the future of our global operations. Operations Strategy is at the center of Nestlé's transformation agenda, serving as the strategic engine for major supply network, capital allocation and operations transformation decisions across the globe. Working across categories, regions and functions, you will support key decisions that drive growth, competitiveness and long-term value creation, while working on high-impact topics, partnering with senior leaders and building a unique combination of consulting, operations and finance expertise that can support future leadership opportunities.\n\nOperations Strategy combines the rigor of strategy consulting, the business acumen of finance and the practical understanding of operations to help shape Nestlé's future network, capabilities and investments at a global scale.\n\n \n\nHow you’ll make an impact as an Operations Strategy Consultant\n\nShaping strategic decisions on supply networks, manufacturing footprint, sourcing and capital investments.\n\nLeading project workstreams and developing fact-based recommendations for global, regional and market operations strategy projects.\n\nApplying analytics across operations, finance and business data to evaluate strategic trade-offs and identify value creation opportunities.\n\nChallenging assumptions, synthesizing complex information and translating insights into clear recommendations for senior stakeholders.\n\nPreparing decision-ready materials for executive governance and investment forums.\n\nCollaborating closely with teams across functions, businesses and regions to strengthen alignment and strategic impact.\n\nWhat will make you successful\n\nBringing experience in strategy consulting, operations or finance, preferably within FMCG; MBA is a plus.\n\nDemonstrating strong analytical, financial modelling and problem-solving skills, with the ability to simplify complexity and challenge assumptions.\n\nDelivering results in a project-driven environment with multiple stakeholders.\n\nCommunicating and presenting with confidence, including influencing senior audiences.\n\nCommunicating fluently in English; additional languages are an advantage.\n\nDemonstrating courage, collaboration, speed and continuous learning.\n\n \n\nAt #OneOperations, we place people at the core of everything we do\n\nOur benefits are designed to support your growth and wellbeing, so you can thrive at work and in life:\n\nFlexible working options, including hybrid work possibilities (for office-based roles)\n\nPaid holidays beyond legal requirements\n\nLearning and development opportunities to grow your career\n\nPerformance based bonus\n\nHealthcare contribution and access to the Employee Assistance Program\n\nStrong employer contribution to your pension plan\n\nGenerous parental leave and comprehensive family support solutions\n\nAttractive employee discounts across various products and services\n\n \n\nWhat to expect from our hiring process\n\nWe are committed to an inclusive and respectful hiring experience and are happy to provide reasonable accommodations if needed. Our workplaces are fully accessible and supported by a strong safety culture, with modern installations and procedures to ensure a safe environment for everyone.\n\nThe hiring process typically includes a video interview with Talent Acquisition, an interview with the hiring team, Assessment Center, final discussion and offer. We review applications as they are received and encourage you to apply by the set application deadline. All information is treated confidentially.\n\nStay vigilant: Nestlé will only contact candidates via official company email addresses and will never ask for payments or sensitive personal information at any stage of the hiring process.\n\nReady to Be a Force for Good?\n\nApply now and inspire high-performing Operations teams.",
+    "external_url": "https://jobdetails.nestle.com/job/Vevey-Operations-Strategy-Consultant/1467898533/",
+    "status": "matched",
+    "title": "Operations Strategy Consultant",
+    "company": "Nestlé",
+    "location": "Vevey, CH",
+    "posted_date": "",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Vevey, CH"
+    ]
+  },
+  "https://jobdetails.nestle.com/job/Lausanne-Group-Leader-Bioinformatics-&-Data-Analytics/1451672233/": {
+    "description": "Location: Lausanne, Switzerland\nWork model: Office-based / Full time\nContract type / duration: Permanent\n\n \nShape the future through scientific breakthroughs and innovation\n\nAs Group Leader Bioinformatics & Data Analytics at the Nestlé Institute of Food Safety and Analytical Sciences at Nestlé Research, your mission is to lead the development and application of advanced data analysis methods that accelerate innovation in food safety, quality and life sciences. You’ll make a difference by collaborating closely with teams across the institute, Nestlé Research, Quality Management in R&D and Operations, IT, external innovation partners and industry networks. In particular, this is your opportunity to turn ideas into sustainable and innovative digital analytics solutions for people, pets, and the planet.\n\nHow you’ll make an impact as a Group Leader Bioinformatics & Data Analytics\n\nLeading a multidisciplinary team within the Nestlé Institute of Food Safety and Analytical Sciences across bioinformatics, omics data analysis, statistics, data science and data pipelining to deliver high-impact scientific outcomes and innovative digital solutions.\n\nDriving advanced data analysis methods and digital solutions that strengthen Nestlé Research leadership in food safety, quality and life sciences innovation.\n\nContributing to shaping the institute’s research strategy and digital transformation roadmap in line with scientific advances and business priorities.\n\nPrioritizing expertise and resources to accelerate key research projects and to provide critical scientific support to markets and operations.\n\nBuilding partnerships and strategic collaborations that connect the institute with other Nestlé teams, innovation partners, standards organizations and industry networks to expand scientific impact and accelerate innovation.\n\nDeveloping a high-performing, inclusive team through coaching, feedback, capability building and thoughtful succession planning.\n\nWhat will make you successful\n\nBringing recognized scientific expertise and leadership in data analytics, bioinformatics or a related field.\n\nBringing strong data literacy, data product/value thinking and understanding of digital transformation challenges and opportunities, ideally in food safety or quality.\n\nUsing clear communication, sound judgment, pragmatism and effective prioritization to align resources, budgets and scientific work with strategic goals.\n\nHaving a strong collaborative mindset and the ability to energize and engage across disciplines and functions to achieve common goals, through superior influencing skills, passion for innovation and creating a climate of trust and accountability.\n\nCommunicating fluently in English.\n\nBringing fresh strategic thinking, bold questions, respect, and a positive well-being-oriented mindset, to create shared value.\n\nWhat to expect from our hiring process\n\nWe are committed to an inclusive and respectful hiring experience and are happy to provide reasonable accommodation if needed. Our workplaces are fully accessible and supported by a strong safety culture, with modern installations and procedures to ensure a safe environment for everyone.\n\nThe hiring process typically includes an interview with Talent Acquisition, an interview with the hiring team, and a final discussion and offer. Depending on the role, a video assessment may be included. We review applications as they are received and close the role once a strong list of relevant candidates is identified, so we encourage you to apply early. All information is treated confidentially.\n\nStay vigilant: Nestlé will only contact candidates via official company email addresses and will never ask for payments or sensitive personal information at any stage of the hiring process.\n\nReady to #BreakthroughTogether?\n\nApply now and shape the future through scientific breakthroughs and innovation.",
+    "external_url": "https://jobdetails.nestle.com/job/Lausanne-Group-Leader-Bioinformatics-&-Data-Analytics/1451672233/",
+    "status": "matched",
+    "title": "Group Leader Bioinformatics & Data Analytics",
+    "company": "Nestlé",
+    "location": "Lausanne, CH",
+    "posted_date": "",
+    "department": "",
+    "score": 5,
+    "matched_keywords": [
+      "bioinformatics",
+      "location:lausanne"
+    ],
+    "deducted_keywords": []
+  },
+  "https://jobdetails.nestle.com/job/Romont-Sp%C3%A9cialiste-SHE/1461130833/": {
+    "description": "Lieu : Romont, Switzerland\n\nEntité : Centre de Production Nespresso\nTaux : Temps plein 100%\n\nType de contrat : Contrat indéterminé\n\n \n\n \n\nAu poste de Spécialiste SHE, vous serez responsable d’encourager et de conseiller les collaborateurs sur la sécurité et la santé au travail. Vous jouerez un rôle clé dans la préparation et l’exécution des activités en assurant le support aux responsables.\n\n \n\nComment aurez-vous un impact en tant que Spécialiste SHE\n\n \n\nDévelopper et implémenter des concepts sécurité et santé pour les laboratoires, le Headquarter et le centre de production\n\nCollaborer activement à la gestion et au suivi des projets\n\nContribuer à garantir la sécurité des machines et des installations\n\nFormer et coacher les collaborateurs et les externes sur les compétences SHE\n\nSoutenir la remontée des incidents et conditions dangereuses et en assurer leur analyse et leur traitement\n\nRéaliser des dialogues de bienveillance, des coachings SHE et des audits\n\nOrganiser et animer des campagnes SHE.\n\n \n\nCe qui fera votre réussite\n\n \n\nFormation de « Chargé/e de sécurité ou Brevet fédéral de spécialiste STPS » ou formation équivalente reconnue\n\nExpérience dans la sécurité et la santé au travail, idéalement en industrie, un atout\n\nExpérience dans la sécurité en entreprise et sur les projets, un atout\n\nFormation dans le domaine de la sureté (connaissances CCTV, gestion de crise), un atout\n\nCapacités de leadership et d’analyse\n\nPédagogie et aisance dans la communication (écrite et orale)\n\nLangues : français, anglais, un atout\n\nConnaissance dans le domaine de la prévention incendie, un atout.\n\n \n\nAvantages\n\n \n\n5 semaines de vacances\n\nPossibilité de formation et de développement internes\n\nCaisse de pension avec excellentes contributions de l’employeur\n\nParticipation financière à l’assurance maladie\n\nPolitique parentalité avantageuse\n\nRestaurant d’entreprise sur place avec menus à prix subventionnés\n\nParking gratuit et bornes de recharge pour voitures électriques\n\nNombreux avantages auprès du Club Nespresso",
+    "external_url": "https://jobdetails.nestle.com/job/Romont-Sp%C3%A9cialiste-SHE/1461130833/",
+    "status": "matched",
+    "title": "Spécialiste SHE",
+    "company": "Nestlé",
+    "location": "Romont, CH",
+    "posted_date": "",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Romont, CH"
+    ]
+  },
+  "https://jobdetails.nestle.com/job/Vevey-Regulatory-and-Scientific-Affairs-Senior-Manager/1466249233/": {
+    "description": "Location: Vevey, Switzerland \nWork model: Onsite / Full time \nContract type / duration: Permanent \n\n \n\nBe a force for good and accelerate change that improves lives and the planet \n\n \n\nAs a Regulatory and Scientific Affairs (RSA) Senior Manager with Nestlé Corporate R&D function, your mission as a functional leader is to shape the strategic direction and drive functional excellence across the global RSA organization, integrating science, regulation and business needs while turning regulatory uncertainty into business opportunities and safeguarding consumers’ trust in our brands. You will mobilize our global network, shape the external regulatory environment, accelerate digital transformation, and develop the next generation of RSA leaders. You’ll make a difference by collaborating closely with leaders in research and development, marketing, quality and nutrition, as well as food industry associations. This is your opportunity to take ownership, grow your expertise, and deliver meaningful results that make a difference at scale. \n\n \n\nHow you’ll make an impact as a Regulatory and Scientific Affairs Senior Manager \n\n \n\nTurning strategy into execution by translating global priorities into aligned action across corporate, regional, business and research teams, and ensuring clear escalation and confident decisions on significant regulatory matters. \n\nAnticipating emerging regulatory risks and opportunities and leading a coordinated global response that connects regulation to business priorities and innovation. \n\nShaping the external environment by securing science-based positions, building trusted relationships with authorities and industry associations, and leading high-priority advocacy. \n\nDriving digital and artificial intelligence transformation by co-leading the digital agenda and setting the roadmap for scalable tools that reduce manual workload, with expert validation. \n\nRepresenting the Global Head of Regulatory and Scientific Affairs with credibility, judgement and composure in critical forums when necessary. \n\nGrowing future leaders by coaching senior regulatory managers, creating development opportunities, and building succession for strategically important positions. \n\n \n\nWhat will make you successful \n\n \n\nBringing a strong track record in regulatory and scientific leadership, with deep knowledge of global food regulation and accountability for decisions across multiple markets. \n\nApplying an enterprise perspective and sound judgement to balance risk, science, consumer interests and commercial priorities, including in crisis situations. \n\nLeading through influence by aligning critical stakeholders and global networks turning disagreement into constructive alignment. \n\nShaping the regulatory landscape with credibility among authorities and industry associations, backed by science-based positions. \n\nLeading major functional, organizational or digital transformation from strategy to adoption, with the judgement and courage to defend scientific positions with key leaders. \n\nCommunicating strategically and fluently in English, engaging and inspiring people at all levels of the organization. \n\nDemonstrating courage, collaboration, speed and continuous learning, while translating ideas into measurable impact and creating shared value. \n\n \n\nAt Nestlé, we care about our people \n\n \n\nOur benefits are designed to support your growth and wellbeing, so you can thrive at work and in life: \n\n \n\nFlexible working options, including hybrid work possibilities \n\nPaid holidays beyond legal requirements \n\nLearning and development opportunities to grow your career \n\nPerformance based bonus \n\nHealthcare contribution and access to the Employee Assistance Program \n\nStrong employer contribution to your pension plan \n\nGenerous parental leave and comprehensive family support solutions \n\nAttractive employee discounts across various products and services \n\n \n\nWhat to expect from our hiring process \n\n \n\nWe are committed to an inclusive and respectful hiring experience and are happy to provide reasonable accommodations if needed. Our workplaces are fully accessible and supported by a strong safety culture, with modern installations and procedures to ensure a safe environment for everyone. \n\n \n\nThe hiring process typically includes an interview with Talent Acquisition, an interview with the hiring team, and a final discussion and offer. We review applications as they are received and close the role once a strong list of relevant candidates is identified, so we encourage you to apply early. All information is treated confidentially. \n\n \n\nStay vigilant: Nestlé will only contact candidates via official company email addresses and will never ask for payments or sensitive personal information at any stage of the hiring process. \n\n \n\nReady to Be a Force for Good? \n\n \n\nApply now and accelerate change that improves lives and the planet. \n\n \n\n#nestlecareerswitzerland",
+    "external_url": "https://jobdetails.nestle.com/job/Vevey-Regulatory-and-Scientific-Affairs-Senior-Manager/1466249233/",
+    "status": "matched",
+    "title": "Regulatory and Scientific Affairs Senior Manager",
+    "company": "Nestlé",
+    "location": "Vevey, CH",
+    "posted_date": "",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Vevey, CH"
+    ]
+  },
+  "/job/Germany-Frankfurt/Senior-Principal-Medical-Writer_JR165860": {
+    "description": "Senior Principal Medical Writer\nAt ICON Strategic Solutions, you will work in a sponsor-dedicated model, supported by ICON’s global expertise.\n\nAs the world’s largest FSP organisation, with over 90 sponsor partnerships, we offer stability, career development and a collaborative environment where your work contributes to the development of treatments that benefit patients worldwide.\n\nThe Senior Principal Medical Writer provides strategic and operational consultation pertaining to the efficient delivery of regulatory documentation relating to the execution of global regulatory submission plans for all assigned clinical programs in the portfolio:\nMay work as an expert individual contributor or Medical Writing product team lead to manage the end-to-end activity, resource and time planning for development programs and submissions.\nBuilds and leads high performing teams of Medical Writers and acts as the global representative of Medical Writing in internal and external interactions, for example with health authorities and industry associations.\nIs accountable for the alignment, consistency and quality of all clinical / regulatory documents along the entire clinical development program value chain.\nThe role requires deep expertise in regulatory requirements, therapeutic areas, and the drug development process, as well as exemplary leadership, project management, diplomacy and problem-solving skills to drive complex projects to completion.\n\nWe hire at Senior, Principal and Senior Principal Medical Writer level\n\nLead medical writing activities for global regulatory submissions, ensuring high-quality, compliant documentation.\nDevelop and review key regulatory documents, including INDs, marketing applications, and regulatory responses.\nLead medical writing strategy, including document planning, timelines, and resource allocation.\nEnsure regulatory documents comply with international regulatory guidelines, sponsor requirements, and internal standards.\nProvide expert input into clinical study designs, analysis plans, and regulatory submission strategies.\nCollaborate with cross-functional global teams to support regulatory submissions and clinical development programs.\nAct as lead writer for critical regulatory documents and provide scientific review and substantive editing.\n\nYour Profile:\nBachelor’s degree in science, health profession required\nMW experience: Substantial experience in leading the development of regulatory clinical content for numerous global regulatory submissions across multiple therapeutic areas and all major regulatory regions.\nAt least 5 years of experience writing for pharma or biotechnology preferred . 3+ years of electronic documents and submissions required.\nExperience with writing key documents included in major international regulatory submissions required like Clinical study reports, IBs, Protocols \nExperience managing writing activities for a major  international regulatory submission preferred.\n#LI-Remote\n#LI-NR1\n\nEmployment with ICON is contingent upon having the legal right to work in the country where the role is based.\n\nRewards & Benefits\nICON offers a competitive and comprehensive total rewards package designed to support your health, wellbeing, and career development.\n\nBenefits may include:\nCompetitive base salary and performance related incentives\nHealth and wellbeing programmes including medical, dental, and vision coverage where applicable\nRetirement and pension plans\nLife assurance and disability coverage\nEmployee assistance programmes and wellbeing resources\nLearning and development opportunities through structured training and career pathways\n\nBenefits may vary depending on role and location.\n\nVisit our careers site to read more about the benefits ICON offers.\n\nInclusion and Accessibility\nICON is an equal opportunity employer. We are committed to building an inclusive and accessible workplace where everyone feels valued and supported.\n\nIf you require reasonable accommodations during the recruitment process, please let us know or submit a request here.\n\nAre you a current ICON Employee? Please click here to apply",
+    "external_url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Germany-Frankfurt/Senior-Principal-Medical-Writer_JR165860",
+    "status": "matched",
+    "title": "Senior Principal Medical Writer",
+    "company": "ICON plc",
+    "location": "Germany, Frankfurt; Switzerland, Basel; Spain, Barcelona; Denmark, Copenhagen; UK, Reading; Netherlands, Amsterdam; Portugal, Lisbon; Greece, Athens; France, Lyon; Belgium, Mechelen; Sweden, Lund",
+    "posted_date": "2026-12-10",
+    "department": "",
+    "score": 1,
+    "matched_keywords": [
+      "drug development"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/US-Blue-Bell-ICON/Principal-Medical-Writer_JR165984": {
+    "description": "Principal Medical Writer\nAt ICON Strategic Solutions, you will work in a sponsor-dedicated model, supported by ICON’s global expertise.\n\nAs the world’s largest FSP organisation, with over 90 sponsor partnerships, we offer stability, career development and a collaborative environment where your work contributes to the development of treatments that benefit patients worldwide.\n\nAs a Principal Medical Writer at ICON, you will be responsible for leading the development of high-quality regulatory and clinical documents that effectively communicate scientific and medical information.\n \nWhat You Will Do:\nYou will oversee medical writing workstreams, ensuring deliverables meet quality and timeline expectations.\n \nKey responsibilities include:\nPlan, draft and revise scientific, clinical or regulatory documents using source evidence.\nInterpret clinical, statistical and scientific information accurately.\nCoordinate author, reviewer and stakeholder input through document development.\nMaintain consistency, traceability and document quality across revisions.\nApply relevant style, regulatory and quality standards.\nProvide technical guidance, peer review or mentoring on complex work within the discipline.\n \nRequired qualifications and experience\nScientific, clinical, pharmacy or related degree, or equivalent relevant scientific writing expertise.\nSignificant experience in medical writing, particularly in regulatory submissions and clinical documentation.\nUnderstanding of regulatory requirements and industry standards for clinical writing.\nExperience producing scientific, clinical or regulatory content.\nExperience interpreting clinical, statistical and scientific information accurately.\nExperience coordinating author, reviewer and stakeholder input through document development.\nExperience maintaining consistency, traceability and documenting quality across revisions.\nExperience reviewing colleagues’ work and providing technical guidance on medical and scientific writing.\n \nPreferred qualifications and experience\nAdvanced scientific degree.\nProfessional medical writing experience in a CRO, pharmaceutical or biotech environment.\nExperience with regulatory submission documents or publication standards.\n\nEmployment with ICON is contingent upon having the legal right to work in the country where the role is based.\n\nRewards & Benefits\nICON offers a competitive and comprehensive total rewards package designed to support your health, wellbeing, and career development.\n\nBenefits may include:\nCompetitive base salary and performance related incentives\nHealth and wellbeing programmes including medical, dental, and vision coverage where applicable\nRetirement and pension plans\nLife assurance and disability coverage\nEmployee assistance programmes and wellbeing resources\nLearning and development opportunities through structured training and career pathways\n\nBenefits may vary depending on role and location.\n\nVisit our careers site to read more about the benefits ICON offers.\n\nInclusion and Accessibility\nICON is an equal opportunity employer. We are committed to building an inclusive and accessible workplace where everyone feels valued and supported.\n\nIf you require reasonable accommodations during the recruitment process, please let us know or submit a request here.\n\nAre you a current ICON Employee? Please click here to apply",
+    "external_url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/US-Blue-Bell-ICON/Principal-Medical-Writer_JR165984",
+    "status": "matched",
+    "title": "Principal Medical Writer",
+    "company": "ICON plc",
+    "location": "US, Blue Bell (ICON); Spain, Madrid; Switzerland, Basel; UK, Reading; Canada, Montreal",
+    "posted_date": "2026-12-08",
     "department": "",
     "score": 0,
     "matched_keywords": [],
