@@ -375,7 +375,7 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-16"
+    "cached_at": "2026-12-24"
   },
   "_generic:Release Therapeutics": {
     "keywords": "npp"
@@ -810,7 +810,8 @@
     "https://jobs.ashbyhq.com/adaptyv/181fc5b0-b891-4342-9ac5-d87e2e315122": "ignored",
     "https://careers.ompharma.com/job/Meyrin-Medical-Affairs-Trainee-Geneva-Gene/1460744433/": "ignored",
     "https://jobs.smartrecruiters.com/HUG/744000165923855-ingenieur-ou-ingenieure-automatisme-du-batiment-adb-specialiste-hmi-scada-100-?oga=true": "ignored",
-    "https://jobs.smartrecruiters.com/HUG/744000165924629-specialiste-rh-en-gestion-des-litiges-80-a-100-?oga=true": "ignored"
+    "https://jobs.smartrecruiters.com/HUG/744000165924629-specialiste-rh-en-gestion-des-litiges-80-a-100-?oga=true": "ignored",
+    "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/jobs": "ignored"
   },
   "_generic:Hurdle Bio": {
     "keywords": "bioinformatics,biomarker,health economics,heor,investigator,medical affairs,regulatory,translational medicine"
@@ -1429,19 +1430,9 @@
     "external_url": "https://jobs.smartrecruiters.com/CERN/744000164754239-pension-fund-assistant-pf-op-bs-2026-230-ld-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164984574": {
-    "description": "En tant que stagiaire au sein de la Direction des Ressources Humaines, vous rejoignez une équipe dynamique et polyvalente, au service des collaborateurs et collaboratrices et des managers. Vous êtes impliquée ou impliqué dans des missions variées, contribuant au bon fonctionnement du service et à l’amélioration continue des processus RH.\nVous participez à la construction et à l’analyse de reportings RH.\nVous consolidez et appuyez les tests réalisés sur les outils de gestion des temps et de paie.\nVous participez à la mise à jour des procédures internes et contribuez à l’élaboration des supports de formation.\nVous assurez la préparation et la surveillance du fichier de suivi des soldes des collaborateurs et collaboratrices à destination des RRH. Vous assurez le suivi régulier des soldes.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164984574-stage-au-sein-de-la-direction-des-ressources-humaines-100-?oga=true",
-    "status": "matched"
-  },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164980254": {
     "description": "En tant que cheffe ou chef de clinique, avec ou sans titre de spécialité, vous assurez le suivi psychiatrique des patients/détenus et des patientes/détenues au sein du service (milieu fermé ou ouvert).\nVous intervenez dans un cadre clinique exigeant, au croisement des enjeux de soins, de justice et de sécurité, en lien étroit avec des équipes pluridisciplinaires expérimentées.\nVotre approche s’inscrit dans un abord thérapeutique individualisé visant la stabilisation des troubles mentaux, la rééducation des symptômes et la prévention de la récidive. Vous contribuez à une prise en charge globale, respectueuse de la dignité des personnes et des principes éthiques propres à la psychiatrie en contexte de contrainte. A ce titre, vous travaillez de manière coordonnée avec des personnes professionnelles aux compétences complémentaires, telles qu’infirmiers et infirmières, psychologues, psychiatres, ergothérapeutes, psychomotriciens et psychomotriciennes.\nParallèlement à votre activité, vous avez l'opportunité de finaliser, si cela n'est pas encore le cas, votre formation post-graduée de qualité intégrée contribuant à l'obtention du titre de spécialiste en psychiatrie et psychothérapie.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000164980254-chef-ou-cheffe-de-clinique-avec-ou-sans-titre-de-specialite-80-a-100-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164811899": {
-    "description": "La mission principale consistera à assurer au sein de l’équipe mobile l’accompagnement psychologique (travail d’évaluation et conduction de psychothérapies individuelles) de patientes et patients âgés présentant une pathologie psychiatrique (par ex : dépression, trouble bipolaire, etc.) associés ou non à des troubles neurocognitifs.\nLe propre de l’équipe mobile est de mener ce travail d’accompagnement directement sur le lieu de vie du patient ou patiente (domicile, EMS, …). Ce travail est réalisé en collaboration avec une équipe de soin pluridisciplinaire (médecins, infirmiers et infirmières, assistant ou assistante sociale et une ou un ergothérapeute). Elle travaille en étroite collaboration avec la ou le médecin traitant et les prestataires de soins à domicile.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000164811899-psychologue-100-?oga=true",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000164783734": {
@@ -1545,11 +1536,6 @@
   "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000165952410": {
     "description": "Le service de radiologie est à la recherche du futur médecin adjoint ou de la future médecin adjointe du médecin-chef de service qui aura la responsabilité de l’unité de radiologie ORL et maxillo-faciale.\nVous coordonnez et développez l’ensemble des activités cliniques de l’unité de radiologie ORL et maxillo-faciale. Vous êtes en charge de la stratégie des investigations radiologiques à mener en étroite collaboration avec les médecins requérants et requérantes.\nDans le cadre de vos activités cliniques, vous menez la conduite des examens radiologiques ainsi que leurs interprétations, vous réalisez des gestes interventionnels minimalement invasifs et vous êtes en charge du contrôle de la qualité des examens sur les plans techniques et médicaux. Vous participez aux activités de garde et de piquet.\nVous participez activement à l’enseignement pré-gradué et post-gradué en assurant le développement des connaissances cliniques et en supervisant les stagiaires en médecine, les internes et chefs et cheffes de clinique. Vous développez l’apprentissage de la radiologie en milieu clinique et vous menez des colloques théoriques ainsi que des séminaires pratiques sur vos domaines de spécialisation. Grâce à vos qualités de transmission et d’enseignement vous participez à l’attraction de la relève académique dans votre domaine de spécialité.\nUne partie de vos activités sera dédiée à la recherche pour laquelle vous développez des projets novateurs. Ces projets de recherche peuvent être initiés dans le cadre de collaborations lémaniques, nationales ou internationales avec des financements par des fonds privés.\nDans vos fonctions, vous participez activement à la gestion administrative et managériale de l’unité. Vous organisez les différents colloques pluridisciplinaires dans le domaine de l'imagerie ORL, maxillo-faciale, base du crâne, dermatologique et endocrinologique et vous facilitez les interactions afin de garantir des prestations de qualité et un esprit d’équipe.\nVous appliquez au sein de votre unité les directives communes à l'ensemble des unités du service de radiologie, en collaboration avec le médecin-chef de service.\nDans l’ensemble de vos activités, vous garantissez une étroite collaboration transdépartementale, notamment avec le service d’ORL et chirurgie cervico-faciale, le service de chirurgie maxillo-faciale, l’unité d’endocrinologie du service d’endocrinologie, diabétologie et métabolisme ainsi qu’avec les médecins des unités du service de radiologie. Grâce à des échanges réguliers avec l’ensemble des équipes vous assurez une prise en charge optimale de la patientèle ainsi qu’un haut niveau de qualité médicale. De plus, vous contribuez à l’élaboration des projets dans le domaine de la radiologie ORL, maxillo-faciale et endocrinologique avec le Service de radiologie, les autres services du Département diagnostique et les autres départements des HUG.\nNous vous proposons de rejoindre un service de radiologie de pointe, qui supervise des situations cliniques complexes et offre des prestations médicales de qualité grâce à une équipe interdisciplinaire de plus de 200 professionnels et professionnelles de la santé (personnel médical, soignant, technicien et techniciennes en radiologie, …). Vous serez également amené.e à participer à de nombreux projets de recherches et congrès nationaux et internationaux. En contact permanent avec les médecins en formation, vous développerez vos connaissances et compétences personnelles grâce à la transmission.",
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000165952410-medecin-adjoint-ou-adjointe-responsable-de-l-unite-de-radiologie-orl-et-maxillo-faciale-100-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000165924529": {
-    "description": "Sous la supervision de la responsable du secteur, vous êtes la personne de référence des gestionnaires en matière d'admission, de facturation, de gestion des réclamations et de contentieux. Vous répondez à leurs questions sur les processus, les méthodes de travail et les outils informatiques, vous identifiez les difficultés récurrentes et vous les portez auprès de votre hiérarchie et des interlocuteurs concernés, internes comme externes.\nVous intervenez en appui sur les situations de recouvrement qui nécessitent une expertise métier, notamment lorsqu'elles concernent les prestations des assurances ou des demandes émanant des autorités, en fondant vos réponses sur les bases légales pertinentes, les conventions tarifaires et les directives institutionnelles. Vous systématisez le traitement des cas particuliers et complexes et vous en assurez le suivi, en veillant en particulier aux délais légaux, à l'interruption de la prescription et à l'exhaustivité des recherches.\nVous concevez et dispensez les formations internes destinées aux collaborateurs et collaboratrices du secteur, aux apprentis et aux stagiaires, vous élaborez les plans de formation en cohérence avec les objectifs fixés et vous animez les séances de partage d'informations métier consacrées aux évolutions légales et aux nouveautés applicatives. Vous rédigez et tenez à jour les modes opératoires, procédures et schémas de processus destinés à harmoniser les pratiques de l'équipe.\nVous êtes un interlocuteur ou une interlocutrice privilégiée des centres d'admission et de facturation ainsi que des partenaires externes du secteur, et vous contribuez activement aux projets d'évolution des outils applicatifs. Vous assurez enfin le suivi de la conformité comptable des comptes débiteurs, vous produisez les relevés sur demande motivée et vous mettez à jour les indicateurs de performance du secteur en proposant les ajustements de pratique qui en découlent.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000165924529-referent-ou-referente-metier-en-recouvrement-100-?oga=true",
     "status": "matched"
   },
   "https://api.smartrecruiters.com/v1/companies/CERN/postings/744000166320039": {
@@ -1912,16 +1898,6 @@
     "external_url": "https://jobs.smartrecruiters.com/HUG/744000167614950-secretaire-medical-ou-medicale-au-centre-de-transfusion-sanguine-70-a-100-?oga=true",
     "status": "matched"
   },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000167612217": {
-    "description": "Force de proposition, vous avez envie de contribuer aux projets d'une grande institution telle que les HUG et vous vous reconnaissez dans nos valeurs institutionnelles ?\nEn tant que physiothérapeute, vous élaborez, proposez, appliquez et évaluez les résultats des traitements de physiothérapie conformément au diagnostic et à la prescription médicale pour les patientes et les patients qui vous sont confiés. A ce titre, vous participez aux colloques, aux discussions des situations de patients et patientes et aux séances de coordination interprofessionnelles.\nVous documentez quotidiennement les dossiers des patients et patientes (traitements effectués et informations cliniques) et saisissez les prestations fournies en vous montrant synthétique dans vos transmissions d’information.\nGrâce à votre esprit collectif, vous savez évoluer au sein d’une équipe pluridisciplinaire composée de physiothérapeutes, ergothérapeutes, infirmières, infirmiers et personnel soignant, médecins, et vous apportez la garantie de prestations efficientes. Dans ce contexte, vous êtes capable de travailler en autonomie en vous appuyant sur votre sens de l'organisation et votre esprit d'initiative.\nVous avez un excellent sens de la communication et vous faites preuve d’empathie ainsi que de tact avec les équipes en interne et les patientes et patients.\nVotre fonction vous amène à participer aux projets pluridisciplinaires de votre département et collaborez à la formation des étudiantes et professionnels et professionnelles de santé.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000167612217-physiotherapeute-en-readaptation-et-geriatrie-80-a-100-?oga=true",
-    "status": "matched"
-  },
-  "https://api.smartrecruiters.com/v1/companies/HUG/postings/744000167613701": {
-    "description": "Force de proposition, vous avez envie de contribuer aux projets d'une grande institution telle que les HUG et vous vous reconnaissez dans nos valeurs institutionnelles ?\nEn tant que physiothérapeute, vous élaborez, proposez, appliquez et évaluez les résultats des traitements de physiothérapie conformément au diagnostic et à la prescription médicale pour les patientes et les patients qui vous sont confiés. A ce titre, vous participez aux colloques, aux discussions des situations de patients et patientes et aux séances de coordination interprofessionnelles.\nVous documentez quotidiennement les dossiers des patients et patientes (traitements effectués et informations cliniques) et saisissez les prestations fournies en vous montrant synthétique dans vos transmissions d’information.\nGrâce à votre esprit collectif, vous savez évoluer au sein d’une équipe pluridisciplinaire composée de physiothérapeutes, ergothérapeutes, infirmières, infirmiers et personnel soignant, médecins, et vous apportez la garantie de prestations efficientes. Dans ce contexte, vous êtes capable de travailler en autonomie en vous appuyant sur votre sens de l'organisation et votre esprit d'initiative.\nVous avez un excellent sens de la communication et vous faites preuve d’empathie ainsi que de tact avec les équipes en interne et les patientes et patients.\nVotre fonction vous amène à participer aux projets pluridisciplinaires de votre département et collaborez à la formation des étudiantes et professionnels et professionnelles de santé.",
-    "external_url": "https://jobs.smartrecruiters.com/HUG/744000167613701-physiotherapeute-en-readaptation-et-geriatrie-80-?oga=true",
-    "status": "matched"
-  },
   "https://jobs.ashbyhq.com/adaptyv/075d1d84-810f-4143-8743-8ee0f2679a06": {
     "description": "Adaptyv is building an automated lab that lets AI agents run biology experiments. \n\nWe're entering the era of agentic science where AI models can now design novel proteins, propose hypotheses, and iterate on experimental results. But they can't run the experiments themselves - that's still a manual, months-long process. We're building the infrastructure that gives AI agents access to the physical world.\n\nWe are one of the fastest growing biotech companies, trusted by leading biopharmas, frontier AI labs, and the techbio companies pushing the field forward. This is a rare chance to help advance some of the most important work happening in biotech today.\n\nOur automated lab is powered by a deep software + hardware stack: lab instruments worth millions of USD reverse-engineered into API-controllable hardware, dozens of devices orchestrated through complex workflows, full observability on everything that happens in the lab, processing pipelines for messy physical-world data, and AI systems that troubleshoot production results and accelerate assay development.\n\nWe’re growing rapidly and are hiring for talented people to scale and support the massive demand for AI-driven wet lab experimentation.\n\n\nABOUT THE ROLE\n\nThis is not a lab technician position. This is a senior scientist who owns assay quality, data QC and controls, and production troubleshooting across the entire experimental pipeline.\n\nThe production team runs 150+ experiments per month across expression, BLI, SPR, thermostability, and enzyme activity. When something goes wrong (failed expression, anomalous binding data, instrument artifacts), this person diagnoses the root cause and fixes it. As the assay and instrumentation portfolio expands, this person translates new R&D methods into production-ready protocols, builds robust methods that junior technicians can execute reliably, and designs comprehensive controls that enable automated QC and data processing.\n\nThis is a player-coach position. You will still run experiments personally, especially as you integrate into the lab, but you will also elevate the whole team's capabilities.\n\n\nWHAT YOU'LL DO\n\n - Troubleshoot production failures across the full pipeline. A batch of proteins isn't expressing: is it the construct design, the expression system, or the media? BLI sensorgrams look noisy: is it the sensor tips, the sample prep, or an instrument issue? You figure it out, fix it, and make the cause easier to identify next time.\n\n - Develop and document SOPs for new assays as the portfolio expands. Take methods from the R&D team and make them production-ready: robust, reproducible, and executable by junior technicians without hand-holding.\n\n - Mentor a growing production team. Set quality standards, review data, train new hires, and build a culture where people flag problems early instead of hiding them.\n\n - Work at the intersection of biology, automation, and QC. Collaborate with researchers, laboratory technicians, and automation engineers on protocol optimization for work cells, and with software on LabOS protocol integration.\n\n - Own the relationship between assay science and throughput. The easy version of every assay doesn't scale, and the scalable version often sacrifices quality. You find the right tradeoff.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Deep hands-on expertise in protein production: expression (E. coli, mammalian, cell-free), purification (IMAC, SEC), and biophysical characterization (BLI and SPR at minimum). This isn't negotiable. You need to have done this work yourself, at volume.\n\n - PhD in protein biochemistry, biophysics, or a relevant field, plus 3–5 years in a production or development role at a CRO, foundry, or high-throughput lab. Academic postdocs count if the work was high-throughput and production-oriented.\n\n - Experience with high-throughput workflows. You're comfortable with 96-well plates and liquid handlers, not just single-column purifications. You've optimized protocols for scale, not just for one perfect result.\n\n - Mentorship mindset. You've managed or trained junior scientists before. You enjoy teaching and get satisfaction from watching your team grow.\n\n - Troubleshooting instinct. When data looks wrong, your first impulse is to understand why, not to rerun the experiment and hope it works.\n\n - Quality-obsessed but pragmatic. You care deeply about data quality, but you also understand that production has deadlines and sometimes \"good enough\" is the right call.\n\n - Bridge between R&D and production. You can speak both languages: the exploratory mindset of research and the reproducibility demands of production.\n\n\nDETAILS\n\n - Location: Lausanne, Switzerland (on-site)\n\n - Type: Full time\n\n - Start date: ASAP\n\n\n\nApplication deadline\n\nWe are reviewing applicants on a rolling basis.",
     "external_url": "https://jobs.ashbyhq.com/adaptyv/075d1d84-810f-4143-8743-8ee0f2679a06",
@@ -2232,7 +2208,7 @@
     "title": "Strategy & Portfolio Analyst",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -2255,7 +2231,7 @@
     "title": "PAT Lab Scientist (Process Analytical Technology) – 2 year temporary position",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-07",
+    "posted_date": "2026-12-08",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2270,7 +2246,7 @@
     "title": "Oral Enabling Formulation Technologies Scientist",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2306,7 +2282,7 @@
     "title": "Data Scientist / Engineer - DNA-Encoded Library Technology (DELT)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2323,7 +2299,7 @@
     "title": "AI Scientist – AI-Driven Target Identification",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -2342,7 +2318,7 @@
     "title": "Director, International Medical Affairs, Rheumatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2397,7 +2373,7 @@
     "title": "AI Strategy & Portfolio Lead",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-12-08",
+    "posted_date": "2026-12-09",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2410,7 +2386,7 @@
     "title": "Scientist - Analytical Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2424,7 +2400,7 @@
     "title": "(Senior) Scientist Automation Workflows, Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-26",
+    "posted_date": "2026-11-27",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2514,7 +2490,7 @@
     "title": "Strategy and Portfolio Leader - Early Development",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -2546,7 +2522,7 @@
     "title": "Patent Attorney II",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2559,7 +2535,7 @@
     "title": "Director, International Medical Affairs, Cell Therapy",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-02",
+    "posted_date": "2026-12-03",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2634,7 +2610,7 @@
     "title": "Scientist Quality Control – Stability Studies 80%-100% (m/f/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-18",
     "department": "",
     "score": -1,
     "matched_keywords": [
@@ -2721,7 +2697,7 @@
     "title": "Accelerated Rotational/Trainee Program - Strategy Portfolio Career Kickstart (SPOCK)",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-18",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -2736,7 +2712,7 @@
     "title": "Process Development Scientist TIDES Downstream",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-14",
+    "posted_date": "2026-12-15",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -2754,7 +2730,7 @@
     "title": "Senior Scientist – Neuroscience",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-17",
+    "posted_date": "2026-12-18",
     "department": "",
     "score": 9,
     "matched_keywords": [
@@ -2777,7 +2753,7 @@
     "title": "Scientific AI Platform Lead, Data Science, Disease Area X",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 5,
     "matched_keywords": [
@@ -2796,7 +2772,7 @@
     "title": "Director, International Medical Affairs, Dermatology",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-12-01",
+    "posted_date": "2026-12-02",
     "department": "",
     "score": 4,
     "matched_keywords": [
@@ -2829,7 +2805,7 @@
     "title": "Translational Medicine Director/Associate*- Cardiovascular & Metabolic",
     "company": "Novartis",
     "location": "Basel (City)",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -2853,7 +2829,7 @@
     "title": "Medical Science Liaison Lung Cancer(m/f/d)",
     "company": "GSK",
     "location": "Switzerland - Field Worker",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "department": "",
     "score": 3,
     "matched_keywords": [
@@ -2933,7 +2909,7 @@
     "title": "Associate Principal Scientist, Process Development 80-100% (f/m/d)",
     "company": "Lonza",
     "location": "CH - Basel",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -2949,7 +2925,7 @@
     "title": "Regulatory Affairs Consultant (German and French language skills)",
     "company": "Parexel",
     "location": "Switzerland-Remote",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 6,
     "matched_keywords": [
@@ -2971,7 +2947,7 @@
     "title": "Senior Scientist Quality Control, Environmental Monitoring (f/m/d)",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -2986,7 +2962,7 @@
     "title": "Data Scientist - Synthesis & Screening Automation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3002,7 +2978,7 @@
     "title": "Cardio-Renal Discovery & Scientific Strategy Area Leader",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 7,
     "matched_keywords": [
@@ -3033,7 +3009,7 @@
     "title": "Associate Principal Scientist (m/w/d) – Microbial Cell Banking",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3048,7 +3024,7 @@
     "title": "Senior Scientist – Analytical Development Bioconjugates 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-12-16",
+    "posted_date": "2026-12-17",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3063,7 +3039,7 @@
     "title": "Manager, Regional Regulatory Lead (EU)",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Zurich, Opfikon, CSL Vifor",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3098,7 +3074,7 @@
     "title": "Senior QC Scientist 80-100%",
     "company": "Lonza",
     "location": "CH - Visp",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": -2,
     "matched_keywords": [],
@@ -3129,7 +3105,7 @@
     "title": "Business Development Director",
     "company": "KBI Biopharma",
     "location": "Switzerland - Plan-les-Ouates",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -3173,7 +3149,7 @@
     "title": "Internship in Data Science",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-21",
+    "posted_date": "2026-12-22",
     "department": "",
     "score": 0,
     "matched_keywords": [],
@@ -3204,7 +3180,7 @@
     "title": "Scientist, DNA-Encoded Library Chemistry",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-25",
+    "posted_date": "2026-11-26",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3244,20 +3220,6 @@
       "French",
       "location:geneva",
       "medical affairs"
-    ],
-    "deducted_keywords": []
-  },
-  "https://gloorlang.starhunter.software/Headhunter/project/job-ad/hash/6b096f9900c6f": {
-    "external_url": "https://gloorlang.starhunter.software/Headhunter/project/job-ad/hash/6b096f9900c6f",
-    "status": "matched",
-    "title": "Scientist MS&T – Pharma Sterile Manufacturing Drug Product",
-    "company": "Gloor & Lang",
-    "location": "Neuchatel - Lausanne Region, Switzerland",
-    "posted_date": "",
-    "department": "",
-    "score": 4,
-    "matched_keywords": [
-      "location:lausanne"
     ],
     "deducted_keywords": []
   },
@@ -3503,7 +3465,7 @@
     "title": "Executive Assistant, Regulatory Affairs",
     "company": "BeiGene",
     "location": "Basel",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -3640,7 +3602,7 @@
     "title": "Lab Head - Principal Scientist, Analytical Development & Quality Control",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-18",
+    "posted_date": "2026-12-19",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3656,7 +3618,7 @@
     "title": "Strategy & Portfolio Manager",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-16",
     "department": "",
     "score": 0,
     "matched_keywords": [
@@ -3674,7 +3636,7 @@
     "title": "Scientist – Oligonucleotide Chemistry & Innovation",
     "company": "Roche",
     "location": "Basel",
-    "posted_date": "2026-11-23",
+    "posted_date": "2026-11-24",
     "department": "",
     "score": 2,
     "matched_keywords": [
@@ -3690,7 +3652,7 @@
     "title": "Associate Scientist, Tech Ops (Analytical Testing)",
     "company": "CSL Behring / Vifor",
     "location": "EMEA, CH, Kanton Bern, Bern, CSL Behring",
-    "posted_date": "2026-12-21",
+    "posted_date": "2026-12-22",
     "department": "",
     "score": 1,
     "matched_keywords": [
@@ -3775,7 +3737,7 @@
     "title": "Senior Business Development Manager – Mass Spectrometry Enterprise Software",
     "company": "Danaher",
     "location": "Basel, Switzerland",
-    "posted_date": "2026-12-21",
+    "posted_date": "2026-12-22",
     "department": "",
     "score": 0,
     "matched_keywords": [],
