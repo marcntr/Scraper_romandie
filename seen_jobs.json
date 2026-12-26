@@ -118,21 +118,21 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:pfizer:PfizerCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:gsk:GSKCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:astrazeneca:Careers": {
     "facets": {},
@@ -146,21 +146,21 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:gilead:gileadcareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:modernatx:M_tx": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:takeda:External": {
     "facets": {},
@@ -176,14 +176,14 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:msd:SearchJobs": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:vrtx:Vertex_Careers": {
     "facets": {},
@@ -209,7 +209,7 @@
       "St. Gallen",
       "Romont"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:alcon:careers_alcon": {
     "facets": {},
@@ -218,7 +218,7 @@
       "Hünenberg",
       "Zurich"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:galderma:External": {
     "facets": {},
@@ -234,7 +234,7 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:icon:broadbean_external": {
     "facets": {},
@@ -248,7 +248,7 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:syneoshealth:Syneos_Health_External_Site": {
     "facets": {},
@@ -262,28 +262,28 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:thermofisher:ThermoFisherCareers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:danaher:DanaherJobs": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:illumina:illumina-careers": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:qiagen:QIAGEN": {
     "facets": {},
@@ -297,14 +297,14 @@
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_facets:jsrglobal:KBI_Biopharma": {
     "facets": {},
     "search_texts": [
       "Switzerland"
     ],
-    "cached_at": "2026-12-18"
+    "cached_at": "2026-12-26"
   },
   "_generic:Tigen Pharma": {
     "keywords": "npp"
@@ -811,7 +811,8 @@
     "https://careers.ompharma.com/job/Meyrin-Medical-Affairs-Trainee-Geneva-Gene/1460744433/": "ignored",
     "https://jobs.smartrecruiters.com/HUG/744000165923855-ingenieur-ou-ingenieure-automatisme-du-batiment-adb-specialiste-hmi-scada-100-?oga=true": "ignored",
     "https://jobs.smartrecruiters.com/HUG/744000165924629-specialiste-rh-en-gestion-des-litiges-80-a-100-?oga=true": "ignored",
-    "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/jobs": "ignored"
+    "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/jobs": "ignored",
+    "https://csl.wd1.myworkdayjobs.com/CSL_External/job/EMEA-CH-Kanton-Bern-Bern-CSL-Behring/Associate-Scientist--Tech-Ops--Analytical-Testing-_R-298102": "ignored"
   },
   "_generic:Hurdle Bio": {
     "keywords": "bioinformatics,biomarker,health economics,heor,investigator,medical affairs,regulatory,translational medicine"
@@ -3328,5 +3329,194 @@
       "drug development"
     ],
     "deducted_keywords": []
+  },
+  "/job/Princeton---NJ---US/Director--Medical-Evidence-Generation-Lead-Cell-Therapy--AutoImmune-Diseases_R1608762": {
+    "description": "At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the lives of patients, and the careers of those who do it.\n\nThe Director, Medical Evidence Generation (MEG) Lead, MEG Cell Therapy (CT) at Bristol Myers Squibb supports evidence generation for the Cell Therapy portfolio, including Clinical Research Collaborations (CRCs), Medical Affairs Sponsored Studies (MAST), and Investigator-Sponsored Research Studies (ISRs), ensuring alignment with internal strategies to accelerate pipeline development. Key responsibilities include fostering relationships with thought leaders, managing the lifecycle of CRCs and ISRs, and addressing evidence gaps by partnering with academic and professional networks. This role will report to the Senior Director, Team Lead, MEG Cell Therapy - AutoImmune Diseases.\n\nThis role will report to the Senior Director, Team Lead, MEG Cell Therapy - AutoImmune Diseases. Responsibilities will include, but are not limited to, the following:\n\nFacilitate collaborative exchange between BMS and thought leaders in community practice and academia, including scientific dialogue and representing BMS as a trusted, inclusive, and innovative industry collaborator and partner of choice\nBe accountable for delivering CRCs, ISRs, and/or MASTs from concept ideation to governance approval and throughout the study lifecycle, including protocol development, data review and internal/external presentation\nAct as point of contact for CRCs, ISRs, and/or MASTs within relevant teams to drive clinical trial conduct\nDesign and drive strategies to accelerate the development of BMS’s evidence generation pipeline leveraging external research platforms, technologies, and insights\nAlign with and advise senior functional and therapeutic area leaders on new external opportunities that will inform strategy and influence decisions in the creation/refinement of integrated evidence generation plans\nPersonally lead a limited number of high-visibility projects leveraging relevant disease subject matter expertise\nContribute to the evolution of MEG Cell Therapy strategy and value proposition\n\nQualifications & Experience\n\nAdvanced scientific degree (MD, PhD, PharmD or the equivalent) required with extensive, relevant scientific, and/or clinical experience.\nAt least 7 years of experience in pharmaceutical Clinical Development, Medical Affairs or relevant Clinical Development experience; previous clinical trial management and customer-facing role experience highly desirable.\nDemonstrated ability to strategically analyze data generation opportunities with minimal supervision\nDemonstrated ability to develop and sustain high-performing relationships with external thought leaders and internal matrix stakeholders across the cell therapy organization\nAdeptness at building credibility with external investigators and collaborative partners competently balancing business and scientific acumen complemented by strong leadership behaviors, authenticity, agility, and an enterprise mindset\nUnderstanding of global healthcare systems and academic settings with a demonstrated ability to lead in ambiguous and changing healthcare/business environments\nExceptional communication and interpersonal skills to influence decision-making at all levels of the organization\nIn depth knowledge of overall project planning and project management of clinical trials\nProven ability to partner effectively with colleagues across multiple functions and at all levels of the enterprise\nExceptional interpersonal and communication skills appropriately flexing based on audience; expertly leverages effective communication and negotiation skills to influence decisions\nExperience in Hematology and/or Autoimmune Diseases preferred\nExpected travel is 30% - globally\n \n#LI-HYBRID\n\nWe hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway.\n\nCompensation Overview:Madison - Giralda - NJ - US: $207,490 - $251,433&#xa;Princeton - NJ - US: $207,490 - $251,433 &#xa;\n\nThe starting pay range(s) listed above is for full-time employees (FTE). You may also be eligible for additional discretionary incentive cash and stock opportunities. We determine starting pay thoughtfully – carefully considering the nature of the role, required skills, work location, schedule and the knowledge and experience you bring. Final compensation is guided by pay equity principles and applicable employment laws. Compensation programs are reviewed on an ongoing basis and may be adjusted over time to reflect evolving market factors, and individual, team or Company performance.\n\nBenefits:\n\nSubject to the terms and conditions of the applicable plans then in effect, you may be eligible to participate in our comprehensive benefit plans – including wellbeing support, retirement and financial protection benefits, and insurance offerings (medical, dental, vision, life and disability).\n\nU.S.-based exempt employees are eligible for Flexible Time Off (FTO), which provides paid time off without a set accrual limit, subject to manager approval, along with 11 paid company holidays each year.\n\nNon-exempt employees, RayzeBio employees, and employees located in Puerto Rico receive 160 hours of paid vacation annually for new hires (subject to manager approval), 11 paid company holidays, and 3 optional holidays.\n\nDepending on eligibility, employees may also have access to additional time-off benefits, including paid sick leave, up to two paid volunteer days per year, summer hours flexibility, and leaves of absence for medical, personal, parental, caregiver, bereavement, or military needs. Eligible employees also enjoy an annual Global Shutdown between Christmas Day and New Year's Day.\n\nU.S.-based job seekers can explore full benefit offerings at https://careers.bms.com/benefits\n\nHow We Work\nWhere you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at https://careers.bms.com/ways-of-working.\n\nSupporting People with Disabilities\nBMS is dedicated to ensuring that people with disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in any part of the recruitment process, direct your inquiries to adastaffingsupport@bms.com. Visit careers.bms.com/eeo-accessibility to access our complete Equal Employment Opportunity statement.\n\nCandidate Rights\nBMS will consider qualified applicants with arrest and conviction records, pursuant to applicable laws in your area.\n\nFor roles based in Los Angeles County only:  If you live in or expect to work from Los Angeles County if hired for this position, please visit this page for important additional information: https://careers.bms.com/california-residents/\n\nFor roles based in Washington State only: If you live in or expect to work from Washington State if hired for this position, please visit this page for important information about the Washington Fair Chance Act.\n\nData Protection\nWe will never request payments, financial information, or social security numbers during our application or recruitment process. L",
+    "external_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Director--Medical-Evidence-Generation-Lead-Cell-Therapy--AutoImmune-Diseases_R1608762",
+    "status": "matched",
+    "title": "Director, Medical Evidence Generation Lead Cell Therapy, AutoImmune Diseases",
+    "company": "Bristol Myers Squibb",
+    "location": "Princeton - NJ - US; Boudry - CH; Madison - Giralda - NJ - US",
+    "posted_date": "2026-11-26",
+    "department": "",
+    "score": 4,
+    "matched_keywords": [
+      "PhD",
+      "location:boudry",
+      "medical affairs"
+    ],
+    "deducted_keywords": [
+      "clinical trial management"
+    ]
+  },
+  "/job/Princeton---NJ---US/Associate-Director--Medical-Evidence-Generation-Cell-Therapy--AutoImmune-Diseases_R1608706": {
+    "description": "At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the lives of patients, and the careers of those who do it.\n\nThis Associate Director, MEG Lead, Medical Evidence Generation (MEG) Cell Therapy (CT) role in Medical Affairs manages the evidence generation for the CT portfolio (including Medical Affairs Sponsored studies [MAST]) and provides clinical support for other studies in the MEG book of work (BOW). As an integral member of the MEG CT Team, he/she will have a key role ensuring the strategic data generation needs for the CT organization are executed with speed and rigor. The MEG lead will drive and participate in cross-functional matrix leadership teams focused on execution of MASTs that address critical evidence gaps for early and late assets being developed in prioritized indications. This role will report to the Senior Director, Team Lead, MEG Cell.\n\nThis role will report to the Senior Director, Team Lead, MEG Cell Therapy and will be expected to: \n\nResponsible for partnering closely with key stakeholders across Medical, and the broader CT organization to ensure cohesiveness and one MEG voice.\nProvide medical/clinical accountability and oversight for the various medical affairs-led studies (interventional and non-interventional), in alignment with the Integrated Evidence Plans (IEP) for the assets in company’s portfolio.\nEnsure quality execution of deliverables for all phases of assigned MASTs (start-up/conduct/closure), through activities such as:\nProtocol design concept sheet, Protocol and ICF development.\nSite-facing activities.\nCRA training materials.\nCollaborate with data management on the development of study-specific CRFs.\nData quality activities; including clinical data review and interpretation ensuring consistent, quality data review across trials.\nInvestigator Meetings, SIVs, Advisory Board, and Study committee (e.g., DMC) activities.\nClinical contributions to clinical study reports (CSRs) and clinical portions of Regulatory Documents (e.g., IB, regulatory responses).\nAssist with developing IEP that reflects asset strategy, market priorities, and medical data generation support in partnership with cross-functional teams including (but not limited to) GDD, Translational Development, & HEOR.\nAssist with developing Areas of Interest based on key open data questions identified in the IEP with market input in collaboration with WWM.\nAssist in reviews of concepts through RFP process, including providing context for ongoing book of work, area of interest development, and upcoming data read outs.\nEmploy strong business acumen and fiscal stewardship focused on driving reciprocal scientific value creation and allocate resources consistent with company priorities.\n\nQualifications & Experience\n\nDegree in Life Sciences (MD, PhD, PharmD, MS, or other scientific field preferred) with at least 2 years’ experience with clinical trial oversight.\nDemonstrated proficiency in driving and managing company-sponsored clinical trials.\nDemonstrated track record of leadership in a complex, matrix environment.  Experience delivering successful results in a variety of business situations.\nExcellent communication and presentation skills and experience with difficult discussions.\nSuccessful track record of leading through influence and working across complex, global organizational matrices.\nAdeptness at building credibility with external investigators and collaborative partners competently balancing business and scientific acumen complemented by strong leadership behaviors, authenticity, agility, and an enterprise mindset.\nExceptional interpersonal skills and the ability to influence decision-making at all levels of the organization.\nExperience in Hematology and/or Autoimmune Diseases preferred.\nExpected travel 20% globally.\n \n\n#LI-HYBRID\n\nWe hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway.\n\nCompensation Overview:Madison - Giralda - NJ - US: $166,350 - $201,571&#xa;Princeton - NJ - US: $166,350 - $201,571 &#xa;\n\nThe starting pay range(s) listed above is for full-time employees (FTE). You may also be eligible for additional discretionary incentive cash and stock opportunities. We determine starting pay thoughtfully – carefully considering the nature of the role, required skills, work location, schedule and the knowledge and experience you bring. Final compensation is guided by pay equity principles and applicable employment laws. Compensation programs are reviewed on an ongoing basis and may be adjusted over time to reflect evolving market factors, and individual, team or Company performance.\n\nBenefits:\n\nSubject to the terms and conditions of the applicable plans then in effect, you may be eligible to participate in our comprehensive benefit plans – including wellbeing support, retirement and financial protection benefits, and insurance offerings (medical, dental, vision, life and disability).\n\nU.S.-based exempt employees are eligible for Flexible Time Off (FTO), which provides paid time off without a set accrual limit, subject to manager approval, along with 11 paid company holidays each year.\n\nNon-exempt employees, RayzeBio employees, and employees located in Puerto Rico receive 160 hours of paid vacation annually for new hires (subject to manager approval), 11 paid company holidays, and 3 optional holidays.\n\nDepending on eligibility, employees may also have access to additional time-off benefits, including paid sick leave, up to two paid volunteer days per year, summer hours flexibility, and leaves of absence for medical, personal, parental, caregiver, bereavement, or military needs. Eligible employees also enjoy an annual Global Shutdown between Christmas Day and New Year's Day.\n\nU.S.-based job seekers can explore full benefit offerings at https://careers.bms.com/benefits\n\nHow We Work\nWhere you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at https://careers.bms.com/ways-of-working.\n\nSupporting People with Disabilities\nBMS is dedicated to ensuring that people with disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in any part of the recruitment process, direct your inquiries to adastaffingsupport@bms.com. Visit careers.bms.com/eeo-accessibility to access our complete Equal Employment Opportunity statement.\n\nCandidate Rights\nBMS will consider qualified applicants with arrest and conviction records, pursuant to applicable laws in your area.\n\nFor roles based in Los Angeles County only:  If you live in or expect to work from Los Angeles County if hired for this position, please visit this page for important additional information: https://careers.bms.com/california-residents/\n\nFor roles based in Washington State only: If you live in or expect to work from Washington State if hired for this position, please visit this page for important information about the Washington Fair Chance Act.\n\nData Protection\nWe will never request payments, financial information, or social security numbers during our appl",
+    "external_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Associate-Director--Medical-Evidence-Generation-Cell-Therapy--AutoImmune-Diseases_R1608706",
+    "status": "matched",
+    "title": "Associate Director, Medical Evidence Generation Cell Therapy, AutoImmune Diseases",
+    "company": "Bristol Myers Squibb",
+    "location": "Princeton - NJ - US; Boudry - CH; Madison - Giralda - NJ - US",
+    "posted_date": "2026-11-26",
+    "department": "",
+    "score": 4,
+    "matched_keywords": [
+      "PhD",
+      "location:boudry",
+      "medical affairs"
+    ],
+    "deducted_keywords": [
+      "CRA"
+    ]
+  },
+  "/job/Uxbridge---GB/Director--Regulatory-Strategy-Lead-Europe_R1607678": {
+    "description": "At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the lives of patients, and the careers of those who do it.\n\nShape the Future of Immunology & Cardiovascular Medicine\n\nAre you a seasoned regulatory strategist ready to drive cutting-edge medicines through the European approval landscape? At BMS, we're looking for a bold, scientifically grounded Director, European Regulatory Strategy Lead to champion our Immunology & Cardiovascular (ICV) portfolio — from early development all the way through registration and lifecycle management.\nThis is your opportunity to sit at the heart of strategy, directly influencing how transformative therapies reach patients across Europe.\n\nWhat You'll Do\n\nAs the European Regulatory Lead (ERL), you'll be the regulatory compass for your assigned Development Team(s), with the EU as your primary focus. In this role, you and the team will:\nDefine and drive EU regulatory strategy across development, registration, and lifecycle management\nLead negotiations with the EMA and other relevant Health Authorities, translating BMS strategy into real outcomes\nBuild integrated submission plans and translate them into operational deliverables for internal teams and external partners\nIntegrate scientific, medical, legal and business perspectives to achieve optimal regulatory outcomes\nProvide authoritative regulatory guidance to Development Team Leaders and cross-functional stakeholders, proactively resolving complex issues\nMonitor and anticipate evolving European and international regulatory trends, positioning BMS ahead of the curve\nBuild and nurture strong relationships with Health Authorities, alliance partners, and EU country colleagues\n\nWhat You'll Bring\n\nEducation: A strong scientific/medical background — Ph.D., M.D., PharmD, MSc, or BSc in a relevant discipline.\n\nExperience:\nExtensive experience in regulatory affairs, with proven success delivering global/EU regulatory strategies\nPrior experience in immunology and/or cardiovascular therapeutic areas (industry, health authority, or drug development) is preferred\nA track record of successful Health Authority negotiations, including with the EMA\nExperience leading cross-functional matrix teams in a complex, matrixed environment\nExcellent written and verbal communication skills — you make the complex clear\n\nKey Competencies:\nDeep understanding of EU regulatory principles and procedures\nAbility to integrate scientific, regulatory, and business thinking into practical, executable strategies\nResilient and decisive under pressure — you're comfortable navigating risk and driving resolution\nA collaborative team player who works seamlessly across organisational, functional, and geographic boundaries\n\nTravel required as appropriate.\n\nReady to lead regulatory strategy that matters? Apply now and bring your expertise to a team that's redefining what's possible in European regulatory science.\n\n#LI-Hybrid\n\nWe hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway.\n\nHow We Work\nWhere you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at https://careers.bms.com/ways-of-working.\n\nSupporting People with Disabilities\nBMS is dedicated to ensuring that people with disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in any part of the recruitment process, direct your inquiries to adastaffingsupport@bms.com. Visit careers.bms.com/eeo-accessibility to access our complete Equal Employment Opportunity statement.\n\nBristol Myers Squibb is Disability Confident – Employer\n\nA UK Government scheme\n\nCandidate Rights\nBMS will consider qualified applicants with arrest and conviction records, pursuant to applicable laws in your area.\n\nFor roles based in Los Angeles County only:  If you live in or expect to work from Los Angeles County if hired for this position, please visit this page for important additional information: https://careers.bms.com/california-residents/\n\nFor roles based in Washington State only: If you live in or expect to work from Washington State if hired for this position, please visit this page for important information about the Washington Fair Chance Act.\n\nData Protection\nWe will never request payments, financial information, or social security numbers during our application or recruitment process. Learn more about protecting yourself at https://careers.bms.com/fraud-protection.\n\nAny data processed in connection with role applications will be treated in accordance with applicable data privacy policies and regulations.\n\nIf this posting is missing required information required by local law or incorrect, contact BMS at TAEnablement@bms.com with the Job Title and Requisition number. Do not send application-related inquiries to this email. To check your application status, please login to your Candidate Home Account.\n\nR1607678 : Director, Regulatory Strategy Lead Europe",
+    "external_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Uxbridge---GB/Director--Regulatory-Strategy-Lead-Europe_R1607678",
+    "status": "matched",
+    "title": "Director, Regulatory Strategy Lead Europe",
+    "company": "Bristol Myers Squibb",
+    "location": "Uxbridge - GB; Boudry - CH",
+    "posted_date": "2026-11-26",
+    "department": "",
+    "score": 7,
+    "matched_keywords": [
+      "MSc",
+      "drug development",
+      "immunology",
+      "location:boudry"
+    ],
+    "deducted_keywords": []
+  },
+  "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/jobs": {
+    "external_url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/jobs",
+    "status": "matched",
+    "title": "Medical Science Liaison Lung Cancer(m/f/d)",
+    "company": "GSK",
+    "location": "Switzerland - Field Worker",
+    "posted_date": "2026-12-04",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Switzerland - Field Worker"
+    ]
+  },
+  "/job/Basel/Executive-Assistant--Regulatory-Affairs_R37577": {
+    "description": "BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated, collaborative, and most importantly, share our passionate interest in fighting cancer.\n\nThe Executive Assistant, Regulatory Affairs will be responsible for providing general administrative support to the Europe and International Regulatory Affairs team. Support will include but is not limited to scheduling and coordinating meetings, scheduling candidate interviews, travel coordination, and other responsibilities as assigned. Additionally, the ideal candidate will have exceptional communication skills, the ability to manage the needs of many, be self-motivated, and demonstrate resourcefulness in building relationships across the global BeOne organization.\n \nEssential Functions of the job:\nManage Europe, APAC and New Market Regulatory meetings. Responsibilities include sending calendar invites, agendas, minutes, slides, recordings, and action items \nSupport with communication plan (as needed) \nTeams’ channels/Group Chat Maintenance  \nManaging Head of RA Europe & International calendar (incl. 121s) & act as POC \nOrganize and coordinate meetings as needed\nPlan and coordinate off-site meetings as needed\nArrange complex travel for Regulatory Affairs Europe and International leadership team members\nResponsible for entering and submitting expense reports for Regulatory Affairs Europe and International leadership team members\nDay-to-day calendar management for the Head Regulatory Affairs Europe and International\nSchedule and coordinate candidate phone, video, and in-office interviews\nResponsible for coordinating initial schedules for new hires\nMay be asked to participate in the planning and execution of Regulatory Affairs events\nRaising PO’s, invoice checking and tracking, including those from Health Authorities, and creating contract approvals as required\nGeneral admin support as needed\nDocument management via DocuSign.  In addition, obtain wet signatures and document notarization and legalization when required.\nManage complex/heavy calendaring, scheduling, and meetings effectively, including global/regional meetings with participants from different time zones, as requested.\nCoordinate local catering needs for different meetings and events partnering with Events planning and/or workplace services.\nAssist with travel arrangements including support for booking travel, trusted traveler and VISAs\nBuild strong partnerships with GRA Executive Assistants and Senior Administrative Assistants to coordinate logistics, align on administrative needs, and provide cohesive support for cross-functional and leadership initiatives.\nAny other duties as assigned\nundefined\nSupervisory Responsibilities: Not applicable\n \n \nQualification Required:\n \nExtensive experience in efficient multi-tasking between business partners and priorities\nUse to work in a dynamic and fast-changing environment.\nExperience in handling highly critical and confidential matters with the highest level of discretion    and tenacity.\nAbility to take on increased responsibility as the company grows.\nAbility to work independently in a fast-paced environment.\nStrong organizational and communication skills, team-oriented philosophy and problem-solving skills.\nDemonstrate ability to relate well with all levels of management and peers. A positive can-do attitude, sense of humor is highly valued.\nStrong written and verbal communication skills, English mandatory, German & French is a plus.\n \n \nComputer Skills:\nGood to advanced knowledge of Microsoft Word, Excel, PowerPoint, SharePoint and Outlook   \n \nOther Qualifications:\nGood experience in efficiently multi-tasking between business partners and priorities\nUsed to work in a dynamic and fast-changing environment\nAbility to take on increased responsibility as needed · Ability to work independently in a fast-paced environment\nGood organizational and communication skills, team-oriented philosophy, and problem-solving skills\nDemonstrated ability to relate well with all levels of management and peers.\nA positive can-do attitude: sense of humor is highly valued\nStrong written and verbal communication skills, English mandatory, German and/or French is a plus\n\nTravel:\nLimited to no travel expected\n\nSalary Range Switzerland: 101,600.00 CHF - 127,000.00 CHF\n\nGlobal Competencies\nWhen we exhibit our values of Patients First, Driving Excellence, Bold Ingenuity, and Collaborative Spirit, through our twelve global competencies below, we help get more affordable medicines to more patients around the world.\nFosters Teamwork\nProvides and Solicits Honest and Actionable Feedback\nSelf-Awareness\nActs Inclusively\nDemonstrates Initiative\nEntrepreneurial Mindset\nContinuous Learning\nEmbraces Change\nResults-Oriented\nAnalytical Thinking/Data Analysis\nFinancial Excellence\nCommunicates with Clarity\n\nWe are proud to be an equal opportunity employer. BeOne does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, disability, national origin, veteran status or any other basis covered by appropriate law. All employment is decided on the basis of qualifications, merit, and business need.",
+    "external_url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Basel/Executive-Assistant--Regulatory-Affairs_R37577",
+    "status": "ignored",
+    "title": "Executive Assistant, Regulatory Affairs",
+    "company": "BeiGene",
+    "location": "Basel",
+    "posted_date": "2026-11-26",
+    "department": "",
+    "score": 1,
+    "matched_keywords": [
+      "French"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/United-Kingdom-Remote/Senior-Manager--Regulatory-Affairs--Dx-CDx-and-Medical-Devices_R37997": {
+    "description": "BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated, collaborative, and most importantly, share our passionate interest in fighting cancer.\n\nGeneral Description:\nBeOne is seeking a highly motivated regulatory professional to support the development and execution of regulatory strategies for Diagnostics (Dx), Companion Diagnostics (CDx) and Medical Devices across EU, UK and emerging markets.\n \nThe Senior Manager, Regulatory Affairs, Dx/CDx and Medical Devices, will serve as the regional regulatory lead for assigned programs, partnering closely with local regulatory teams, cross-functional stakeholders, and external diagnostic partners to develop and execute regulatory strategies that support product development and registration objectives for EU IVDR and UK Clinical Performance Studies (CPS) and associated regulatory requirements.\n \nThe individual will provide strategic regulatory guidance, lead regulatory submission planning and health authority interactions, and ensure alignment of regional activities with global development and registration strategies. This role will be expected to work independently, proactively drive assigned programs, and effectively manage multiple priorities across a dynamic regional environment.\n\nEssential Functions of the job:\nLead the development and implementation of regulatory strategies for assigned Dx/CDx and Medical Device programs.\nManage the preparation, including writing as necessary, assembly, review, and timely submission of regulatory documentation, as required for investigation and registration of products applicable region.\nEnsure accuracy of Dx/CDx-related language in protocols, ICFs and other study documents.\nEnsure regulatory submissions and activities comply with applicable regulatory requirements.\nSupport regional health authority interactions, including meeting preparation, briefing packages and responses to regulatory inquiries.\nLead interactions with regional device health authorities, diagnostic partners and other external stakeholders, as applicable.\nProvide regulatory expertise and strategic guidance to study teams on Dx/CDx and Medical Device matters.\nCoordinate with diagnostic partners on product development and registration activities, as applicable.\nSupport cross-regional initiatives and Dx/CDx programs, as needed.\nMonitor regulatory requirements, guidance and industry trends, and communicate regulatory impacts to stakeholders.\nSupport regulatory processes, tools, best practices, policy initiatives and regulatory intelligence activities across the region.\nMaintain accurate regulatory records and documentation in accordance with internal procedures.\nSupport additional regulatory and cross-functional initiatives in line with evolving business objectives and organizational priorities.\n\nCore Competencies, Knowledge and Skill Requirements:  \n \nKnowledge of regulatory requirements and registration pathways for IVDs, CDx, and Medical Devices across EU and UK regions, and emerging markets as applicable.\nStrong understanding of CDx development and drug-diagnostic co-development principles.\nEU IVDR (Regulation (EU) 2017/746), particularly Articles 5 and 58.\nDemonstrated knowledge of EU Clinical Performance Study requirements.\nExperience determining appropriate notification versus CPS authorization pathways.\nUnderstanding of CTA and IVDR interactions within EU clinical trials.\nKnowledge of Competent Authority and Ethics Committee processes across Europe.\nProven ability to work effectively in a cross-functional and matrixed environment.\nDemonstrated ability to independently lead regulatory activities and proactively drive complex projects to completion.\nExcellent verbal and written communication skills, with the ability to communicate complex regulatory issues to internal and external stakeholders.\nStrong interpersonal, negotiation, and stakeholder management skills.\nProven ability to build collaborative relationships and influence diverse stakeholder groups in the absence of authority.\nAbility to manage competing priorities and multiple projects simultaneously.\nExperience interacting with regulatory authorities, external business partners, and diagnostic companies.\nStrong problem-solving skills and the ability to apply sound regulatory judgment in dynamic situations.\nDetail-oriented self-starter with the ability to independently drive complex regulatory activities and manage competing priorities in a fast-paced, cross-functional environment.\n\nExperience:\n \nMinimum of 7 years of experience in diagnostics industry; biotechnology, pharmaceutical may be acceptable. Must include at least 4 years in Dx regulatory affairs.\nDirect experience in IVD/CDx development and regulatory requirements.\nExperience with IVDR, MDD, CDx biomarker development.\nundefined\n\nOther Qualifications:    \nTravel: Minimal travel (<10%).\n\nSalary Range UK: 76,800.00 GBP - 96,000.00 GBP\nSalary Range Switzerland: 150,600.00 CHF - 188,300.00 CHF\nSalary Range Germany: 103,200.00 EUR - 129,000.00 EUR\nSalary Range Italy: 78,400.00 EUR - 98,000.00 EUR\n\nGlobal Competencies\nWhen we exhibit our values of Patients First, Driving Excellence, Bold Ingenuity, and Collaborative Spirit, through our twelve global competencies below, we help get more affordable medicines to more patients around the world.\nFosters Teamwork\nProvides and Solicits Honest and Actionable Feedback\nSelf-Awareness\nActs Inclusively\nDemonstrates Initiative\nEntrepreneurial Mindset\nContinuous Learning\nEmbraces Change\nResults-Oriented\nAnalytical Thinking/Data Analysis\nFinancial Excellence\nCommunicates with Clarity\n\nWe are proud to be an equal opportunity employer. BeOne does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, disability, national origin, veteran status or any other basis covered by appropriate law. All employment is decided on the basis of qualifications, merit, and business need.",
+    "external_url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/United-Kingdom-Remote/Senior-Manager--Regulatory-Affairs--Dx-CDx-and-Medical-Devices_R37997",
+    "status": "matched",
+    "title": "Senior Manager, Regulatory Affairs, Dx/CDx and Medical Devices",
+    "company": "BeiGene",
+    "location": "United Kingdom Remote; Switzerland Remote; Germany Remote; Italy Remote",
+    "posted_date": "2026-11-27",
+    "department": "",
+    "score": 4,
+    "matched_keywords": [
+      "location:remote"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/United-Kingdom-Remote/Senior-Associate--Regulatory-Affairs--Dx-CDx-and-Medical-Devices_R37996": {
+    "description": "BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated, collaborative, and most importantly, share our passionate interest in fighting cancer.\n\nGeneral Description:\nBeOne is seeking a highly motivated professional to support the development and preparation of submissions supporting IVDs, CDx and Medical Devices across EU, UK and emerging markets.\n \nThe Senior Associate, Regulatory Affairs, Dx/CDx and Medical Devices, will serve as the regional regulatory resource for assigned programs, partnering closely with local drug regulatory teams, cross-functional stakeholders, and external diagnostic partners, when requested, to develop and execute regulatory strategies that support product development and registration objectives for EU IVDR and UK Clinical Performance Studies (CPS) and associated regulatory requirements for BeOne clinical studies.\n \nThe individual will provide regulatory guidance, support regulatory submission planning and health authority interactions, and ensure alignment of regional activities with global development and registration strategies. This role will be expected to work independently, proactively drive assigned programs, and effectively manage multiple priorities across a dynamic regional environment.\n\nEssential Functions of the job:\nSupport the development and implementation of regulatory activities for assigned Dx/CDx and Medical Device programs.\nManage the preparation, including writing as necessary, assembly, review, and timely submission of regulatory documentation, as required for investigation and registration of products in applicable regions.\nReview Dx/CDx-related language in protocols, ICFs and other study documents.\nEnsure regulatory submissions and activities comply with applicable regulatory requirements.\nProvide support for regional health authority interactions, including meeting preparation, briefing packages and responses to regulatory inquiries upon request.\nProvide general regulatory guidance to study teams reflecting best practices as aligned with management on Dx/CDx and Medical Device matters.\nMay coordinate with diagnostic partners regarding product development deliverables and registration activities, as applicable.\nSupport cross-regional initiatives and Dx/CDx programs, as needed.\nMonitor regulatory requirements, guidance and industry trends, and communicate regulatory impacts to stakeholders.\nSupport regulatory processes, tools, best practices, policy initiatives and regulatory intelligence activities across the region.\nMaintain accurate regulatory records and documentation in accordance with internal procedures.\nSupport additional regulatory and cross-functional initiatives in line with evolving business objectives and organizational priorities.\n\nCore Competencies, Knowledge and Skill Requirements:  \n \nExcellent oral and written communications skills are a must as are superior planning, project management and interpersonal skills.\nWorking knowledge/experience in preparation of CPS and supportive amendments and supplements.\nWorking knowledge EU IVDR (Regulation (EU) 2017/746), particularly Articles 5 and 58.\nKnowledge/experience with regulatory requirements for other regions also desirable.\nWorking knowledge of GMP, GLP, and GCP regulations, as well an understanding of the pharmaceutical product life cycle.\nKnowledge of regulatory requirements and registration pathways for IVDs, CDx, and Medical Devices across EU and UK regions, and emerging markets as applicable.\nDemonstrated knowledge of EU Clinical Performance Study requirements.\nExperience determining appropriate notification versus CPS authorization pathways.\nUnderstanding of CTA and IVDR interactions within EU clinical trials.\nKnowledge of Competent Authority and Ethics Committee processes across Europe.\nProven ability to work effectively in a cross-functional and matrixed environment.\nDemonstrated ability to independently and proactively drive projects to completion.\nAbility to manage competing priorities and multiple projects simultaneously.\nDetail-oriented self-starter with the ability to manage competing priorities in a fast-paced, cross-functional environment.\n\nExperience:\n \nUndergraduate degree in science (e.g. Chemistry, Pharmacy, Biochemistry, Biotechnology, Biology) or equivalent.\nExperience in regulated industry, IVDs preferred. Direct experience in IVD/CDx development and regulatory environment preferred.\nLanguage: Fluent English required (oral and written).\nComputer skills: proficiency with Microsoft Office (Word, Excel, Power point, OneNote etc.) and with Adobe Acrobat software for publishing.\nundefined\n\nOther Qualifications:    \nTravel: \nMinimal travel (<10%).\n\nSalary Range UK: 56,000.00 GBP - 70,000.00 GBP\nSalary Range Switzerland: 122,500.00 CHF - 153,100.00 CHF\nSalary Range Spain: 58,500.00 EUR - 73,100.00 EUR\n\nGlobal Competencies\nWhen we exhibit our values of Patients First, Driving Excellence, Bold Ingenuity, and Collaborative Spirit, through our twelve global competencies below, we help get more affordable medicines to more patients around the world.\nFosters Teamwork\nProvides and Solicits Honest and Actionable Feedback\nSelf-Awareness\nActs Inclusively\nDemonstrates Initiative\nEntrepreneurial Mindset\nContinuous Learning\nEmbraces Change\nResults-Oriented\nAnalytical Thinking/Data Analysis\nFinancial Excellence\nCommunicates with Clarity\n\nWe are proud to be an equal opportunity employer. BeOne does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, disability, national origin, veteran status or any other basis covered by appropriate law. All employment is decided on the basis of qualifications, merit, and business need.",
+    "external_url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/United-Kingdom-Remote/Senior-Associate--Regulatory-Affairs--Dx-CDx-and-Medical-Devices_R37996",
+    "status": "matched",
+    "title": "Senior Associate, Regulatory Affairs, Dx/CDx and Medical Devices",
+    "company": "BeiGene",
+    "location": "United Kingdom Remote; Spain Remote; Switzerland Remote",
+    "posted_date": "2026-11-27",
+    "department": "",
+    "score": 4,
+    "matched_keywords": [
+      "location:remote"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/Basel/Executive-Director--Global-Hematology-HEOR---RWE_R38559": {
+    "description": "BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated, collaborative, and most importantly, share our passionate interest in fighting cancer.\n\nGeneral Description:\n \nThe Executive Director, Global Head of Solid Tumor HEOR & RWE will provide enterprise-level strategic leadership and set the vision for HEOR and RWE activities supporting BeOne Solid Tumor indications and lifecycle management. This role owns the integrated value evidence strategy and is accountable for building and leading the global solid tumor HEOR/RWE organization, strengthening the value proposition and differentiation, and prioritizing and ensuring evidence meets medical, regulatory, commercial and reimbursement needs across key markets.\n \nThe Executive Director will serve as a senior strategic partner to leaders in medical, commercial, clinical development, and regulatory, shaping and aligning evidence generation at the portfolio and leadership-team level. This position requires deep research expertise, visionary and innovative thinking with a command of global reimbursement systems and the evolving treatment landscape, exceptional communication and executive presentation skills, and the ability to influence senior stakeholders, lead teams, and drive results in a matrix environment.\n \nThis position will report to the Vice President, Integrative Evidence Generation and Health Economics in the Global Medical Affairs department.\n \nEssential Functions of the Job:\nSet and lead the global solid tumor HEOR/RWE vision, strategy and evidence generation across the hematology portfolio and throughout the product lifecycle, ensuring alignment with enterprise and cross-functional objectives\nProvide scientific and operational leadership for HEOR/RWE studies, ensuring methodological rigor, scientific quality, and appropriate study governance\nAnticipate and respond with agility to emerging competitor data and evolving evidence needs, direct ongoing assessment of the clinical, competitive, payer, and evidence landscape for relevant hematologic malignancies, and steer timely HEOR/RWE analyses and evidence-generation strategies to support differentiation and value demonstration\nOversee global solid tumor HEOR/RWE contributions to payer/JCA/HTA submissions in partnership with cross-functional leaders\nGuide development of launch assets and strategic review of launch evidence generation plans to support reimbursement submissions and value communication\nLead HEOR/RWE publication strategy and scientific dissemination of evidence through abstracts, manuscripts, congress presentations and omnichannel distribution\nPartner with senior leaders in Clinical Development, Biostatistics, Medical Affairs, Regulatory, Commercial, and Market Access to integrate HEOR/RWE insights into overall program and portfolio strategy\nBuild and lead a high-performing, multidisciplinary global solid  HEOR/RWE team, foster a strong talent and capability-development culture\nOwn functional resourcing, portfolio prioritization, external partnerships, and budget planning to ensure timely, high-quality delivery across the global solid tumor portfolio\nundefined\nSupervisory Responsibilities:  \nThis position leads the global solid tumor HEOR/RWE team and provides cross-functional matrix leadership.\n \nComputer Skills:   \nProficiency in Microsoft Office, familiarity with statistical software, HEOR modeling tools and AI-enabled approaches for evidence generation and communication\n\nEducation Required:\nBachelor’s degree with 14+ years, Master’s degree with 10+ years, or MD, PharmD, JD, or PhD with 8+ years of related experience in the biopharmaceutical industry or consulting.-\nAdvanced degree (PhD, PharmD, or equivalent doctoral degree preferred) in Health Economics and Outcomes Research (HEOR), Epidemiology, Public Health, Biostatistics, or a related discipline.\nSolid tumor experience and global launch and lifecycle leadership experience strongly preferred.\n \nOther Qualifications:    \nDemonstrated experience serving as a senior HEOR/RWE leader supporting global product launches, pipeline evidence planning, and lifecycle management\nDemonstrated success leading complex RWD/RWE programs from strategy through execution\nProven success setting and leading integrated evidence generation and delivering HEOR evidence to support strategic decision-making at scale\nDeep understanding of global market dynamics and reimbursement landscape, with experience leading HEOR/RWE contributions of HTA and/or JCA submissions\nRecognized research expertise in designing and overseeing HEOR/RWE studies, including observational research, comparative effectiveness, indirect treatment comparisons, and health economic analyses\nExecutive presence and impactful communication skills, with the ability to translate complex data and influence diverse senior stakeholders\nInnovative, visionary mindset with applied AI understanding to advance evidence generation and HEOR insights\nHighly organized and self-motivated, with ability to prioritize and manage complex portfolio, set objectives, and drive results within established timelines and budgets.\n \nTravel:  Up to 15–20% as needed\n \n\n254,000-381,000 CHF\n\nGlobal Competencies\nWhen we exhibit our values of Patients First, Driving Excellence, Bold Ingenuity, and Collaborative Spirit, through our twelve global competencies below, we help get more affordable medicines to more patients around the world.\nFosters Teamwork\nProvides and Solicits Honest and Actionable Feedback\nSelf-Awareness\nActs Inclusively\nDemonstrates Initiative\nEntrepreneurial Mindset\nContinuous Learning\nEmbraces Change\nResults-Oriented\nAnalytical Thinking/Data Analysis\nFinancial Excellence\nCommunicates with Clarity\n\nWe are proud to be an equal opportunity employer. BeOne does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, disability, national origin, veteran status or any other basis covered by appropriate law. All employment is decided on the basis of qualifications, merit, and business need.",
+    "external_url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Basel/Executive-Director--Global-Hematology-HEOR---RWE_R38559",
+    "status": "matched"
+  },
+  "https://csl.wd1.myworkdayjobs.com/en-US/CSL_External/jobs": {
+    "external_url": "https://csl.wd1.myworkdayjobs.com/en-US/CSL_External/jobs",
+    "status": "matched",
+    "title": "Manager, Regional Regulatory Lead (EU)",
+    "company": "CSL Behring / Vifor",
+    "location": "EMEA, CH, Kanton Zurich, Opfikon, CSL Vifor",
+    "posted_date": "2026-11-26",
+    "department": "",
+    "score": 0,
+    "matched_keywords": [],
+    "deducted_keywords": []
+  },
+  "/job/Barcelona-Spain/International-Senior-Manager--Intra-Ocular-Lenses-Cross-Portfolio_R-2026-51493-1": {
+    "description": "International Senior Manager, Intra Ocular Lenses Cross-Portfolio\n\nAt Alcon, we're passionate about enhancing sight and helping people see brilliantly. With more than 25,000 associates, we innovate fearlessly, champion progress, and act swiftly to impact global eye health. We foster an inclusive culture, recognizing your contributions and offering opportunities to grow your career like never before. Together, we make a difference in the lives of our patients and customers. Are you ready to join us?\n\nThis role is part of Alcon's International Marketing team, a team that helps provide access to products across all channels, including through traditional Marketing strategies, event planning, and professional education for markets across Europe, APAC, Japan and China.\n \nAs International Senior Manager – IOL Cross-Portfolio, you will join Alcon's International Surgical IOL Marketing team at an exciting time of growth, accelerated innovation and strong launch momentum. With multiple new product introductions and a robust innovation pipeline, Alcon is entering a new era of IOL innovation. This creates a unique opportunity to bring our IOL portfolio to life through compelling marketing campaigns, differentiated customer experiences and integrated programs that strengthen portfolio awareness, drive  market share and penetration growth.\n\nIn this role, a typical day will include:\nKey responsibilities include, but are not limited to, the following activities, which may evolve based on business priorities and organizational needs.\nDevelop and lead integrated cross-portfolio marketing programs and campaigns that strengthen portfolio differentiation, competitive positioning and commercial performance across Europe, APAC, Japan and China. Develop compelling portfolio value propositions, promotional materials and sales enablement tools, leveraging approved product positioning, clinical evidence and market insights.\nDrive HCP engagement and adoption through evidence dissemination, digital marketing, trade media and omnichannel initiatives that increase surgeon awareness, understanding and preference for Alcon's IOL portfolio.\nDevelop and execute DTP marketing and patient engagement programs, leveraging patient insights, segmentation and omnichannel campaigns to increase awareness, consideration and conversion.\nCreate differentiated cross-portfolio customer experiences, including HCP educational programs, congress activations, symposia and strategic customer events, from concept development through execution and follow-up.\nPartner with country teams to activate marketing programs and drive measurable commercial impact, ensuring scalable execution, alignment with local priorities, effective budget management and continuous optimization of marketing ROI.\nConduct portfolio roadmap, market and competitive analyses to identify opportunities, assess business implications and inform IOL strategic and commercial decisions. Contribute to broader initiatives including segmentation, business model development, pricing and other marketing mix activities.\n\nWHAT YOU’LL BRING TO ALCON:\nBachelor's degree in Marketing, Business, Science. An MBA would be an advantage.\nFluent in English. Additional languages would be an advantage.\n7+ years of progressive marketing experience in medical device, pharmaceutical or healthcare industries, preferably in Surgical and in regional and/or global roles.\nProven hands-on HCP and DTP marketing expertise\nStrong analytical thinking and commercial acumen, with the ability to rapidly understand complex product portfolios, assess market and business opportunities and actionable recommendations\nExcellent stakeholder management, with the ability to align cross-functional teams, establish clarity and drive results in matrix organizations.\nStrong initiative and a proactive, solution-oriented mindset, with the ability to anticipate needs, propose actionable solutions and deliver results as priorities evolve\n\nLocation: Barcelona, Spain.\n\nAlcon Careers\nSee your impact at alcon.com/careers\n  \nATTENTION: Current Alcon Employee/Contingent Worker\n\nIf you are currently an active employee/contingent worker at Alcon, please click the appropriate link below to apply on the Internal Career site.\n\nFind Jobs for Employees\n\nFind Jobs for Contingent Worker",
+    "external_url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Barcelona-Spain/International-Senior-Manager--Intra-Ocular-Lenses-Cross-Portfolio_R-2026-51493-1",
+    "status": "matched",
+    "title": "International Senior Manager, Intra Ocular Lenses Cross-Portfolio",
+    "company": "Alcon",
+    "location": "Barcelona, Spain; London, UK; Geneva, Switzerland; Rueil-Malmaison, France",
+    "posted_date": "2026-12-15",
+    "department": "",
+    "score": 4,
+    "matched_keywords": [
+      "location:geneva"
+    ],
+    "deducted_keywords": []
+  },
+  "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/jobs": {
+    "external_url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/jobs",
+    "status": "matched",
+    "title": "Regulatory Affairs Consultant (German and French language skills)",
+    "company": "Parexel",
+    "location": "Switzerland-Remote",
+    "posted_date": "2026-11-26",
+    "department": "",
+    "score": 5,
+    "matched_keywords": [
+      "French",
+      "location:remote"
+    ],
+    "deducted_keywords": []
+  },
+  "/job/Basel-Switzerland/Senior-Business-Development-Manager---Mass-Spectrometry-Enterprise-Software_R1322950": {
+    "description": "Senior Business Development Manager – Mass Spectrometry Enterprise Software\n\nBring more to life.\n\nAre you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology?\n\nAt Genedata, one of Danaher’s 15+ operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact.\n\nYou’ll thrive in a culture of belonging where you and your unique viewpoint matter. And by harnessing Danaher’s system of continuous improvement, you help turn ideas into impact – innovating at the speed of life. Learn about the Danaher Business System which makes everything possible.\n\nThe biopharmaceutical industry is undergoing a digitalization revolution, adopting data-driven R&D approaches to develop innovative therapies quicker. Genedata’s market-leading enterprise software is fueling this revolution, enabling leading biopharma, biotech, and CRDMO companies worldwide to automate processes and leverage biopharma R&D data analytics so they can find breakthrough therapies faster. Join this digital transformation and help scientists around the world accelerate the pace of biopharma R&D.\n\nLearn about the Danaher Business System which makes everything possible.\n\nWe are seeking a results-driven Senior Business Development Manager – Mass Spectrometry Enterprise Software to grow our mass spectrometry enterprise software business. This sales-focused role suits an experienced professional with a strong new-business mindset who can open doors, build trusted relationships and convert prospects into long-term customers.\nDrive growth in the expanding mass spectrometry software market.\nHelp leading biopharma and biotech companies digitalize and optimize R&D workflows.\nConnect scientific needs with enterprise software solutions.\nIdentify and develop new licensing, SaaS and account expansion opportunities.\nOwn the sales cycle from prospecting and qualification through negotiation, closure and account growth, collaborating with scientific, legal, marketing and development teams.\n\nThis full-time position is based in our Basel office and offers flexible working hours to support global customer and colleague collaboration. It requires up to 20% travel within Europe and less than 5% travel to the US.\n\nIn this role, you will have the opportunity to:\nExpand Strategic Accounts: Build trusted relationships with scientific, IT, business and executive stakeholders to identify new and cross-sell opportunities.\nLead the Client Buying Journey: Understand customer challenges, qualify opportunities, develop account strategies and navigate complex, multi-stakeholder buying processes.\nDevelop, Negotiate and Close: Create proposals and value-based offers, coordinate demonstrations and RFP responses, and negotiate commercial terms and contracts through to closure.\nCollaborate and Represent Genedata: Coordinate cross-functional teams, represent Genedata with customers and at industry events, and bring customer and market insights back into the business.\n\nThe essential requirements of the job include:\nMinimum 5 years of customer-facing sales or business development experience in life sciences, biopharma, enterprise software or related industries, with a track record of winning new business.\nPractical knowledge of enterprise sales methodologies such as BANT, MEDDPICC or equivalent, with the ability to qualify opportunities quickly and establish customer need, buying intent and a credible path to closure.\nUnderstanding of mass spectrometry and biopharma analytical workflows is highly advantageous, including the ability to translate technical capabilities into business value.\nExperience developing commercial proposals and navigating contracts, negotiations and complex enterprise buying processes through to closure.\nStrong commercial judgement and adaptability, able to work at pace, take ownership and solve problems independently where appropriate, while engaging management and specialist teams when needed.\n\nIt would be a plus if you also possess previous experience in:\nTranslating complex scientific and technical challenges into clear business opportunities.\nBuilding strong relationship, comfortable engaging scientific decision-makers and senior executives.\nPerforming effectively in a dynamic, target-driven environment with strong business acumen and a clear sense of ownership proactively identifying new customers, markets and opportunities.\n\nGenedata, a Danaher operating company, offers a broad array of comprehensive, competitive benefit programs that add value to our lives. Whether it’s a health care program or paid time off, our programs contribute to life beyond the job.\nJoin our winning team today. Together, we’ll accelerate the real-life impact of tomorrow’s science and technology. We partner with customers across the globe to help them solve their most complex challenges, architecting solutions that bring the power of science to life.\n\nFor more information, visit www.danaher.com.",
+    "external_url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Basel-Switzerland/Senior-Business-Development-Manager---Mass-Spectrometry-Enterprise-Software_R1322950",
+    "status": "matched",
+    "title": "Senior Business Development Manager – Mass Spectrometry Enterprise Software",
+    "company": "Danaher",
+    "location": "Basel, Switzerland",
+    "posted_date": "2026-12-21",
+    "department": "",
+    "score": 0,
+    "matched_keywords": [],
+    "deducted_keywords": []
+  },
+  "https://jsrglobal.wd1.myworkdayjobs.com/en-US/KBI_Biopharma/jobs": {
+    "external_url": "https://jsrglobal.wd1.myworkdayjobs.com/en-US/KBI_Biopharma/jobs",
+    "status": "matched",
+    "title": "Business Development Director",
+    "company": "KBI Biopharma",
+    "location": "Switzerland - Plan-les-Ouates",
+    "posted_date": "2026-11-26",
+    "department": "",
+    "score": -2,
+    "matched_keywords": [],
+    "deducted_keywords": [
+      "location:Switzerland - Plan-les-Ouates"
+    ]
   }
 }
